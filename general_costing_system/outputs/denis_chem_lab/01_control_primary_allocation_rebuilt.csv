@@ -1,0 +1,108 @@
+row,label,side,basis,pnl,not_considered,direct,balance,G,H,I,J,K,L,M,N,O,P,Q,R,S,T
+8,- Transflusion Solution in Bottles,income,direct treatment (column E),1071556234.17,0.0,1071556234.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+9,- Traded Goods,income,no allocation,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+12,Conversion Charges,income,direct treatment (column E),654552.0,0.0,654552.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+15,- Interest,income,whole balance to T,4024442.48,0.0,0.0,4024442.48,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4024442.48
+16,- Dividend on Investment,income,not considered for costing (column D),50000.0,50000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,- Miscellaneous Income,income,whole balance to R,33954.0,0.0,0.0,33954.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,33954.0,0.0,0.0
+18,- Rent Income,income,not considered for costing (column D),625285.0,625285.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+19,- Foreigh Exchange Gain,income,no allocation,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+20,- Sundry Balances Written Off (Net),income,not considered for costing (column D),604595.02,604595.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+26,Raw Materials Consumed,expense,direct treatment (column E),183685901.76,0.0,183685901.76,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+28,Packing Materials,expense,direct treatment (column E),315408188.0,0.0,315408188.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+30,Stores Consumption Stores & Spares,expense,whole balance to Q,5668142.17,0.0,0.0,5668142.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5668142.17,0.0,0.0,0.0
+35,- Finished Goods,expense,not considered for costing (column D),22290847.0,22290847.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+36,- Work In Progress,expense,not considered for costing (column D),214013.0,214013.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+39,- Finished Goods,expense,not considered for costing (column D),26352153.0,26352153.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+40,- Work In Progress,expense,not considered for costing (column D),6207448.0,6207448.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+46,"- Salary, Wages",expense,department salary amounts typed in the Control row; residual to plant overheads,80207001.0,0.0,0.0,80207001.0,1222200.0,4054566.6,2684052.0,559440.0,0.0,0.0,826560.0,0.0,646380.0,529200.0,34029196.4,3180708,32474698,0.0
+47,- Welfare Expenses,expense,in proportion to salary row,1252373.0,0.0,0.0,1252373.0,19083.75,63309.06,41909.49,8735.24,0.0,0.0,12906.12,0.0,10092.75,8263.07,531340.73,49664.4,507068.39,0.0
+48,- P.F. & Other Contribution,expense,in proportion to salary row,5308160.0,0.0,0.0,5308160.0,80886.12,268334.28,177632.59,37024.16,0.0,0.0,54702.37,0.0,42777.92,35022.86,2252077.96,210501.66,2149200.08,0.0
+49,- Directors Remuneration,expense,whole balance to R,6178852.0,0.0,0.0,6178852.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6178852.0,0.0,0.0
+50,- Bonus & P.L. Encashment,expense,in proportion to salary row,1751383.0,0.0,0.0,1751383.0,26687.7,88534.65,58608.39,12215.81,0.0,0.0,18048.59,0.0,14114.22,11555.5,743054.29,69453.26,709110.59,0.0
+54,- Machinery,expense,whole balance to Q,7493263.7,0.0,0.0,7493263.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7493263.7,0.0,0.0,0.0
+55,- Building,expense,whole balance to Q,2395361.73,0.0,0.0,2395361.73,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2395361.73,0.0,0.0,0.0
+56,- Others,expense,whole balance to R,410792.0,0.0,0.0,410792.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,410792.0,0.0,0.0
+60,Interest on Working Capital Loans from banks,expense,whole balance to T,18394992.18,0.0,0.0,18394992.18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,18394992.18
+61,Interest on Term Loan,expense,whole balance to T,17111100.0,0.0,0.0,17111100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,17111100.0
+62,Interest Others,expense,whole balance to T,6600777.49,0.0,0.0,6600777.49,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6600777.49
+63,Other Borrowing Costs,expense,whole balance to T,4026071.23,0.0,0.0,4026071.23,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4026071.23
+67,- Electricity Charges,expense,whole balance to J,51616433.0,0.0,0.0,51616433.0,0.0,0.0,0.0,51616433.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+68,- Fuel Consumption,expense,"typed part to Electricity, balance to Boiler",21830505.35,0.0,0.0,21830505.35,0.0,0.0,0.0,2538225.0,0.0,0.0,0.0,0.0,19292280.35,0.0,0.0,0.0,0.0,0.0
+72,- Free Hold Land,expense,no allocation,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+73,- Factory Building,expense,whole balance to Q,10851668.46,0.0,0.0,10851668.46,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10851668.46,0.0,0.0,0.0
+74,- Plant & Machinery,expense,whole balance to Q,44325646.31,0.0,0.0,44325646.31,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,44325646.31,0.0,0.0,0.0
+75,- Laboratory Equipments,expense,whole balance to Q,861119.97,0.0,0.0,861119.97,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,861119.97,0.0,0.0,0.0
+76,- Electrical Installations,expense,whole balance to J,2152521.94,0.0,0.0,2152521.94,0.0,0.0,0.0,2152521.94,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+77,- Furniture & Fixtures,expense,whole balance to R,347401.15,0.0,0.0,347401.15,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,347401.15,0.0,0.0
+78,- Computers,expense,whole balance to R,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+79,- Vehicle,expense,whole balance to R,281531.74,0.0,0.0,281531.74,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,281531.74,0.0,0.0
+80,- Other Equipments,expense,whole balance to R,56441.66,0.0,0.0,56441.66,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,56441.66,0.0,0.0
+81,- Intangible Assets,expense,whole balance to R,405103.99,0.0,0.0,405103.99,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,405103.99,0.0,0.0
+85,- Conveyance,expense,whole balance to R,2691802.74,0.0,0.0,2691802.74,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2691802.74,0.0,0.0
+86,- Travelling Director,expense,whole balance to R,3037376.98,0.0,0.0,3037376.98,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3037376.98,0.0,0.0
+87,- Foreign Travelling,expense,whole balance to R,501024.77,0.0,0.0,501024.77,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,501024.77,0.0,0.0
+88,- Travelling General,expense,whole balance to R,15998862.0,0.0,0.0,15998862.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,15998862.0,0.0,0.0
+92,Packing & Freight,expense,whole balance to S,149924552.59,0.0,0.0,149924552.59,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,149924552.59,0.0
+93,Commission on sales,expense,whole balance to S,22956857.37,0.0,0.0,22956857.37,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,22956857.37,0.0
+94,Advertisement and Sales promotion,expense,whole balance to S,5542852.0,0.0,0.0,5542852.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5542852.0,0.0
+95,Breakages & Damages,expense,whole balance to S,1679803.69,0.0,0.0,1679803.69,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1679803.69,0.0
+96,Travelling Expenses,expense,whole balance to S,22229066.73,0.0,0.0,22229066.73,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,22229066.73,0.0
+97,Rate Difference and Discounts,expense,whole balance to S,3163020.26,0.0,0.0,3163020.26,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3163020.26,0.0
+98,Depot Maintenance Expenses,expense,whole balance to S,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+102,EXCISE DUTY-PENALTY,expense,whole balance to R,1000.0,1000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+103,Excise Provision - Expences,expense,whole balance to R,-1418966.0,-1418966.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+104,Short /(Excess) Provision W/ff,expense,whole balance to S,790.0,790.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+105,ANNUAL CUSTODY  FEES,expense,whole balance to R,143966.0,0.0,0.0,143966.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,143966.0,0.0,0.0
+106,ANNUAL LISTING FEES,expense,whole balance to R,662500.0,0.0,0.0,662500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,662500.0,0.0,0.0
+107,DIRECTOR SITTING FEES,expense,whole balance to R,104434.0,0.0,0.0,104434.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,104434.0,0.0,0.0
+108,DRUG LICENSE FEE,expense,whole balance to Q,194450.0,0.0,0.0,194450.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,194450.0,0.0,0.0,0.0
+109,FORM FILING FEE,expense,whole balance to R,96450.0,0.0,0.0,96450.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,96450.0,0.0,0.0
+110,INSPECTION  FEES,expense,whole balance to Q,30559.58,0.0,0.0,30559.58,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,30559.58,0.0,0.0,0.0
+111,MEMBERSHIP FEE,expense,whole balance to R,31225.0,0.0,0.0,31225.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,31225.0,0.0,0.0
+112,REGISTRATION FEE,expense,whole balance to R,25772.0,0.0,0.0,25772.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,25772.0,0.0,0.0
+113,ROC FORM FILING FEES,expense,whole balance to R,225000.0,0.0,0.0,225000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,225000.0,0.0,0.0
+114,TENDER FEES,expense,whole balance to R,123489.0,0.0,0.0,123489.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,123489.0,0.0,0.0
+115,FACTORY EXPENSES,expense,whole balance to Q,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+116,MISC EXP,expense,whole balance to R,337207.84,0.0,0.0,337207.84,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,337207.84,0.0,0.0
+117,OFFICE EXP,expense,whole balance to R,224523.0,0.0,0.0,224523.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,224523.0,0.0,0.0
+118,SALES TAX EXP,expense,whole balance to S,4447041.86,0.0,0.0,4447041.86,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4447041.86,0.0
+119,BOILER EXP,expense,whole balance to O,53310.0,0.0,0.0,53310.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,53310.0,0.0,0.0,0.0,0.0,0.0
+120,BOOKS & PERIODICALS,expense,whole balance to R,2300.0,0.0,0.0,2300.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2300.0,0.0,0.0
+121,ELECTRICITY  CHARGES-OFFICE,expense,whole balance to R,36954.0,0.0,0.0,36954.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,36954.0,0.0,0.0
+122,SECURITY SERVICE,expense,whole balance to Q,445266.84,0.0,0.0,445266.84,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,445266.84,0.0,0.0,0.0
+123,GARDEN EXP,expense,whole balance to R,7580.0,0.0,0.0,7580.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7580.0,0.0,0.0
+124,INCOME-TAX  EXPS,expense,whole balance to R,260989.0,0.0,0.0,260989.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,260989.0,0.0,0.0
+125,KEYMEN POLICY PREMIUM,expense,whole balance to R,1734000.0,0.0,0.0,1734000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1734000.0,0.0,0.0
+126,LEGAL & PROFESSIONAL CHARGES,expense,whole balance to R,9889666.32,0.0,0.0,9889666.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9889666.32,0.0,0.0
+127,POLUTION EXPENSES,expense,whole balance to Q,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+128,RABBIT FOOD EXP,expense,whole balance to Q,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+129,F.D.A   EXPS,expense,whole balance to Q,271150.0,0.0,0.0,271150.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,271150.0,0.0,0.0,0.0
+130,I/D of excise duty on change in inventory,expense,no allocation,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+131,STAFF RECRUITMENT EXP,expense,whole balance to R,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+132,PROFESSIONAL TAX EXP,expense,whole balance to R,2400.0,0.0,0.0,2400.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2400.0,0.0,0.0
+133,License fees,expense,whole balance to Q,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+134,Annual Maintenance Charges,expense,whole balance to R,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+135,Others General exps.,expense,whole balance to R,110000.0,0.0,0.0,110000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,110000.0,0.0,0.0
+136,Telephone exps.,expense,whole balance to R,246435.0,0.0,0.0,246435.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,246435.0,0.0,0.0
+137,Internet exps.,expense,whole balance to R,211319.0,0.0,0.0,211319.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,211319.0,0.0,0.0
+138,Penalty - GST,expense,not considered for costing (column D),8350.0,8350.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+139,Computer exps.,expense,whole balance to R,268364.75,0.0,0.0,268364.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,268364.75,0.0,0.0
+140,KASAR & VATAV,expense,whole balance to S,-171880.49,0.0,0.0,-171880.49,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-171880.49,0.0
+141,Insurance Premium - Factory Equipment,expense,whole balance to Q,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+142,Godown Rent,expense,whole balance to Q,1344741.0,0.0,0.0,1344741.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1344741.0,0.0,0.0,0.0
+143,ROUND OFF,expense,whole balance to R,-3115.65,0.0,0.0,-3115.65,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-3115.65,0.0,0.0
+144,Rent - Jaipur,expense,whole balance to S,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+148,- Laboratory Chemicals,expense,whole balance to Q,2659680.39,0.0,0.0,2659680.39,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2659680.39,0.0,0.0,0.0
+149,- Rent,expense,whole balance to R,855326.0,0.0,0.0,855326.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,855326.0,0.0,0.0
+150,- Rates & Taxes,expense,whole balance to R,241610.68,0.0,0.0,241610.68,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,241610.68,0.0,0.0
+151,- Insurance - Other than factory,expense,whole balance to R,35330.04,0.0,0.0,35330.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,35330.04,0.0,0.0
+152,- Loading Unloading Exp.,expense,whole balance to Q,34513284.96,0.0,0.0,34513284.96,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,34513284.96,0.0,0.0,0.0
+153,- Freight Inward,expense,whole balance to Q,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+154,- Excise Duty and Service Tax Exp,expense,whole balance to R,1523626.0,0.0,0.0,1523626.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1523626.0,0.0,0.0
+155,- Printing & Stationery Exp.,expense,whole balance to R,884192.33,0.0,0.0,884192.33,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,884192.33,0.0,0.0
+156,- Vehicle Exp,expense,whole balance to R,396686.41,0.0,0.0,396686.41,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,396686.41,0.0,0.0
+157,- Bad Debts written off,expense,not considered for costing (column D),671598.36,671598.36,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+158,- Provision for doubtfull debts,expense,whole balance to R,607736.0,607736.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+159,- Foreign Exchange Gain/Loss,expense,not considered for costing (column D),1959548.6,1959548.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+160,- Donation,expense,whole balance to R,10000.0,10000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

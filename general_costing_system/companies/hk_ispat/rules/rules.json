@@ -1,0 +1,626 @@
+[
+ {
+  "id": "R-IN-01",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "All 13 source files named in the mapping are present and readable",
+  "check_gu": "મેપિંગમાં નામ આપેલી બધી 13 સ્ત્રોત ફાઇલ હાજર છે અને વાંચી શકાય છે",
+  "source": "data/company_source/"
+ },
+ {
+  "id": "R-IN-04",
+  "scope": "company",
+  "group": "inputs",
+  "check_en": "Source file copies are unchanged (SHA256SUMS)",
+  "check_gu": "સ્ત્રોત ફાઇલની નકલ બદલાઈ નથી (SHA256SUMS)",
+  "source": "data/company_source/SHA256SUMS"
+ },
+ {
+  "id": "R-IN-02",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "Trial balance: total debit equals total credit",
+  "check_gu": "ટ્રાયલ બેલેન્સ: કુલ ઉધાર કુલ જમા જેટલી છે",
+  "source": "supplied files"
+ },
+ {
+  "id": "R-IN-03-sales_gst_register",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "05_input_sales_gst_register.xlsx: sum of lines equals its Grand Total (quantity and gross total)",
+  "check_gu": "05_input_sales_gst_register.xlsx: લીટીઓનો સરવાળો તેના Grand Total જેટલો છે (જથ્થો અને કુલ રકમ)",
+  "source": "05_input_sales_gst_register.xlsx 'Sales -GST Register'"
+ },
+ {
+  "id": "R-IN-03-rm_purchase_gst",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "06_input_raw_material_purchase_gst_18.xlsx: sum of lines equals its Grand Total (quantity and gross total)",
+  "check_gu": "06_input_raw_material_purchase_gst_18.xlsx: લીટીઓનો સરવાળો તેના Grand Total જેટલો છે (જથ્થો અને કુલ રકમ)",
+  "source": "06_input_raw_material_purchase_gst_18.xlsx 'Sheet1'"
+ },
+ {
+  "id": "R-IN-03-sales_gst_ledger",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "07_input_sales_gst_18_ledger.xlsx: sum of lines equals its Grand Total (quantity and gross total)",
+  "check_gu": "07_input_sales_gst_18_ledger.xlsx: લીટીઓનો સરવાળો તેના Grand Total જેટલો છે (જથ્થો અને કુલ રકમ)",
+  "source": "07_input_sales_gst_18_ledger.xlsx 'Sales - GST - 18%'"
+ },
+ {
+  "id": "R-IN-03-sales_interstate",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "09_input_sales_inter_state_18.xlsx: sum of lines equals its Grand Total (quantity and gross total)",
+  "check_gu": "09_input_sales_inter_state_18.xlsx: લીટીઓનો સરવાળો તેના Grand Total જેટલો છે (જથ્થો અને કુલ રકમ)",
+  "source": "09_input_sales_inter_state_18.xlsx 'Sales ( Inter State ) - 18%'"
+ },
+ {
+  "id": "R-IN-03-purchase_register",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "10_input_purchase_register.xlsx: sum of lines equals its Grand Total (quantity and gross total)",
+  "check_gu": "10_input_purchase_register.xlsx: લીટીઓનો સરવાળો તેના Grand Total જેટલો છે (જથ્થો અને કુલ રકમ)",
+  "source": "10_input_purchase_register.xlsx 'Purchase Register'"
+ },
+ {
+  "id": "R-IN-03-sales_4pct",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "11_input_sales_4pct.xlsx: sum of lines equals its Grand Total (quantity and gross total)",
+  "check_gu": "11_input_sales_4pct.xlsx: લીટીઓનો સરવાળો તેના Grand Total જેટલો છે (જથ્થો અને કુલ રકમ)",
+  "source": "11_input_sales_4pct.xlsx 'Sales @ 4%'"
+ },
+ {
+  "id": "R-IN-03-rm_purchase_apr_jun",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "12_input_raw_material_purchase_apr_jun.xlsx: sum of lines equals its Grand Total (quantity and gross total)",
+  "check_gu": "12_input_raw_material_purchase_apr_jun.xlsx: લીટીઓનો સરવાળો તેના Grand Total જેટલો છે (જથ્થો અને કુલ રકમ)",
+  "source": "12_input_raw_material_purchase_apr_jun.xlsx 'RAW MATERAIL (Purchase)'"
+ },
+ {
+  "id": "R-QTY-01-RM",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "Raw material purchases: Apr-Jun ledger + GST ledger quantity = Qty C8",
+  "check_gu": "કાચા માલની ખરીદી: એપ્રિલ-જૂન ખાતું + GST ખાતાનો જથ્થો = Qty C8",
+  "source": "12_input_raw_material_purchase_apr_jun.xlsx, 06_input_raw_material_purchase_gst_18.xlsx, Qty!C8"
+ },
+ {
+  "id": "R-TB-RM",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "Raw material purchase value: Apr-Jun ledger + GST ledger = Control C11",
+  "check_gu": "કાચા માલની ખરીદીની રકમ: એપ્રિલ-જૂન ખાતું + GST ખાતું = Control C11",
+  "source": "input ledgers, Control!C11"
+ },
+ {
+  "id": "R-TB-RM-PR",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "Purchase Register note H3314 (RM Apr-Jun + GST) = Control C11",
+  "check_gu": "Purchase Registerની નોંધ H3314 (કાચો માલ એપ્રિલ-જૂન + GST) = Control C11",
+  "source": "10_input_purchase_register.xlsx H3314, Control!C11"
+ },
+ {
+  "id": "R-QTY-01-STOCK",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "Stock Summary raw material inward quantity = Qty C8 purchases",
+  "check_gu": "સ્ટોક સારાંશમાં કાચા માલની આવકનો જથ્થો = Qty C8 ખરીદી",
+  "source": "08_input_stock_summary.xlsx E32, Qty!C8"
+ },
+ {
+  "id": "R-QTY-02",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "Raw material consumed = opening + purchases - returns - closing (Qty C16)",
+  "check_gu": "વપરાયેલો કાચો માલ = શરૂઆત + ખરીદી - પરત - અંતિમ સ્ટોક (Qty C16)",
+  "source": "Qty!C6:C16"
+ },
+ {
+  "id": "R-QTY-03",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "Stock Summary raw material outward quantity = Qty C16 consumption",
+  "check_gu": "સ્ટોક સારાંશમાં કાચા માલની જાવકનો જથ્થો = Qty C16 વપરાશ",
+  "source": "08_input_stock_summary.xlsx H32, Qty!C16"
+ },
+ {
+  "id": "R-QTY-05-BURN",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "Burning loss (consumption - net production) is not negative",
+  "check_gu": "બર્નિંગ લૉસ (વપરાશ - ચોખ્ખું ઉત્પાદન) ઋણ નથી",
+  "source": "Qty!C16:C21"
+ },
+ {
+  "id": "R-QTY-06-tmt_6",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "TMT Bars 6 MM: production + opening - closing = quantity sold",
+  "check_gu": "TMT Bars 6 MM: ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાયેલો જથ્થો",
+  "source": "Qty row 41"
+ },
+ {
+  "id": "R-QTY-06-tmt_8",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "TMT Bars 8 MM: production + opening - closing = quantity sold",
+  "check_gu": "TMT Bars 8 MM: ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાયેલો જથ્થો",
+  "source": "Qty row 42"
+ },
+ {
+  "id": "R-QTY-06-tmt_10",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "TMT Bars 10 MM: production + opening - closing = quantity sold",
+  "check_gu": "TMT Bars 10 MM: ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાયેલો જથ્થો",
+  "source": "Qty row 43"
+ },
+ {
+  "id": "R-QTY-06-tmt_12",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "TMT Bars 12 MM: production + opening - closing = quantity sold",
+  "check_gu": "TMT Bars 12 MM: ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાયેલો જથ્થો",
+  "source": "Qty row 44"
+ },
+ {
+  "id": "R-QTY-06-tmt_16",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "TMT Bars 16 MM: production + opening - closing = quantity sold",
+  "check_gu": "TMT Bars 16 MM: ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાયેલો જથ્થો",
+  "source": "Qty row 45"
+ },
+ {
+  "id": "R-QTY-06-tmt_20",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "TMT Bars 20 MM: production + opening - closing = quantity sold",
+  "check_gu": "TMT Bars 20 MM: ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાયેલો જથ્થો",
+  "source": "Qty row 46"
+ },
+ {
+  "id": "R-QTY-06-tmt_25",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "TMT Bars 25 MM: production + opening - closing = quantity sold",
+  "check_gu": "TMT Bars 25 MM: ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાયેલો જથ્થો",
+  "source": "Qty row 47"
+ },
+ {
+  "id": "R-QTY-06-tmt_28",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "TMT Bars 28 MM: production + opening - closing = quantity sold",
+  "check_gu": "TMT Bars 28 MM: ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાયેલો જથ્થો",
+  "source": "Qty row 48"
+ },
+ {
+  "id": "R-QTY-06-tmt_32",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "TMT Bars 32 MM: production + opening - closing = quantity sold",
+  "check_gu": "TMT Bars 32 MM: ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાયેલો જથ્થો",
+  "source": "Qty row 49"
+ },
+ {
+  "id": "R-QTY-06-round",
+  "scope": "general",
+  "group": "quantities",
+  "check_en": "Round Bar: production + opening - closing = quantity sold",
+  "check_gu": "Round Bar: ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાયેલો જથ્થો",
+  "source": "Qty row 50"
+ },
+ {
+  "id": "R-QTY-07",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "Qty C34 'Check to be zero' (71,246 - scrap sales - finished goods sales) is zero",
+  "check_gu": "Qty C34 'Check to be zero' (71,246 - ભંગારનું વેચાણ - તૈયાર માલનું વેચાણ) શૂન્ય છે",
+  "source": "Qty!C34"
+ },
+ {
+  "id": "R-STK-tmt_6",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "TMT Bars 6 MM: Stock Summary quantities agree with Qty sheet",
+  "check_gu": "TMT Bars 6 MM: સ્ટોક સારાંશનો જથ્થો Qty પત્રક સાથે મળે છે",
+  "source": "08_input_stock_summary.xlsx row 23, Qty row 41"
+ },
+ {
+  "id": "R-STK-tmt_8",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "TMT Bars 8 MM: Stock Summary quantities agree with Qty sheet",
+  "check_gu": "TMT Bars 8 MM: સ્ટોક સારાંશનો જથ્થો Qty પત્રક સાથે મળે છે",
+  "source": "08_input_stock_summary.xlsx row 24, Qty row 42"
+ },
+ {
+  "id": "R-STK-tmt_10",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "TMT Bars 10 MM: Stock Summary quantities agree with Qty sheet",
+  "check_gu": "TMT Bars 10 MM: સ્ટોક સારાંશનો જથ્થો Qty પત્રક સાથે મળે છે",
+  "source": "08_input_stock_summary.xlsx row 17, Qty row 43"
+ },
+ {
+  "id": "R-STK-tmt_12",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "TMT Bars 12 MM: Stock Summary quantities agree with Qty sheet",
+  "check_gu": "TMT Bars 12 MM: સ્ટોક સારાંશનો જથ્થો Qty પત્રક સાથે મળે છે",
+  "source": "08_input_stock_summary.xlsx row 18, Qty row 44"
+ },
+ {
+  "id": "R-STK-tmt_16",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "TMT Bars 16 MM: Stock Summary quantities agree with Qty sheet",
+  "check_gu": "TMT Bars 16 MM: સ્ટોક સારાંશનો જથ્થો Qty પત્રક સાથે મળે છે",
+  "source": "08_input_stock_summary.xlsx row 19, Qty row 45"
+ },
+ {
+  "id": "R-STK-tmt_20",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "TMT Bars 20 MM: Stock Summary quantities agree with Qty sheet",
+  "check_gu": "TMT Bars 20 MM: સ્ટોક સારાંશનો જથ્થો Qty પત્રક સાથે મળે છે",
+  "source": "08_input_stock_summary.xlsx row 20, Qty row 46"
+ },
+ {
+  "id": "R-STK-tmt_25",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "TMT Bars 25 MM: Stock Summary quantities agree with Qty sheet",
+  "check_gu": "TMT Bars 25 MM: સ્ટોક સારાંશનો જથ્થો Qty પત્રક સાથે મળે છે",
+  "source": "08_input_stock_summary.xlsx row 21, Qty row 47"
+ },
+ {
+  "id": "R-STK-tmt_28",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "TMT Bars 28 MM: Stock Summary quantities agree with Qty sheet",
+  "check_gu": "TMT Bars 28 MM: સ્ટોક સારાંશનો જથ્થો Qty પત્રક સાથે મળે છે",
+  "source": "08_input_stock_summary.xlsx row 15, Qty row 48"
+ },
+ {
+  "id": "R-STK-tmt_32",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "TMT Bars 32 MM: Stock Summary quantities agree with Qty sheet",
+  "check_gu": "TMT Bars 32 MM: સ્ટોક સારાંશનો જથ્થો Qty પત્રક સાથે મળે છે",
+  "source": "08_input_stock_summary.xlsx row 22, Qty row 49"
+ },
+ {
+  "id": "R-STK-round",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "Round Bar: Stock Summary quantities agree with Qty sheet",
+  "check_gu": "Round Bar: સ્ટોક સારાંશનો જથ્થો Qty પત્રક સાથે મળે છે",
+  "source": "08_input_stock_summary.xlsx row 14, Qty row 50"
+ },
+ {
+  "id": "R-STK-FG-OPEN",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "Stock Summary finished goods opening + Kay 2 opening = Qty C27 opening finished goods",
+  "check_gu": "સ્ટોક સારાંશનો તૈયાર માલનો શરૂઆતનો સ્ટોક + Kay 2નો શરૂઆતનો સ્ટોક = Qty C27",
+  "source": "Stock Summary B13, B25; Qty!C27"
+ },
+ {
+  "id": "R-STK-FG-PROD",
+  "scope": "company",
+  "group": "quantities",
+  "check_en": "Stock Summary finished goods inward quantity = Qty C25 finished goods production",
+  "check_gu": "સ્ટોક સારાંશમાં તૈયાર માલની આવક = Qty C25 તૈયાર માલનું ઉત્પાદન",
+  "source": "Stock Summary E13; Qty!C25"
+ },
+ {
+  "id": "R-SAL-04",
+  "scope": "general",
+  "group": "sales",
+  "check_en": "Net sales in input ledgers (Sales @ 4% Excise-Sales + GST register local + inter-state) = net sales of finished goods and scrap (Qty J61)",
+  "check_gu": "input ખાતાંનું ચોખ્ખું વેચાણ (Sales @ 4% Excise-Sales + GST રજિસ્ટર સ્થાનિક + આંતરરાજ્ય) = તૈયાર માલ અને ભંગારનું ચોખ્ખું વેચાણ (Qty J61)",
+  "source": "11_input_sales_4pct.xlsx, 05_input_sales_gst_register.xlsx, Qty!J61"
+ },
+ {
+  "id": "R-SAL-03-INTERSTATE",
+  "scope": "general",
+  "group": "sales",
+  "check_en": "Inter-state sales ledger = inter-state column of the Sales GST Register",
+  "check_gu": "આંતરરાજ્ય વેચાણ ખાતું = Sales GST Registerનું આંતરરાજ્ય ખાનું",
+  "source": "09 and 05"
+ },
+ {
+  "id": "R-SAL-03-GSTLEDGER",
+  "scope": "general",
+  "group": "sales",
+  "check_en": "Sales GST 18% ledger, voucher 'Sales -GST' = Sales GST Register local sales column",
+  "check_gu": "Sales GST 18% ખાતું, 'Sales -GST' વાઉચર = Sales GST Registerનું સ્થાનિક વેચાણ ખાનું",
+  "source": "07 and 05"
+ },
+ {
+  "id": "R-SAL-03-TRADING",
+  "scope": "general",
+  "group": "sales",
+  "check_en": "Trading sales in input ledgers (net of excise) = Control trading sales C116 less trading excise C29",
+  "check_gu": "input ખાતાંનું ટ્રેડિંગ વેચાણ (એક્સાઇઝ બાદ) = Controlનું ટ્રેડિંગ વેચાણ C116 બાદ ટ્રેડિંગ એક્સાઇઝ C29",
+  "source": "11, 07, Control C116, C29"
+ },
+ {
+  "id": "R-SAL-01-QTY",
+  "scope": "general",
+  "group": "sales",
+  "check_en": "Sales quantity in input ledgers (Sales @ 4% Excise-Sales + Sales GST Register) = finished goods + scrap sales quantity",
+  "check_gu": "input ખાતાંનો વેચાણ જથ્થો (Sales @ 4% Excise-Sales + Sales GST Register) = તૈયાર માલ + ભંગારનો વેચાણ જથ્થો",
+  "source": "11, 05, Qty C33, D33"
+ },
+ {
+  "id": "R-SAL-01-STOCK",
+  "scope": "general",
+  "group": "sales",
+  "check_en": "Stock Summary finished goods outward value = Qty H51 sales realisation as per stock summary",
+  "check_gu": "સ્ટોક સારાંશમાં તૈયાર માલની જાવકની રકમ = Qty H51 સ્ટોક સારાંશ પ્રમાણે વેચાણ",
+  "source": "Stock Summary J13; Qty H51"
+ },
+ {
+  "id": "R-ALC-01",
+  "scope": "general",
+  "group": "allocation",
+  "check_en": "Rebuilt Control allocation equals the company's Control sheet (columns D to K)",
+  "check_gu": "ફરી કરેલી Control વહેંચણી કંપનીના Control પત્રક સાથે મળે છે (D થી K ખાનાં)",
+  "source": "Control"
+ },
+ {
+  "id": "R-ALC-02",
+  "scope": "general",
+  "group": "allocation",
+  "check_en": "Control check column L is zero on every row",
+  "check_gu": "Controlનું તપાસ ખાનું L દરેક લીટીમાં શૂન્ય છે",
+  "source": "Control column L"
+ },
+ {
+  "id": "R-ALC-03",
+  "scope": "general",
+  "group": "allocation",
+  "check_en": "Power allocation shares 95% + 4% + 1% add to 100%",
+  "check_gu": "પાવર વહેંચણીના હિસ્સા 95% + 4% + 1%નો સરવાળો 100% છે",
+  "source": "Control F131, G131, I131"
+ },
+ {
+  "id": "R-ALC-04",
+  "scope": "general",
+  "group": "allocation",
+  "check_en": "Rebuilt cost pools (summary C154:C174) equal the Control summary",
+  "check_gu": "ફરી ગણેલા ખર્ચના કુલ આંકડા (સારાંશ C154:C174) Controlના સારાંશ સાથે મળે છે",
+  "source": "Control C154:C174"
+ },
+ {
+  "id": "R-ALC-05",
+  "scope": "general",
+  "group": "allocation",
+  "check_en": "Salary and wages split 82% manufacturing, 12% plant overheads, 6% admin",
+  "check_gu": "પગાર અને વેતનની વહેંચણી 82% ઉત્પાદન, 12% પ્લાન્ટ ઉપરી ખર્ચ, 6% વહીવટી",
+  "source": "Control F49, G49, I49"
+ },
+ {
+  "id": "R-ALC-06",
+  "scope": "general",
+  "group": "allocation",
+  "check_en": "Freight inward: trading part D26 + manufacturing part F26 = C26",
+  "check_gu": "આવક માલનું ભાડું: ટ્રેડિંગ ભાગ D26 + ઉત્પાદન ભાગ F26 = C26",
+  "source": "Control C26, D26, F26"
+ },
+ {
+  "id": "R-ALC-07",
+  "scope": "company",
+  "group": "allocation",
+  "check_en": "Interest on income tax is excluded from costing",
+  "check_gu": "આવકવેરા પરનું વ્યાજ પડતરમાંથી બાકાત છે",
+  "source": "Control C59, D59, K59; Reco D26"
+ },
+ {
+  "id": "R-PRD-01",
+  "scope": "general",
+  "group": "products",
+  "check_en": "Rebuilt size-wise costing equals the company Costing sheet",
+  "check_gu": "ફરી ગણેલી સાઇઝ પ્રમાણેની પડતર કંપનીના Costing પત્રક સાથે મળે છે",
+  "source": "Costing"
+ },
+ {
+  "id": "R-PRD-02",
+  "scope": "general",
+  "group": "products",
+  "check_en": "Total cost of production = Costing T19 check (Control RM + manufacturing - scrap credit)",
+  "check_gu": "કુલ ઉત્પાદન પડતર = Costing T19 તપાસ",
+  "source": "Costing T19"
+ },
+ {
+  "id": "R-PRD-03",
+  "scope": "general",
+  "group": "products",
+  "check_en": "Total margin = Costing S39 check",
+  "check_gu": "કુલ નફો = Costing S39 તપાસ",
+  "source": "Costing S39"
+ },
+ {
+  "id": "R-PRD-04",
+  "scope": "company",
+  "group": "products",
+  "check_en": "Sum of size-wise net sales = net sales of finished goods (Qty J59)",
+  "check_gu": "સાઇઝ પ્રમાણેના ચોખ્ખા વેચાણનો સરવાળો = તૈયાર માલનું ચોખ્ખું વેચાણ (Qty J59)",
+  "source": "Qty I41:I50, J59"
+ },
+ {
+  "id": "R-PRD-05",
+  "scope": "company",
+  "group": "products",
+  "check_en": "Closing stock adjustment in Costing I22 is explained",
+  "check_gu": "Costing I22ની અંતિમ સ્ટોક ગોઠવણની સમજૂતી છે",
+  "source": "Costing I22; Purchase Register I3311, H3315"
+ },
+ {
+  "id": "R-PRD-06",
+  "scope": "company",
+  "group": "products",
+  "check_en": "Selling and distribution overhead basis agrees with the cost accounting policy",
+  "check_gu": "વેચાણ અને વિતરણ ઉપરી ખર્ચનો આધાર પડતર હિસાબી પૉલિસી સાથે મળે છે",
+  "source": "Policy A3 C33; Costing M26 formula; Control C173"
+ },
+ {
+  "id": "R-REC-01",
+  "scope": "general",
+  "group": "reconciliation",
+  "check_en": "Rebuilt financial profit = Control C126 profit before tax",
+  "check_gu": "ફરી ગણેલો નાણાકીય નફો = Control C126 કર પહેલાંનો નફો",
+  "source": "Control C126"
+ },
+ {
+  "id": "R-REC-02",
+  "scope": "company",
+  "group": "reconciliation",
+  "check_en": "Rebuilt cost profit = Reco E13 cost profit",
+  "check_gu": "ફરી ગણેલો પડતર નફો = Reco E13 પડતર નફો",
+  "source": "Reco E13"
+ },
+ {
+  "id": "R-REC-03",
+  "scope": "general",
+  "group": "reconciliation",
+  "check_en": "Rebuilt financial profit = Reco E40 financial profit",
+  "check_gu": "ફરી ગણેલો નાણાકીય નફો = Reco E40 નાણાકીય નફો",
+  "source": "Reco E40"
+ },
+ {
+  "id": "R-REC-04",
+  "scope": "company",
+  "group": "reconciliation",
+  "check_en": "Reco check F43 (Control profit - reconciled profit) is zero",
+  "check_gu": "Reco તપાસ F43 (Controlનો નફો - મેળવેલો નફો) શૂન્ય છે",
+  "source": "Reco F43"
+ },
+ {
+  "id": "R-REC-05",
+  "scope": "company",
+  "group": "reconciliation",
+  "check_en": "Control C128 (typed 26,319,085 - C126) is zero",
+  "check_gu": "Control C128 (લખેલ 26,319,085 - C126) શૂન્ય છે",
+  "source": "Control C128"
+ },
+ {
+  "id": "R-ANX-D1",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure D1 total margin = rebuilt cost profit",
+  "check_gu": "જોડાણ D1નો કુલ નફો = ફરી ગણેલો પડતર નફો",
+  "source": "Annexure D1 E17"
+ },
+ {
+  "id": "R-ANX-D1-TMT",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure D1 TMT Bars margin = rebuilt TMT margin",
+  "check_gu": "જોડાણ D1 TMT Bars નફો = ફરી ગણેલો TMT નફો",
+  "source": "Annexure D1 E14"
+ },
+ {
+  "id": "R-ANX-D1-ROUND",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure D1 Round Bar margin = rebuilt Round Bar margin",
+  "check_gu": "જોડાણ D1 Round Bar નફો = ફરી ગણેલો Round Bar નફો",
+  "source": "Annexure D1 E15"
+ },
+ {
+  "id": "R-ANX-D2",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure D2 financial profit = rebuilt financial profit",
+  "check_gu": "જોડાણ D2 નાણાકીય નફો = ફરી ગણેલો નાણાકીય નફો",
+  "source": "Annexure D2 D36"
+ },
+ {
+  "id": "R-ANX-B2-TMT",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure B2 TMT cost statement agrees with rebuilt costing",
+  "check_gu": "જોડાણ B2 TMT પડતર પત્રક ફરી ગણેલી પડતર સાથે મળે છે",
+  "source": "Annexure B2 tmt"
+ },
+ {
+  "id": "R-ANX-B2-ROUND",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure B2 ROUND cost statement agrees with rebuilt costing",
+  "check_gu": "જોડાણ B2 ROUND પડતર પત્રક ફરી ગણેલી પડતર સાથે મળે છે",
+  "source": "Annexure B2 round"
+ },
+ {
+  "id": "R-ANX-B1-EXCISE",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "B1 production as per excise records agrees with actual production",
+  "check_gu": "B1 એક્સાઇઝ રેકોર્ડ પ્રમાણેનું ઉત્પાદન ખરેખર ઉત્પાદન સાથે મળે છે",
+  "source": "Annexure B1 D28, E28, D23, E23"
+ },
+ {
+  "id": "R-ANX-B1-AR",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "B1 quantities as per annual report agree with cost audit report quantities",
+  "check_gu": "B1 વાર્ષિક અહેવાલ પ્રમાણેનો જથ્થો પડતર ઑડિટ અહેવાલના જથ્થા સાથે મળે છે",
+  "source": "Annexure B1 L40:O43"
+ },
+ {
+  "id": "R-ANX-PROFORMA",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Proforma B/C labelled 'TMT Bars' covers TMT Bars only",
+  "check_gu": "'TMT Bars' લખેલ Proforma B/C ફક્ત TMT Barsનું છે",
+  "source": "Proforma-B,C D12, E26"
+ },
+ {
+  "id": "R-ANX-PARTC",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure Part C sheets have no error cells",
+  "check_gu": "જોડાણના Part C પત્રકમાં ભૂલનાં ખાનાં નથી",
+  "source": "Annexure C1, Part C (2), Part C (2A,B,C)"
+ },
+ {
+  "id": "H-YR-01",
+  "scope": "company",
+  "group": "year",
+  "check_en": "Year labels agree across the supplied files",
+  "check_gu": "આપેલી ફાઇલોમાં વર્ષનાં લખાણ એકસરખાં છે",
+  "source": "07c_year_labels.csv"
+ },
+ {
+  "id": "H-INFO-01",
+  "scope": "company",
+  "group": "inputs",
+  "check_en": "Inputs used for calculation",
+  "check_gu": "ગણતરીમાં વપરાયેલા input",
+  "source": "supplied files"
+ },
+ {
+  "id": "H-INFO-02",
+  "scope": "company",
+  "group": "policy",
+  "check_en": "Raw material and related party",
+  "check_gu": "કાચો માલ અને સંબંધિત પક્ષ",
+  "source": "Policy A3 C19; Annexure D5"
+ },
+ {
+  "id": "H-INFO-03",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure D5 related party purchase value vs purchase ledgers",
+  "check_gu": "જોડાણ D5 સંબંધિત પક્ષની ખરીદીની રકમ અને ખરીદી ખાતાં",
+  "source": "Annexure D5 I9"
+ }
+]

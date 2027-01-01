@@ -1,0 +1,678 @@
+{
+  "company": "hk_ispat",
+  "company_name": "HK Ispat Private Limited, Godhra",
+  "status": "DRAFT FOR CMA REVIEW - not signed, not filed, not sent",
+  "financial_year": "NOT SETTLED (REVIEW)",
+  "industry": "steel",
+  "method": "hk_sizewise_control_costing",
+  "knowledge_used": {
+    "general_costing": 4,
+    "industry": 14,
+    "company": 22
+  },
+  "rule_counts": {
+    "PASS": 56,
+    "INFO": 5,
+    "REVIEW": 17,
+    "FAIL": 0
+  },
+  "rule_scope": {
+    "general": 43,
+    "company": 35
+  },
+  "control_differences": 0,
+  "product_values_compared": 319,
+  "product_mismatches": 0,
+  "product_mismatch_list": [],
+  "groups": {
+    "tmt": {
+      "production": 66791.04,
+      "hours": 9709.5537,
+      "rm_qty": 68837.4283,
+      "rm_cost": 2041409721.9954,
+      "rm_expenses": 0.0,
+      "power_units": 9602727.4286,
+      "power": 70163825.0071,
+      "salaries": 3457149.8146,
+      "direct_expenses": 1815654.7096,
+      "stores": 40805590.1092,
+      "repairs": 0.0,
+      "royalty": 0.0,
+      "depreciation": 5788693.5276,
+      "production_oh": 6996167.2559,
+      "scrap_credit": -24299780.1495,
+      "cost_of_production": 2146137022.2699,
+      "opening_qty": 5016.94,
+      "opening_value": 149619625.1104,
+      "closing_qty": 3465.04,
+      "closing_value": 134931991.9197,
+      "sold_qty": 68342.94,
+      "cogs": 2160824655.4606,
+      "admin": 3101149.1427,
+      "selling": 32336943.335,
+      "finance": 16399609.0361,
+      "cost_of_sales": 2212662356.9744,
+      "net_sales": 2244933262.5731,
+      "margin": 32270905.5987
+    },
+    "round": {
+      "production": 1138.878,
+      "hours": 227.7756,
+      "rm_qty": 1173.7717,
+      "rm_cost": 34808810.0046,
+      "rm_expenses": 0.0,
+      "power_units": 225269.5714,
+      "power": 1645967.2429,
+      "salaries": 81100.9854,
+      "direct_expenses": 42593.2904,
+      "stores": 957254.8908,
+      "repairs": 0.0,
+      "royalty": 0.0,
+      "depreciation": 135796.4724,
+      "production_oh": 121822.7441,
+      "scrap_credit": -414344.2746,
+      "cost_of_production": 37379001.356,
+      "opening_qty": 0.912,
+      "opening_value": 25365.0941,
+      "closing_qty": 0.0,
+      "closing_value": 0.0,
+      "sold_qty": 1139.79,
+      "cogs": 37404366.4501,
+      "admin": 52878.8073,
+      "selling": 539299.665,
+      "finance": 283880.9639,
+      "cost_of_sales": 38280425.8863,
+      "net_sales": 34658672.4128,
+      "margin": -3621753.4734
+    }
+  },
+  "totals": {
+    "production": 67929.918,
+    "hours": 9937.3293,
+    "rm_qty": 70011.2,
+    "rm_cost": 2076218532.0,
+    "rm_expenses": 0.0,
+    "power_units": 9827997.0,
+    "power": 71809792.25,
+    "salaries": 3538250.8,
+    "direct_expenses": 1858248.0,
+    "stores": 41762845.0,
+    "repairs": 0.0,
+    "royalty": 0.0,
+    "depreciation": 5924490.0,
+    "production_oh": 7117990.0,
+    "scrap_credit": -24714124.4241,
+    "cost_of_production": 2183516023.6259,
+    "opening_qty": 5017.852,
+    "opening_value": 149644990.2045,
+    "closing_qty": 3465.04,
+    "closing_value": 134931991.9197,
+    "sold_qty": 69482.73,
+    "cogs": 2198229021.9107,
+    "admin": 3154027.95,
+    "selling": 32876243.0,
+    "finance": 16683490.0,
+    "cost_of_sales": 2250942782.8607,
+    "net_sales": 2279591934.9859,
+    "margin": 28649152.1253
+  },
+  "pools": {
+    "rm_consumed": 2076218532.0,
+    "rm_purchase_expenses": 0.0,
+    "power": 71809792.25,
+    "employees": 3538250.8,
+    "direct_expenses": 1858248.0,
+    "stores": 41762845.0,
+    "repairs": 0.0,
+    "royalty": 0.0,
+    "depreciation": 5924490.0,
+    "other_production_oh": 7117990.0,
+    "admin": 3154027.95,
+    "selling": 32876243.0,
+    "finance": 16683490.0,
+    "not_considered": -16936252.08,
+    "mfg_subtotal": 132011616.05
+  },
+  "quantities": {
+    "rm_opening": 98.525,
+    "rm_purchase": 70428.345,
+    "rm_returns": 0.0,
+    "rm_closing": 515.67,
+    "rm_consumed": 70011.2,
+    "net_production": 69680.263,
+    "burning_loss": 330.937,
+    "fg_production": 67929.918,
+    "scrap_production": 1750.345,
+    "fg_opening": 5017.852,
+    "scrap_opening": 77.59,
+    "fg_closing": 3465.04,
+    "scrap_closing": 65.0,
+    "fg_sales": 69482.73,
+    "scrap_sales": 1762.935,
+    "check_zero": 0.335,
+    "rebuilt_rm_consumed": 70011.2,
+    "rebuilt_burning_loss": 330.937,
+    "sales_block": {
+      "fg_gross": 2347680392.0,
+      "fg_excise": 68088457.01406847,
+      "fg_net": 2279591934.9859314,
+      "scrap_gross": 25377747.0,
+      "scrap_excise": 770436.9859315337,
+      "scrap_net": 24607310.014068466,
+      "total_gross": 2373058139.0,
+      "total_excise": 68858894.0,
+      "total_net": 2304199245.0
+    }
+  },
+  "reconciliation": {
+    "tmt_margin": 32270905.5987,
+    "round_margin": -3621753.4734,
+    "cost_profit": 28649152.1253,
+    "incomes": {
+      "trading_margin": 5119827.0,
+      "iso_subsidy": 2659890.0,
+      "amt_written_off": -252.0,
+      "excise_stock": -19078934.0
+    },
+    "incomes_total": -11299469.0,
+    "expenses": {
+      "interest_income_tax": 0.0,
+      "preliminary": 0.0,
+      "sundry_written_off": 0.0,
+      "donation": -21000.0,
+      "loss_sale_vehicle": -43613.0,
+      "shortage": -62760.0
+    },
+    "expenses_total": -127373.0,
+    "stock_valuation_difference": 9096773.7947,
+    "financial_profit_rebuilt": 26319083.92,
+    "company_financial_profit": 26319083.92,
+    "check": 0.0,
+    "company_check": 0.0,
+    "company_reco": {
+      "tmt_margin": 32270905.5987,
+      "round_margin": -3621753.4734,
+      "cost_profit": 28649152.1253,
+      "trading_margin": 5119827.0,
+      "iso_subsidy": 2659890.0,
+      "amt_written_off": -252.0,
+      "excise_stock": -19078934.0,
+      "incomes_total": -11299469.0,
+      "interest_income_tax": 0.0,
+      "preliminary": 0.0,
+      "sundry_written_off": 0.0,
+      "donation": -21000.0,
+      "loss_sale_vehicle": -43613.0,
+      "shortage": -62760.0,
+      "expenses_total": -127373.0,
+      "stock_costing": -33685117.8747,
+      "stock_accounts": -24588344.08,
+      "stock_difference": 9096773.7947,
+      "financial_profit": 26319083.92,
+      "check_financial": 26319083.92,
+      "check": 0.0
+    }
+  },
+  "annexure": {
+    "a4": {
+      "tmt_revenue": 2244933262.573083,
+      "round_revenue": 34658672.41284828,
+      "scrap_revenue": 24607310.014068466,
+      "subtotal": 2304199245,
+      "trading": 115500046,
+      "net_revenue": 2419699291,
+      "other_income": 3059647,
+      "total_revenue": 2422758938,
+      "excise_difference": 70642683,
+      "excise_turnover": 581145081,
+      "audited_income": 2493401621,
+      "excise_in_mfg": -70642683
+    },
+    "b1": {
+      "capacity": 84000,
+      "tmt_production": 66791.04,
+      "round_production": 1138.878,
+      "tmt_excise_production": 16429.775,
+      "round_excise_production": 1071.918,
+      "utilisation": 80.86894999999998,
+      "tmt_stock_change": 1551.8999999999999,
+      "round_stock_change": 0.912,
+      "tmt_sold": 68342.93999999999,
+      "round_sold": 1139.79,
+      "annual_report": {
+        "opening": 5096,
+        "production": 69680,
+        "sales": 71246,
+        "closing": 3530
+      },
+      "car": {
+        "opening": 5017.852,
+        "production": 67929.91799999999,
+        "sales": 69482.72999999998,
+        "closing": 3465.04
+      },
+      "car_scrap": {
+        "opening": 77.59,
+        "production": 1750.345,
+        "sales": 1762.935,
+        "closing": 65
+      },
+      "check": {
+        "opening": 0.5580000000001348,
+        "production": -0.26299999999059764,
+        "sales": 0.335000000018681,
+        "closing": -0.03999999999996362
+      }
+    },
+    "b2_tmt": {
+      "production": 66791.04,
+      "sold": 68342.93999999999,
+      "materials": 2041409721.9954438,
+      "utilities": 70163825.0071043,
+      "employees": 3457149.8145846087,
+      "direct_expenses": 1815654.7095678526,
+      "stores": 40805590.10917932,
+      "repairs": 0,
+      "royalty": 0,
+      "depreciation": 5788693.527606458,
+      "production_oh": 6996167.255888438,
+      "recoveries": -24299780.149490748,
+      "cost_of_production": 2146137022.269884,
+      "stock_adjustment": 14687633.190666575,
+      "cost_of_goods_sold": 2160824655.460551,
+      "admin": 3101149.142702749,
+      "selling": 32336943.335047722,
+      "finance": 16399609.036093717,
+      "cost_of_sales": 2212662356.974395,
+      "net_sales": 2244933262.573083,
+      "margin": 32270905.598688126,
+      "ingots_qty": 68837.42829850024,
+      "ingots_rate": 29655.519859679593,
+      "power_units": 9663225.866795246,
+      "power_rate": 7.094469834494253,
+      "power_amount": 68555464.41588345,
+      "other_power": 1608360.5912208557
+    },
+    "b2_round": {
+      "production": 1138.878,
+      "sold": 1139.79,
+      "materials": 34808810.00455641,
+      "utilities": 1645967.2428956907,
+      "employees": 81100.98541539049,
+      "direct_expenses": 42593.2904321476,
+      "stores": 957254.8908206886,
+      "repairs": 0,
+      "royalty": 0,
+      "depreciation": 135796.4723935417,
+      "production_oh": 121822.74411156365,
+      "recoveries": -414344.27457772364,
+      "cost_of_production": 37379001.35604771,
+      "stock_adjustment": 25365.09406296602,
+      "cost_of_goods_sold": 37404366.45011068,
+      "admin": 52878.807297251566,
+      "selling": 539299.664952284,
+      "finance": 283880.96390627965,
+      "cost_of_sales": 38280425.8862665,
+      "net_sales": 34658672.41284828,
+      "margin": -3621753.473418221,
+      "ingots_qty": 1173.771701499772,
+      "ingots_rate": 29655.519859679604,
+      "power_units": 164771.13320475377,
+      "power_rate": 7.094469834494251,
+      "power_amount": 1168963.8341165597,
+      "other_power": 477003.408779131
+    },
+    "d1": {
+      "tmt_sales": 2244933262.573083,
+      "tmt_cost": 2212662356.974395,
+      "tmt_margin": 32270905.598688126,
+      "round_sales": 34658672.41284828,
+      "round_cost": 38280425.8862665,
+      "round_margin": -3621753.473418221,
+      "total_sales": 2279591934.9859314,
+      "total_cost": 2250942782.8606615,
+      "total_margin": 28649152.125269905
+    },
+    "d2": {
+      "cost_profit": 28649152.125269905,
+      "trading_margin": 5119827,
+      "iso_subsidy": 2659890,
+      "amt_written_off": -252,
+      "excise_stock": -19078934,
+      "interest_income_tax": 0,
+      "preliminary": 0,
+      "sundry_written_off": 0,
+      "donation": -21000,
+      "loss_sale_vehicle": -43613,
+      "shortage": -62760,
+      "stock_difference": 9096773.79472956,
+      "financial_profit": 26319083.919999465,
+      "control_pbt": 26319083.920000076,
+      "check": -6.109476089477539e-07
+    },
+    "d6": {
+      "domestic_assessable": 565810141,
+      "domestic_excise": 68858894,
+      "trading_assessable": 15334940,
+      "trading_excise": 1783789,
+      "total_assessable": 581145081,
+      "total_excise": 70642683,
+      "gst_note_amount": 333847150.92
+    }
+  },
+  "year_labels": [
+    {
+      "where": "Workings Qty!A2",
+      "file": "03_costing_workings.xlsx",
+      "label": "For the year 2017-18"
+    },
+    {
+      "where": "Workings Control!D1",
+      "file": "03_costing_workings.xlsx",
+      "label": "For the year 2017-18"
+    },
+    {
+      "where": "Workings Reco!C5",
+      "file": "03_costing_workings.xlsx",
+      "label": "Cost and Financial Accounts for the year :- 2017-18"
+    },
+    {
+      "where": "Workings Proforma-A!B8",
+      "file": "03_costing_workings.xlsx",
+      "label": "of the TMT Bars products for the year: 2017-18"
+    },
+    {
+      "where": "Workings Proforma-B,C!C14",
+      "file": "03_costing_workings.xlsx",
+      "label": "Statement Showing Cost of Production and  Cost of Sales for the year :-2017-18"
+    },
+    {
+      "where": "Workings Proforma-B,C!C99",
+      "file": "03_costing_workings.xlsx",
+      "label": "Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2015-16"
+    },
+    {
+      "where": "Annexure A4!A3",
+      "file": "01_cost_audit_annexure.xlsx",
+      "label": "For the Year : 1st April, 2017  to  31st March, 2018"
+    },
+    {
+      "where": "Annexure B1!A6",
+      "file": "01_cost_audit_annexure.xlsx",
+      "label": "For the Year : 1st April, 2017  to  31st March, 2018"
+    },
+    {
+      "where": "Annexure B2 TMT!A6",
+      "file": "01_cost_audit_annexure.xlsx",
+      "label": "For the Year : 1st April, 2017  to  31st March, 2018"
+    },
+    {
+      "where": "Annexure B2 Round!A6",
+      "file": "01_cost_audit_annexure.xlsx",
+      "label": "For the Year : 1st April, 2017  to  31st March, 2018"
+    },
+    {
+      "where": "Annexure Part-C NA!A6",
+      "file": "01_cost_audit_annexure.xlsx",
+      "label": "For the Year : 1st April, 2017  to  31st March, 2018"
+    },
+    {
+      "where": "Annexure D1!A5",
+      "file": "01_cost_audit_annexure.xlsx",
+      "label": "For the Year : 1st April, 2017  to  31st March, 2018"
+    },
+    {
+      "where": "Annexure D2!A4",
+      "file": "01_cost_audit_annexure.xlsx",
+      "label": "For the Year : 1st April, 2017  to  31st March, 2018"
+    },
+    {
+      "where": "Annexure C1 (column headings)",
+      "file": "01_cost_audit_annexure.xlsx",
+      "label": "2013-14, 2014-15"
+    },
+    {
+      "where": "Annexure Part C (2) (column headings)",
+      "file": "01_cost_audit_annexure.xlsx",
+      "label": "2013-14, 2014-15"
+    },
+    {
+      "where": "Annexure Part C (2A,B,C) (column headings)",
+      "file": "01_cost_audit_annexure.xlsx",
+      "label": "2013-14, 2014-15"
+    },
+    {
+      "where": "Policy A1!B2",
+      "file": "02_annexure_a1_a2_a3_policy_converted.xlsx",
+      "label": "For the Year 2017-18"
+    },
+    {
+      "where": "Policy A2!B2",
+      "file": "02_annexure_a1_a2_a3_policy_converted.xlsx",
+      "label": "For the Year 2017-18"
+    },
+    {
+      "where": "Policy A3!B2",
+      "file": "02_annexure_a1_a2_a3_policy_converted.xlsx",
+      "label": "For the Year 2017-18"
+    },
+    {
+      "where": "Form CRA-3 report",
+      "file": "04_cost_audit_report_cra3.doc",
+      "label": "year 2017-18"
+    },
+    {
+      "where": "Input Sales -GST Register!A6",
+      "file": "05_input_sales_gst_register.xlsx",
+      "label": "1-Apr-2017 to 31-Mar-2018"
+    },
+    {
+      "where": "Input Sheet1!A9",
+      "file": "06_input_raw_material_purchase_gst_18.xlsx",
+      "label": "1-Apr-2017 to 31-Mar-2018"
+    },
+    {
+      "where": "Input Sales - GST - 18%!A9",
+      "file": "07_input_sales_gst_18_ledger.xlsx",
+      "label": "1-Apr-2017 to 31-Mar-2018"
+    },
+    {
+      "where": "Input Sales ( Inter State ) - 18%!A9",
+      "file": "09_input_sales_inter_state_18.xlsx",
+      "label": "1-Apr-2017 to 31-Mar-2018"
+    },
+    {
+      "where": "Input Purchase Register!A6",
+      "file": "10_input_purchase_register.xlsx",
+      "label": "1-Apr-2017 to 31-Mar-2018"
+    },
+    {
+      "where": "Input Sales @ 4%!A9",
+      "file": "11_input_sales_4pct.xlsx",
+      "label": "1-Apr-2017 to 31-Mar-2018"
+    },
+    {
+      "where": "Input RAW MATERAIL (Purchase)!A9",
+      "file": "12_input_raw_material_purchase_apr_jun.xlsx",
+      "label": "1-Apr-2017 to 30-Jun-2017"
+    },
+    {
+      "where": "Input Stock Summary!A6",
+      "file": "08_input_stock_summary.xlsx",
+      "label": "1-Apr-2017 to 31-Mar-2018"
+    }
+  ],
+  "error_cells": [
+    {
+      "file": "annexure",
+      "sheet": "C1",
+      "cell": "A4",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "C1",
+      "cell": "A5",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "C1",
+      "cell": "A6",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2)",
+      "cell": "A4",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2)",
+      "cell": "A5",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2)",
+      "cell": "A6",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2A,B,C)",
+      "cell": "A4",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2A,B,C)",
+      "cell": "A5",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2A,B,C)",
+      "cell": "A6",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2A,B,C)",
+      "cell": "A33",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2A,B,C)",
+      "cell": "A34",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2A,B,C)",
+      "cell": "A35",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2A,B,C)",
+      "cell": "A59",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2A,B,C)",
+      "cell": "A60",
+      "error": "#REF!"
+    },
+    {
+      "file": "annexure",
+      "sheet": "Part C (2A,B,C)",
+      "cell": "A61",
+      "error": "#REF!"
+    }
+  ],
+  "source_hashes": {
+    "01_cost_audit_annexure.xlsx": "a31d03e7b167cbbc9dfc70e9d338d4a06f885101bc5c87853cc30c93333e2db1",
+    "02_annexure_a1_a2_a3_policy.xls": "32402c981150165597fbb6eb3c6591cd06bf32e573e08ca08e6f13f67eb5b33e",
+    "02_annexure_a1_a2_a3_policy_converted.xlsx": "4a2273c78834a5b5dfc743ea83854728ccd77889f964407a237fa4f1375349ef",
+    "03_costing_workings.xlsx": "6546a6826bd5197ee79725532335a7626959c229e97ca0d25e299e04722febc8",
+    "04_cost_audit_report_cra3.doc": "369a2a752882b01dc16e85ebbd78314b928158dcc634f429b27dcd9d71594daf",
+    "05_input_sales_gst_register.xlsx": "d43e4d2f44ad18081f17a5312620d38cbd2e714e877d7ad0ae8ef51aac7c6052",
+    "06_input_raw_material_purchase_gst_18.xlsx": "43da81bf7270dfb78e0ebafa4029a10cd0d0b9cfbd964904f4e0dd50eb9e1ac0",
+    "07_input_sales_gst_18_ledger.xlsx": "7596c61ff41294690975d82de42a5f119403460c6fa9ec9185f5198f0561d474",
+    "08_input_stock_summary.xlsx": "01765e20a8550745a62c083ad54204a793841f510a00363bd465dee99e2e0ae5",
+    "09_input_sales_inter_state_18.xlsx": "e5471aeae09d92e51f9c2b9f9f8d326899e744594f72a0808d03183b89cb0dc7",
+    "10_input_purchase_register.xlsx": "5e8480b7a2e23962011cd17ef86e16db828215a29b3bd8eb704b4064f4438e8b",
+    "11_input_sales_4pct.xlsx": "2576bac6c95e4584e97386f79b3d000a19ed209f77d8015de69a44e51d7f87a5",
+    "12_input_raw_material_purchase_apr_jun.xlsx": "2cb363438ce3f366df447ea3abd9a3d1039ec0e720b5e6f38521ff815292b518"
+  },
+  "source_hash_check": {
+    "01_cost_audit_annexure.xlsx": "OK",
+    "02_annexure_a1_a2_a3_policy.xls": "OK",
+    "02_annexure_a1_a2_a3_policy_converted.xlsx": "OK",
+    "03_costing_workings.xlsx": "OK",
+    "05_input_sales_gst_register.xlsx": "OK",
+    "06_input_raw_material_purchase_gst_18.xlsx": "OK",
+    "07_input_sales_gst_18_ledger.xlsx": "OK",
+    "08_input_stock_summary.xlsx": "OK",
+    "09_input_sales_inter_state_18.xlsx": "OK",
+    "10_input_purchase_register.xlsx": "OK",
+    "11_input_sales_4pct.xlsx": "OK",
+    "12_input_raw_material_purchase_apr_jun.xlsx": "OK",
+    "04_cost_audit_report_cra3.doc": "OK"
+  },
+  "missing_inputs": [
+    [
+      "Trial balance and financial statements / profit and loss account",
+      "ટ્રાયલ બેલેન્સ અને નાણાકીય પત્રકો / નફા-નુકસાન ખાતું",
+      "The Control P&L column and the financial profit of Rs. 2,63,19,083.92 cannot be checked against the books.",
+      "Controlનું P&L ખાનું અને ₹2,63,19,083.92નો નાણાકીય નફો ચોપડા સાથે તપાસી શકાતાં નથી."
+    ],
+    [
+      "Size-wise sales and production records (production register, size-wise sales summary)",
+      "સાઇઝ પ્રમાણે વેચાણ અને ઉત્પાદનના રેકોર્ડ (ઉત્પાદન રજિસ્ટર, સાઇઝ પ્રમાણે વેચાણનો સારાંશ)",
+      "The sales ledgers have no product or size column. Size-wise production, opening and closing quantities are taken from the Qty sheet of the workings and compared with the Stock Summary.",
+      "વેચાણ ખાતાંમાં ઉત્પાદન કે સાઇઝનું ખાનું નથી. સાઇઝ પ્રમાણે ઉત્પાદન, શરૂઆત અને અંતિમ જથ્થો કાર્યપત્રકના Qty પત્રકમાંથી લીધો છે અને સ્ટોક સારાંશ સાથે સરખાવ્યો છે."
+    ],
+    [
+      "Previous year cost records for opening finished goods values at cost",
+      "શરૂઆતના તૈયાર માલની પડતર કિંમત માટે ગયા વર્ષના પડતર રેકોર્ડ",
+      "Opening finished goods values are typed in Costing column G (total Rs. 14,96,44,990.20).",
+      "શરૂઆતના તૈયાર માલની રકમ Costingના G ખાનામાં લખેલી છે (કુલ ₹14,96,44,990.20)."
+    ],
+    [
+      "Power units record and the basis of MT per hour by size",
+      "પાવર યુનિટનો રેકોર્ડ અને સાઇઝ પ્રમાણે કલાક દીઠ MTનો આધાર",
+      "Total units 1,03,45,260 and the 95% / 4% / 1% split, and MT per hour by size, are typed in the workings.",
+      "કુલ 1,03,45,260 યુનિટ, 95% / 4% / 1%ની વહેંચણી અને સાઇઝ પ્રમાણે કલાક દીઠ MT કાર્યપત્રકમાં લખેલાં છે."
+    ],
+    [
+      "Depreciation schedule",
+      "ઘસારાનું પત્રક",
+      "Depreciation by asset is typed in Control rows 66-75.",
+      "મિલકત પ્રમાણે ઘસારો Controlની લીટી 66-75માં લખેલો છે."
+    ],
+    [
+      "Excise records and GST returns",
+      "એક્સાઇઝ રેકોર્ડ અને GST રિટર્ન",
+      "B1 production as per excise records (TMT 16,429.775 MT, Round Bar 1,071.918 MT) cannot be traced to a source record.",
+      "B1નું એક્સાઇઝ રેકોર્ડ પ્રમાણેનું ઉત્પાદન (TMT 16,429.775 MT, Round Bar 1,071.918 MT) કોઈ મૂળ રેકોર્ડ સુધી તપાસી શકાતું નથી."
+    ],
+    [
+      "Annual report quantities",
+      "વાર્ષિક અહેવાલનો જથ્થો",
+      "B1 quotes annual report quantities (opening 5,096, production 69,680, sales 71,246, closing 3,530 MT). The annual report was not supplied.",
+      "B1 વાર્ષિક અહેવાલનો જથ્થો ટાંકે છે (શરૂઆત 5,096, ઉત્પાદન 69,680, વેચાણ 71,246, અંતિમ 3,530 MT). વાર્ષિક અહેવાલ મળ્યો નથી."
+    ],
+    [
+      "Decision on the reporting year of each file",
+      "દરેક ફાઇલના વર્ષ અંગે નિર્ણય",
+      "Year labels conflict across the files. No year was chosen by the agent.",
+      "ફાઇલોમાં વર્ષનાં લખાણ અલગ છે. Agentએ કોઈ વર્ષ પસંદ કર્યું નથી."
+    ]
+  ],
+  "year_conflict": "REVIEW H-YR-01: year labels conflict; no year chosen"
+}

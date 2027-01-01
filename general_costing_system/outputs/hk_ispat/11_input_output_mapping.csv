@@ -1,0 +1,14 @@
+file,role,key
+01_cost_audit_annexure.xlsx,output,annexure
+02_annexure_a1_a2_a3_policy.xls,output,policy_xls
+02_annexure_a1_a2_a3_policy_converted.xlsx,output (converted copy of the .xls),policy
+03_costing_workings.xlsx,output,workings
+04_cost_audit_report_cra3.doc,output,cra3
+05_input_sales_gst_register.xlsx,input,sales_gst_register
+06_input_raw_material_purchase_gst_18.xlsx,input,rm_purchase_gst
+07_input_sales_gst_18_ledger.xlsx,input,sales_gst_ledger
+08_input_stock_summary.xlsx,input,stock_summary
+09_input_sales_inter_state_18.xlsx,input,sales_interstate
+10_input_purchase_register.xlsx,input,purchase_register
+11_input_sales_4pct.xlsx,input,sales_4pct
+12_input_raw_material_purchase_apr_jun.xlsx,input,rm_purchase_apr_jun

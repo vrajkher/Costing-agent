@@ -1,0 +1,91 @@
+service,field,sheet,annexure,rebuilt,diff,match
+Civil Work,materials,Para C2-Civil,433354456.0,433354456.0,0.0,True
+Civil Work,utilities,Para C2-Civil,14370486.0,14370486.0,0.0,True
+Civil Work,employees,Para C2-Civil,25085538.9268,25085538.9268,0.0,True
+Civil Work,direct_expenses,Para C2-Civil,867943051.0,867943051.0,0.0,True
+Civil Work,repairs,Para C2-Civil,1923200.0,1923200.0,0.0,True
+Civil Work,depreciation,Para C2-Civil,16290631.9836,16290631.9836,0.0,True
+Civil Work,other_overheads,Para C2-Civil,4420860.0,4420860.0,0.0,True
+Civil Work,wip,Para C2-Civil,-24040068.2936,-24040068.2936,0.0,True
+Civil Work,cost_of_services_sold,Para C2-Civil,1339348155.6168,1339348155.6168,0.0,True
+Civil Work,admin,Para C2-Civil,95060814.1074,95060814.1074,0.0,True
+Civil Work,selling,Para C2-Civil,37721420.892,37721420.892,0.0,True
+Civil Work,finance,Para C2-Civil,112415391.7385,112415391.7385,0.0,True
+Civil Work,cost_of_sales,Para C2-Civil,1584545782.3547,1584545782.3548,0.0,True
+Civil Work,sales,Para C2-Civil,1821720105.0,1821720105.0,0.0,True
+Civil Work,margin,Para C2-Civil,237174322.6453,237174322.6452,-0.0,True
+Civil Work,D1 sales,Part D1,1821720105.0,1821720105.0,0.0,True
+Civil Work,D1 cost_of_sales,Part D1,1584545782.3547,1584545782.3548,0.0,True
+Civil Work,D1 margin,Part D1,237174322.6453,237174322.6452,-0.0,True
+"Construction of highways, roads, rails, bridges, etc.",materials,"Para C2-Roads,Rails",91638353.0,91638353.0,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",utilities,"Para C2-Roads,Rails",23288413.0,23288413.0,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",employees,"Para C2-Roads,Rails",4059503.7079,4059503.7079,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",direct_expenses,"Para C2-Roads,Rails",133495542.75,133495542.75,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",repairs,"Para C2-Roads,Rails",4068362.55,4068362.55,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",depreciation,"Para C2-Roads,Rails",1982947.0,1982947.0,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",other_overheads,"Para C2-Roads,Rails",1126651.0,1126651.0,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",wip,"Para C2-Roads,Rails",-74406885.79,-74406885.79,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",cost_of_services_sold,"Para C2-Roads,Rails",185252887.2179,185252887.2179,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",admin,"Para C2-Roads,Rails",16777789.7939,16777789.7939,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",selling,"Para C2-Roads,Rails",5799525.0633,5799525.0633,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",finance,"Para C2-Roads,Rails",19249602.4499,19249602.4499,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",cost_of_sales,"Para C2-Roads,Rails",227079804.525,227079804.525,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",sales,"Para C2-Roads,Rails",274845038.0,274845038.0,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",margin,"Para C2-Roads,Rails",47765233.475,47765233.475,-0.0,True
+"Construction of highways, roads, rails, bridges, etc.",D1 sales,Part D1,274845038.0,274845038.0,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",D1 cost_of_sales,Part D1,227079804.525,227079804.525,0.0,True
+"Construction of highways, roads, rails, bridges, etc.",D1 margin,Part D1,47765233.475,47765233.475,-0.0,True
+"Laying of pipelines - Gas, Water",materials,"Para C2-Gas,Water Pipelines",1630884.0,1630884.0,0.0,True
+"Laying of pipelines - Gas, Water",utilities,"Para C2-Gas,Water Pipelines",0.0,0.0,0.0,True
+"Laying of pipelines - Gas, Water",employees,"Para C2-Gas,Water Pipelines",0.0,0.0,0.0,True
+"Laying of pipelines - Gas, Water",direct_expenses,"Para C2-Gas,Water Pipelines",1631063192.0,1631063192.0,0.0,True
+"Laying of pipelines - Gas, Water",repairs,"Para C2-Gas,Water Pipelines",0.0,0.0,0.0,True
+"Laying of pipelines - Gas, Water",depreciation,"Para C2-Gas,Water Pipelines",12223.1164,12223.1164,0.0,True
+"Laying of pipelines - Gas, Water",other_overheads,"Para C2-Gas,Water Pipelines",126101.0,126101.0,0.0,True
+"Laying of pipelines - Gas, Water",wip,"Para C2-Gas,Water Pipelines",3188406.0,3188406.0,0.0,True
+"Laying of pipelines - Gas, Water",cost_of_services_sold,"Para C2-Gas,Water Pipelines",1636020806.1164,1636020806.1164,0.0,True
+"Laying of pipelines - Gas, Water",admin,"Para C2-Gas,Water Pipelines",0.0,0.0,0.0,True
+"Laying of pipelines - Gas, Water",selling,"Para C2-Gas,Water Pipelines",1175158.4829,1175158.483,0.0,True
+"Laying of pipelines - Gas, Water",finance,"Para C2-Gas,Water Pipelines",0.0,0.0,0.0,True
+"Laying of pipelines - Gas, Water",cost_of_sales,"Para C2-Gas,Water Pipelines",1637195964.5994,1637195964.5994,0.0,True
+"Laying of pipelines - Gas, Water",sales,"Para C2-Gas,Water Pipelines",1690187451.0,1690187451.0,0.0,True
+"Laying of pipelines - Gas, Water",margin,"Para C2-Gas,Water Pipelines",52991486.4006,52991486.4006,-0.0,True
+"Laying of pipelines - Gas, Water",D1 sales,Part D1,1690187451.0,1690187451.0,0.0,True
+"Laying of pipelines - Gas, Water",D1 cost_of_sales,Part D1,1637195964.5994,1637195964.5994,0.0,True
+"Laying of pipelines - Gas, Water",D1 margin,Part D1,52991486.4006,52991486.4006,-0.0,True
+Tele-Communication,materials,Para C2-Tele,27187689.0,27187689.0,0.0,True
+Tele-Communication,utilities,Para C2-Tele,67290.0,67290.0,0.0,True
+Tele-Communication,employees,Para C2-Tele,2541494.6404,2541494.6404,0.0,True
+Tele-Communication,direct_expenses,Para C2-Tele,86029579.0,86029579.0,0.0,True
+Tele-Communication,repairs,Para C2-Tele,189339.59,189339.59,0.0,True
+Tele-Communication,depreciation,Para C2-Tele,826228.0,826228.0,0.0,True
+Tele-Communication,other_overheads,Para C2-Tele,2293994.0,2293994.0,0.0,True
+Tele-Communication,wip,Para C2-Tele,16481549.613,16481549.613,0.0,True
+Tele-Communication,cost_of_services_sold,Para C2-Tele,135617163.8434,135617163.8434,0.0,True
+Tele-Communication,admin,Para C2-Tele,8043184.2594,8043184.2594,0.0,True
+Tele-Communication,selling,Para C2-Tele,2417262.222,2417262.222,0.0,True
+Tele-Communication,finance,Para C2-Tele,12070983.0837,12070983.0837,0.0,True
+Tele-Communication,cost_of_sales,Para C2-Tele,158148593.4084,158148593.4084,0.0,True
+Tele-Communication,sales,Para C2-Tele,115668339.5,115668339.5,0.0,True
+Tele-Communication,margin,Para C2-Tele,-42480253.9084,-42480253.9084,-0.0,True
+Tele-Communication,D1 sales,Part D1,115668339.5,115668339.5,0.0,True
+Tele-Communication,D1 cost_of_sales,Part D1,158148593.4084,158148593.4084,0.0,True
+Tele-Communication,D1 margin,Part D1,-42480253.9084,-42480253.9084,-0.0,True
+Canals,materials,Para C2-Canals,13434630.0,13434630.0,0.0,True
+Canals,utilities,Para C2-Canals,2325306.0,2325306.0,0.0,True
+Canals,employees,Para C2-Canals,1989107.5006,1989107.5006,0.0,True
+Canals,direct_expenses,Para C2-Canals,59932378.3,59932378.3,0.0,True
+Canals,repairs,Para C2-Canals,201012.0,201012.0,0.0,True
+Canals,depreciation,Para C2-Canals,826228.0,826228.0,0.0,True
+Canals,other_overheads,Para C2-Canals,41929.0,41929.0,0.0,True
+Canals,wip,Para C2-Canals,22147450.564,22147450.564,0.0,True
+Canals,cost_of_services_sold,Para C2-Canals,100898041.3646,100898041.3646,0.0,True
+Canals,admin,Para C2-Canals,5826896.4432,5826896.4432,0.0,True
+Canals,selling,Para C2-Canals,2406652.3397,2406652.3397,0.0,True
+Canals,finance,Para C2-Canals,7768862.0079,7768862.0079,0.0,True
+Canals,cost_of_sales,Para C2-Canals,116900452.1554,116900452.1554,0.0,True
+Canals,sales,Para C2-Canals,100408534.0,100408534.0,0.0,True
+Canals,margin,Para C2-Canals,-16491918.1554,-16491918.1554,-0.0,True
+Canals,D1 sales,Part D1,100408534.0,100408534.0,0.0,True
+Canals,D1 cost_of_sales,Part D1,116900452.1554,116900452.1554,0.0,True
+Canals,D1 margin,Part D1,-16491918.1554,-16491918.1554,-0.0,True

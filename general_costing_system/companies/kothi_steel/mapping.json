@@ -1,0 +1,1309 @@
+{
+  "_about": "Company mapping for Kothi Steel Limited, Godhra, 2017-18. Every file name, sheet name, cell, row, column, plant, product and year that the calculation uses is listed here. The general agent and the method module read these values; they do not contain them.",
+  "files": {
+    "workings": "01_costing_workings.xlsx",
+    "annexure": "02_cost_audit_annexure.xlsx",
+    "policy": "03_cost_accounting_policy_converted.xlsx",
+    "tb": "04_input_trial_balance.xlsx",
+    "summary": "05_input_sales_excise_vat_rm_summary.xlsx",
+    "godhra_casting": "06_input_godhra_billet_and_casting_sales.xlsx",
+    "godhra": "07_input_godhra_billet_sales.xlsx",
+    "awakhal": "08_input_awakhal_billet_sales.xlsx",
+    "noname": "09_input_billet_sales_plant_not_named.xlsx",
+    "combined": "10_input_combined_billet_sales.xlsx",
+    "tmt": "11_input_tmt_sales.xlsx"
+  },
+  "sheets": {
+    "qty": "Qty.",
+    "control": "Control",
+    "costing": "Costing",
+    "reco": "Reco",
+    "proforma_e": "Proforma-E",
+    "billets_g": "Billets-G",
+    "annexure_b1": "B1",
+    "annexure_d1": "D1",
+    "annexure_d2": "D2",
+    "policy_a3": "A3",
+    "tb": "Trial Balance",
+    "summary": "Print",
+    "godhra_billet_dup": "Billet Godhra",
+    "casting": "Sales of Casting"
+  },
+  "ledgers": [
+    {
+      "key": "godhra_billet_dup",
+      "file": "godhra_casting",
+      "sheet": "godhra_billet_dup"
+    },
+    {
+      "key": "casting",
+      "file": "godhra_casting",
+      "sheet": "casting"
+    },
+    {
+      "key": "godhra_billet",
+      "file": "godhra",
+      "sheet": null
+    },
+    {
+      "key": "awakhal_billet",
+      "file": "awakhal",
+      "sheet": null
+    },
+    {
+      "key": "noname_billet",
+      "file": "noname",
+      "sheet": null
+    },
+    {
+      "key": "combined_billet",
+      "file": "combined",
+      "sheet": null
+    },
+    {
+      "key": "tmt",
+      "file": "tmt",
+      "sheet": null
+    }
+  ],
+  "ledger_layout": {
+    "header_text": "Date",
+    "grand_total_text": "grand total",
+    "columns": {
+      "date": 0,
+      "party": 1,
+      "vtype": 2,
+      "vch": 3,
+      "qty": 4,
+      "value": 7,
+      "gross": 8,
+      "salescol": 9,
+      "excise": 10
+    }
+  },
+  "tb_layout": {
+    "first_row": 11,
+    "name": 0,
+    "opening": 1,
+    "debit": 2,
+    "credit": 3,
+    "closing": 4
+  },
+  "centres": [
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O"
+  ],
+  "centre_names": {
+    "G": "Godhra Rolling Mill (CTD Bars)",
+    "H": "Godhra Plant (Ingots, CI Mould, Casting, Billets)",
+    "I": "Shreejal Plant, Awakhal (Billets)",
+    "J": "Narmada Plant, Mamsa (Billets & TMT)",
+    "K": "Godhra Power",
+    "L": "Godhra Factory Overheads",
+    "M": "Common Admin Overheads",
+    "N": "Common Selling & Distribution Overheads",
+    "O": "Common Financial Overheads"
+  },
+  "products": [
+    {
+      "key": "ingots",
+      "name": "M.S. Ingots (Godhra)",
+      "costing_row": 31,
+      "plant": "Godhra",
+      "cost_row": 7
+    },
+    {
+      "key": "casting",
+      "name": "Casting (Godhra)",
+      "costing_row": 32,
+      "plant": "Godhra",
+      "cost_row": 8
+    },
+    {
+      "key": "cimould",
+      "name": "C.I. Mould (Godhra)",
+      "costing_row": 33,
+      "plant": "Godhra",
+      "cost_row": 9
+    },
+    {
+      "key": "billets_g",
+      "name": "Billets (Godhra)",
+      "costing_row": 34,
+      "plant": "Godhra",
+      "cost_row": 10
+    },
+    {
+      "key": "ctd",
+      "name": "CTD Bars (Godhra)",
+      "costing_row": 38,
+      "plant": "Godhra",
+      "cost_row": 15
+    },
+    {
+      "key": "billets_a",
+      "name": "Billets (Awakhal)",
+      "costing_row": 40,
+      "plant": "Awakhal",
+      "cost_row": 17
+    },
+    {
+      "key": "billets_m",
+      "name": "Billets (Mamsa)",
+      "costing_row": 42,
+      "plant": "Mamsa",
+      "cost_row": 19
+    },
+    {
+      "key": "tmt",
+      "name": "TMT Bars (Mamsa)",
+      "costing_row": 44,
+      "plant": "Mamsa",
+      "cost_row": 21
+    }
+  ],
+  "plants": {
+    "godhra": {
+      "name": "Godhra",
+      "rm_group": "godhra"
+    },
+    "awakhal": {
+      "name": "Awakhal",
+      "rm_group": "awakhal"
+    },
+    "mamsa": {
+      "name": "Mamsa",
+      "rm_group": "mamsa"
+    }
+  },
+  "rm_groups": {
+    "godhra": {
+      "products": [
+        "ingots",
+        "casting",
+        "cimould",
+        "billets_g"
+      ],
+      "split_rm_qty_by": "production",
+      "split_rm_cost_by": "production_x_weight"
+    },
+    "awakhal": {
+      "products": [
+        "billets_a"
+      ],
+      "split_rm_qty_by": "production",
+      "split_rm_cost_by": "production_x_weight"
+    },
+    "mamsa": {
+      "products": [
+        "billets_m",
+        "tmt"
+      ],
+      "split_rm_qty_by": "production",
+      "split_rm_cost_by": "production_x_weight"
+    },
+    "ctd": {
+      "products": [
+        "ctd"
+      ],
+      "no_rm_sales_or_closing": true
+    }
+  },
+  "summary_layout": {
+    "year": "C1",
+    "vat": {
+      "input": "E21",
+      "output": "E22",
+      "paid": "E23"
+    },
+    "rm_awakhal": {
+      "opening": "E26",
+      "purchase": "F26",
+      "closing": "G26",
+      "consumed": "H26"
+    },
+    "rm_mamsa": {
+      "opening": "E27",
+      "purchase": "F27",
+      "closing": "G27",
+      "consumed": "H27"
+    },
+    "notes": {
+      "col": "C",
+      "rows": [
+        31,
+        39
+      ]
+    },
+    "grand_sales": "G17",
+    "grand_excise": "H17",
+    "products": {
+      "rows": [
+        7,
+        16
+      ],
+      "name": "C",
+      "qty": "F",
+      "net_sales": "G",
+      "excise": "H"
+    }
+  },
+  "qty_inputs": {
+    "rm_qty": {
+      "opening": {
+        "godhra": "C11",
+        "ctd": "G11",
+        "awakhal": "H11",
+        "mamsa": "I11",
+        "company": "K11"
+      },
+      "purchases": {
+        "godhra": "C13",
+        "ctd": "G13",
+        "awakhal": "H13",
+        "mamsa": "I13",
+        "company": "K13"
+      },
+      "sales": {
+        "godhra": "C14",
+        "awakhal": "H14",
+        "mamsa": "I14",
+        "company": "K14"
+      },
+      "closing": {
+        "godhra": "C16",
+        "awakhal": "H16",
+        "mamsa": "I16",
+        "company": "K16"
+      }
+    },
+    "production": {
+      "ingots": "D34",
+      "casting": "E34",
+      "cimould": "F34",
+      "billets_g": "H34",
+      "billets_a": "I34",
+      "billets_m": "J34",
+      "tmt": "K34",
+      "ctd": "G34"
+    },
+    "fg_opening_qty": {
+      "ingots": "D36",
+      "casting": "E36",
+      "cimould": "F36",
+      "billets_g": "H36",
+      "billets_a": "I36",
+      "billets_m": "J36",
+      "tmt": "K36",
+      "ctd": "G36"
+    },
+    "fg_closing_qty": {
+      "ingots": "D38",
+      "casting": "E38",
+      "cimould": "F38",
+      "billets_g": "H38",
+      "billets_a": "I38",
+      "billets_m": "J38",
+      "tmt": "K38",
+      "ctd": "G38"
+    },
+    "rm_weight": {
+      "ingots": "D65",
+      "casting": "E65",
+      "cimould": "F65",
+      "ctd": "G65",
+      "billets_g": "H65",
+      "billets_a": "I65",
+      "billets_m": "J65",
+      "tmt": "K65"
+    },
+    "fg_opening_value_col": "H",
+    "fg_closing_formula_col": "J",
+    "rm_stock_value": {
+      "opening_rm": "D45",
+      "closing_rm": "D51",
+      "opening_other": "H45",
+      "closing_other": "H51"
+    },
+    "fg_closing_extra_pattern": "\\)\\s*\\*\\s*I\\d+\\s*\\+\\s*\\(?([0-9\\.\\*\\s]+)\\)?\\s*$"
+  },
+  "control_layout": {
+    "pnl_col": "C",
+    "not_for_costing_col": "D",
+    "direct_col": "E",
+    "balance_col": "F",
+    "label_col": "B",
+    "check_col": "P",
+    "staff_row": 9,
+    "workers_row": 10,
+    "stores_pct_row": 11,
+    "power_units_total": "F120",
+    "power_pct": {
+      "L": "L121",
+      "M": "M121",
+      "G": "G121"
+    },
+    "margin_row": 114,
+    "final_row": 130,
+    "check_rows": [
+      13,
+      130
+    ]
+  },
+  "control_allocation": {
+    "_about": "Primary allocation of each Control row, in the order the company's Control sheet uses. 'residual' receives the balance of the row.",
+    "rm_row": {
+      "row": 13,
+      "given": {
+        "I": "I13",
+        "J": "J13"
+      },
+      "balance_to_direct_col": true,
+      "label": "Raw Materials - Total",
+      "basis": "Plant split given by company (Awakhal I13, Mamsa J13); Godhra = balance, shown as direct treatment (column E)"
+    },
+    "steps": [
+      {
+        "row": 15,
+        "type": "none",
+        "label": "Share Trading",
+        "basis_if_not_for_costing": "Not for costing",
+        "basis_else": "-"
+      },
+      {
+        "row": 17,
+        "type": "by_base_residual",
+        "base": "staff",
+        "residual": "H",
+        "label": "Salaries & Wages",
+        "basis": "Staff numbers"
+      },
+      {
+        "row": 19,
+        "type": "by_base_residual",
+        "base": "staff",
+        "ratio_centre": {
+          "centre": "J",
+          "ratio_row": 17
+        },
+        "residual": "H",
+        "label": "PF and Leave Encashments",
+        "basis": "Staff numbers"
+      },
+      {
+        "row": 20,
+        "type": "by_base_residual",
+        "base": "staff_workers",
+        "ratio_centre": {
+          "centre": "J",
+          "ratio_row": 17
+        },
+        "residual": "H",
+        "label": "Staff and Labour Welfare",
+        "basis": "Staff + workers; Mamsa in salary ratio"
+      },
+      {
+        "row": 21,
+        "type": "by_base_residual",
+        "base": "staff_workers",
+        "ratio_centre": {
+          "centre": "J",
+          "ratio_row": 17
+        },
+        "residual": "H",
+        "label": "Bonus",
+        "basis": "Staff + workers; Mamsa in salary ratio"
+      },
+      {
+        "row": 18,
+        "type": "all_to",
+        "centre": "M",
+        "label": "Director Salary",
+        "basis": "All to Admin"
+      },
+      {
+        "row": 22,
+        "type": "all_to",
+        "centre": "M",
+        "label": "Gratuity",
+        "basis": "All to Admin"
+      },
+      {
+        "row": 25,
+        "type": "by_base",
+        "base": "stores_pct",
+        "label": "Stores & Spares",
+        "basis": "Stores consumption %"
+      },
+      {
+        "row": 26,
+        "type": "given_balance",
+        "given": {
+          "I": "I26",
+          "J": "J26"
+        },
+        "balance_to": "K",
+        "label": "Power",
+        "basis": "Awakhal and Mamsa power given directly; Godhra power = balance"
+      },
+      {
+        "row": 27,
+        "type": "shares",
+        "shares": {
+          "L": 0.5,
+          "N": 0.5
+        },
+        "label": "Fuel - Furnace Oil / Diesel (Truck)"
+      },
+      {
+        "row": 28,
+        "type": "shares",
+        "shares": {
+          "H": 1
+        },
+        "label": "Labour Charges (Godhra Plant)"
+      },
+      {
+        "row": 29,
+        "type": "notcost",
+        "label": "Donations & Gifts"
+      },
+      {
+        "row": 30,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Rates & Taxes"
+      },
+      {
+        "row": 31,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Legal & Professional Charges"
+      },
+      {
+        "row": 32,
+        "type": "shares",
+        "shares": {
+          "L": 1
+        },
+        "label": "Hire charges of lifting crane"
+      },
+      {
+        "row": 33,
+        "type": "shares",
+        "shares": {
+          "H": 1
+        },
+        "label": "Repairs & Maintenance - Plant"
+      },
+      {
+        "row": 34,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Repairs & Maintenance - Others"
+      },
+      {
+        "row": 35,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Compensation Cess"
+      },
+      {
+        "row": 36,
+        "type": "shares",
+        "shares": {
+          "L": 1
+        },
+        "label": "Water Exps."
+      },
+      {
+        "row": 37,
+        "type": "shares",
+        "shares": {
+          "L": 1
+        },
+        "label": "Rent of portacryo tank - Godhra"
+      },
+      {
+        "row": 38,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Travelling Exps."
+      },
+      {
+        "row": 39,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Auditor's Remuneration"
+      },
+      {
+        "row": 40,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Telephone, Postage, Communication"
+      },
+      {
+        "row": 41,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Insurance Charges"
+      },
+      {
+        "row": 42,
+        "type": "shares",
+        "shares": {
+          "N": 1
+        },
+        "label": "Freight & Octroi on Sales"
+      },
+      {
+        "row": 43,
+        "type": "notcost",
+        "label": "Loss on Sale of Vehicles & Fixed Assets"
+      },
+      {
+        "row": 44,
+        "type": "shares",
+        "shares": {
+          "O": 1
+        },
+        "label": "Bank Charges & Commission"
+      },
+      {
+        "row": 45,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Misc. Exps."
+      },
+      {
+        "row": 46,
+        "type": "directE",
+        "label": "Insurance Charges - Marine"
+      },
+      {
+        "row": 47,
+        "type": "directE",
+        "label": "Discount & Commission"
+      },
+      {
+        "row": 48,
+        "type": "shares",
+        "shares": {
+          "N": 1
+        },
+        "label": "Freight - Misc."
+      },
+      {
+        "row": 49,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Professional Tax"
+      },
+      {
+        "row": 50,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Penalty"
+      },
+      {
+        "row": 51,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Swachh Bharat Cess 0.5% & KKC"
+      },
+      {
+        "row": 52,
+        "type": "shares",
+        "shares": {
+          "L": 1
+        },
+        "label": "Rent - Land"
+      },
+      {
+        "row": 53,
+        "type": "directE",
+        "label": "Sales Tax - Purchase"
+      },
+      {
+        "row": 54,
+        "type": "shares",
+        "shares": {
+          "N": 1
+        },
+        "label": "Vat Exps."
+      },
+      {
+        "row": 55,
+        "type": "shares",
+        "shares": {
+          "N": 1
+        },
+        "label": "Advt. Exps."
+      },
+      {
+        "row": 56,
+        "type": "notcost",
+        "label": "Income Tax exps."
+      },
+      {
+        "row": 57,
+        "type": "shares",
+        "shares": {
+          "O": 1
+        },
+        "label": "Interest on Excise duty & Income tax"
+      },
+      {
+        "row": 58,
+        "type": "given_balance",
+        "given": {
+          "I": "I58",
+          "J": "J58"
+        },
+        "balance_to": "L",
+        "label": "Security Expenses",
+        "basis": "Awakhal and Mamsa security given directly; balance to Godhra factory overheads"
+      },
+      {
+        "row": 59,
+        "type": "shares",
+        "shares": {
+          "O": 1
+        },
+        "label": "Interest"
+      },
+      {
+        "row": 60,
+        "type": "shares",
+        "shares": {
+          "I": 1
+        },
+        "label": "Rent - Shreejal Plant - Awakhal"
+      },
+      {
+        "row": 61,
+        "type": "shares",
+        "shares": {
+          "J": 1
+        },
+        "label": "Rent - Narmada Plant - Mamsa"
+      },
+      {
+        "row": 62,
+        "type": "shares",
+        "shares": {
+          "M": 1
+        },
+        "label": "Vehicle Exps."
+      },
+      {
+        "row": 63,
+        "type": "notcost",
+        "label": "Bad Debt / Balance W/Off"
+      },
+      {
+        "row": 64,
+        "type": "notcost",
+        "label": "Preliminary Expenses Written Off"
+      },
+      {
+        "row": 65,
+        "type": "shares",
+        "shares": {
+          "N": 1
+        },
+        "label": "Shortage Of Finished Goods"
+      },
+      {
+        "row": 66,
+        "type": "shares",
+        "shares": {
+          "N": 1
+        },
+        "label": "Service Tax on Freight Outward"
+      }
+    ],
+    "excise": {
+      "rows": [
+        69,
+        76
+      ],
+      "basis": "Excise duty: direct treatment / plant split",
+      "special": {
+        "74": {
+          "I": "I74",
+          "J": "J74"
+        },
+        "75": {
+          "J": "balance"
+        },
+        "76": {
+          "I": "I76"
+        }
+      }
+    },
+    "depreciation": {
+      "label_prefix": "Depreciation ",
+      "map": {
+        "80": "L",
+        "81": "H",
+        "82": "M",
+        "83": "K",
+        "84": "M",
+        "85": "M",
+        "86": "N",
+        "87": "N",
+        "88": "L",
+        "89": "L",
+        "90": "M",
+        "91": "notcost"
+      },
+      "basis": "By nature and use of asset",
+      "basis_notcost": "Not for costing (closed rolling mill)"
+    },
+    "sales_direct": {
+      "rows": [
+        95,
+        96,
+        97,
+        98
+      ],
+      "basis": "Sales: direct treatment"
+    },
+    "sales_split": [
+      {
+        "row": 99,
+        "type": "split_balance",
+        "given": {
+          "I": "I99",
+          "J": "J99"
+        },
+        "balance_to": "H",
+        "label": "Sales Billets",
+        "basis": "Plant split given"
+      },
+      {
+        "row": 100,
+        "type": "all_pnl_to",
+        "centre": "J",
+        "label": "Sales TMT Bars",
+        "basis": "Mamsa"
+      },
+      {
+        "row": 101,
+        "type": "none",
+        "label": "Others Scrap sales (P&M)",
+        "basis": "Not for costing"
+      },
+      {
+        "row": 102,
+        "type": "split_balance",
+        "given": {
+          "I": "I102",
+          "J": "J102"
+        },
+        "balance_to": "H",
+        "label": "Sales Raw Materials",
+        "basis": "Plant split (Awakhal 11%)"
+      }
+    ],
+    "other_income": [
+      {
+        "row": 106,
+        "centre": "O"
+      },
+      {
+        "row": 107,
+        "centre": "notcost"
+      },
+      {
+        "row": 108,
+        "centre": "notcost"
+      },
+      {
+        "row": 109,
+        "centre": "notcost"
+      },
+      {
+        "row": 110,
+        "centre": "O"
+      },
+      {
+        "row": 111,
+        "centre": "notcost"
+      },
+      {
+        "row": 112,
+        "centre": "notcost"
+      }
+    ],
+    "subtotals": [
+      {
+        "row": 23,
+        "members": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "label": "Employee cost sub total"
+      },
+      {
+        "row": 92,
+        "members": [
+          80,
+          91
+        ],
+        "members_range": true,
+        "label": "Depreciation sub total"
+      }
+    ],
+    "secondary": {
+      "power_source": "K",
+      "power_targets_given_pct": [
+        "G",
+        "L",
+        "M"
+      ],
+      "power_target_balance_pct": "H",
+      "foh_source": "L",
+      "foh_targets": [
+        "G",
+        "H"
+      ],
+      "foh_basis": "cost of centre after power allocation (absolute value)"
+    }
+  },
+  "product_costing": {
+    "rm_pools": {
+      "godhra": [
+        [
+          "rm",
+          "E"
+        ],
+        [
+          "rm_sales",
+          "E"
+        ],
+        [
+          "excise_rm",
+          "E"
+        ]
+      ],
+      "awakhal": [
+        [
+          "rm",
+          "I"
+        ],
+        [
+          "rm_sales",
+          "I"
+        ],
+        [
+          "excise_rm",
+          "I"
+        ]
+      ],
+      "mamsa": [
+        [
+          "rm",
+          "J"
+        ],
+        [
+          "rm_sales",
+          "J"
+        ],
+        [
+          "excise_rm",
+          "J"
+        ]
+      ]
+    },
+    "row_refs": {
+      "rm": 13,
+      "rm_sales": 102,
+      "excise_rm": 76,
+      "employee_subtotal": 23,
+      "labour_charges": 28,
+      "stores": 25,
+      "power": 26,
+      "repairs": 33,
+      "security": 58,
+      "rent_awakhal": 60,
+      "rent_mamsa": 61,
+      "depreciation_rows": [
+        80,
+        91
+      ]
+    },
+    "groups": [
+      {
+        "type": "shared_centre_split_by_production",
+        "centre": "H",
+        "products": [
+          "ingots",
+          "casting",
+          "cimould",
+          "billets_g"
+        ],
+        "rm_pool": "godhra",
+        "components": {
+          "salaries": {
+            "rows": [
+              23,
+              28
+            ]
+          },
+          "power": {
+            "secondary": "power_alloc",
+            "sign": -1
+          },
+          "stores": {
+            "rows": [
+              25
+            ]
+          },
+          "repairs": {
+            "rows": [
+              33
+            ]
+          },
+          "depreciation": {
+            "rows_range": [
+              80,
+              91
+            ]
+          },
+          "direct_expenses": {
+            "zero": true
+          }
+        },
+        "factory_oh": {
+          "secondary": "foh_alloc",
+          "sign": -1,
+          "basis": "rm_cost + salaries + power + stores + direct_expenses + repairs + depreciation"
+        }
+      },
+      {
+        "type": "own_centre",
+        "centre": "G",
+        "products": [
+          "ctd"
+        ],
+        "rm_cost_zero": true,
+        "components": {
+          "salaries": {
+            "rows": [
+              23
+            ]
+          },
+          "power": {
+            "secondary": "power_alloc",
+            "sign": -1
+          },
+          "stores": {
+            "rows": [
+              25
+            ]
+          },
+          "direct_expenses": {
+            "rows": [
+              28
+            ]
+          },
+          "repairs": {
+            "rows": [
+              33
+            ]
+          },
+          "depreciation": {
+            "rows_range": [
+              80,
+              91
+            ]
+          },
+          "factory_oh": {
+            "secondary": "foh_alloc",
+            "sign": -1
+          }
+        }
+      },
+      {
+        "type": "own_centre",
+        "centre": "I",
+        "products": [
+          "billets_a"
+        ],
+        "rm_pool": "awakhal",
+        "components": {
+          "salaries": {
+            "rows": [
+              23
+            ]
+          },
+          "power": {
+            "rows": [
+              26
+            ]
+          },
+          "stores": {
+            "rows": [
+              25
+            ]
+          },
+          "direct_expenses": {
+            "rows": [
+              60
+            ]
+          },
+          "repairs": {
+            "rows": [
+              33
+            ]
+          },
+          "depreciation": {
+            "rows_range": [
+              80,
+              91
+            ]
+          },
+          "factory_oh": {
+            "rows": [
+              58
+            ]
+          }
+        }
+      },
+      {
+        "type": "shared_centre_split_by_production",
+        "centre": "J",
+        "products": [
+          "billets_m",
+          "tmt"
+        ],
+        "rm_pool": "mamsa",
+        "components": {
+          "salaries": {
+            "rows": [
+              23
+            ]
+          },
+          "power": {
+            "rows": [
+              26
+            ]
+          },
+          "stores": {
+            "rows": [
+              25
+            ]
+          },
+          "direct_expenses": {
+            "rows": [
+              61
+            ]
+          },
+          "repairs": {
+            "zero": true
+          },
+          "depreciation": {
+            "zero": true
+          },
+          "factory_oh": {
+            "rows": [
+              58
+            ]
+          }
+        }
+      }
+    ],
+    "overheads": {
+      "admin": {
+        "centre": "M",
+        "basis": "cogs"
+      },
+      "selling": {
+        "centre": "N",
+        "basis": "net_sales"
+      },
+      "finance": {
+        "centre": "O",
+        "basis": "cogs + admin + selling"
+      }
+    },
+    "net_sales": {
+      "ingots": [
+        [
+          "C95",
+          1
+        ],
+        [
+          "C69",
+          1
+        ]
+      ],
+      "casting": [
+        [
+          "C96",
+          1
+        ],
+        [
+          "C70",
+          1
+        ]
+      ],
+      "cimould": [
+        [
+          "C97",
+          1
+        ],
+        [
+          "C71",
+          1
+        ]
+      ],
+      "ctd": [
+        [
+          "C98",
+          1
+        ],
+        [
+          "C72",
+          1
+        ]
+      ],
+      "billets_g": [
+        [
+          "E99",
+          1
+        ],
+        [
+          "E74",
+          1
+        ]
+      ],
+      "billets_a": [
+        [
+          "I99",
+          1
+        ],
+        [
+          "I74",
+          1
+        ]
+      ],
+      "billets_m": [
+        [
+          "J99",
+          1
+        ],
+        [
+          "J74",
+          1
+        ]
+      ],
+      "tmt": [
+        [
+          "J100",
+          1
+        ],
+        [
+          "J75",
+          1
+        ]
+      ]
+    },
+    "net_sales_sign": -1
+  },
+  "reconciliation": {
+    "incomes_not_in_cost": [
+      "D107",
+      "D108",
+      "D101",
+      "D109",
+      "D111"
+    ],
+    "expenses_not_in_cost": [
+      "D29",
+      "D43",
+      "D56",
+      "D57",
+      "D91",
+      "D50"
+    ],
+    "stock_finance": "D112",
+    "financial_profit_books": "C114",
+    "items": {
+      "add_amount_written_back": "D108",
+      "add_other_scrap_sales_pm": "D101",
+      "less_donations": "D29",
+      "less_loss_on_sale_of_vehicles": "D43",
+      "less_income_tax": "D56",
+      "less_rolling_mill_depreciation": "D91"
+    }
+  },
+  "comparison": {
+    "tolerance_rs": 1,
+    "cost_rows": {
+      "rm_qty": "E",
+      "rm_cost": "F",
+      "production_qty": "G",
+      "salaries": "H",
+      "power": "I",
+      "stores": "J",
+      "direct_expenses": "K",
+      "repairs": "L",
+      "depreciation": "M",
+      "factory_oh": "N",
+      "recoveries": "O",
+      "cost_of_production": "P"
+    },
+    "movement_rows": {
+      "opening_qty": "G",
+      "opening_value": "H",
+      "closing_qty": "I",
+      "closing_value": "J",
+      "sold_qty": "K",
+      "cogs": "L",
+      "admin": "M",
+      "selling": "N",
+      "finance": "O",
+      "cost_of_sales": "Q",
+      "net_sales": "R",
+      "margin": "S"
+    }
+  }
+}

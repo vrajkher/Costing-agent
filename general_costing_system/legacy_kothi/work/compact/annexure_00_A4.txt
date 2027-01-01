@@ -1,0 +1,28 @@
+===== annexure / A4 state=visible
+A1=Name Of The Company : Kothi Steel Limited
+A2=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001
+A3=For the Year : 1st April, 2017  to  31st March, 2018
+H4=Part - A4     
+A5=PRODUCT/SERVICE DETAILS (for the company as a whole)
+A7=Sr. | B7=Name of Product(s) /Service(s) | D7=UOM | E7=CETA heading (wherever applicable) | F7=Whether Covered under Cost Audit (Yes/No) | G7=Net Operational Revenue (net of taxes, duties etc.)
+G8=2017-18  (Rs.) | H8=2016-17  (Rs.)
+A10=A | B10=1 | C10=M.S.Ingots | D10=MT | E10=7206 10 90 | F10=Yes | G10=0 [=[1]Costing!$R$31] | H10=0
+B11=2 | C11=Casting | D11=MT | E11=7325 99 99 | F11=Yes | G11=6156951 [=[1]Costing!$R$32] | H11=15519783
+B12=3 | C12=CTD Bars | D12=MT | E12=7214 99 90 | F12=Yes | G12=0 [=[1]Costing!$R$38] | H12=0
+B13=4 | C13=C.I.Mould | D13=MT | E13=8454 20 20 | F13=Yes | G13=0 [=[1]Costing!$R$33] | H13=1400520
+B14=5 | C14=Billets | D14=MT | E14=7207 19 20 | F14=Yes | G14=2548398846 [=[1]Costing!$R$40+[1]Costing!$R$42+[1]Costing!$R$34] | H14=1782834571
+B15=6 | C15=TMT Bars | D15=MT | E15=7214 20 90 | F15=Yes | G15=607295857 [=[1]Costing!$R$44] | H15=35572485
+B16=7 | C16=RM Sales | D16=MT | E16=7204 49 00 | F16=No | G16=0 [=-[1]Control!$C$98] | H16=27639154
+A18=B | C18=Total net revenue from operations | G18=3161851654 [=SUM(G10:G16)] | H18=1862966513 [=SUM(H10:H16)]
+A20=C | C20=Other Incomes of company | G20=35369732 [=-[1]Control!$C$106-[1]Control!$C$108-[1]Control!$C$101-[1]Control!$C$102] | H20=1565836
+A22=D | C22=Total revenue as per financial Accounts | G22=3197221386 [=G20+G18] | H22=1864532349 [=H20+H18]
+A24=E | C24=Exceptional, Extra ordinary and Other Comprehensive Income, If any | G24=0 | H24=0
+A26=F | C26=Total Revenue Including Exceptional, Extra Ordinary and Other Comprehensive Income, if any | G26=3197221386 [=G24+G22] | H26=1864532349 [=H24+H22] | I26=89929934 [=3287151320-G26] | J26=Excise Duty difference
+A28=G | C28=Turnover as per Excise/service Tax Records  (Apr-June 17 for  2017-18) | G28=729492991.75 [='D6'!C21] | H28=1862966513
+A30=Note: Difference in Assessable Value and Net Revenue from Operations as per the details provided by the Company:
+A31=Total Revenue as per Financial Accounts is for the accounting year, whereas Turnover as per Excise/Service Tax Records is for the period upto 30th June, 2017.
+A32=Note: | C32=Reconciliation of Income as per Para F above with audited annual report: | G32=2017-18  (Rs.) | H32=2016-17  (Rs.)
+C34=Total Income as per Audited Annual Report:               | G34=3287151320 | H34=2094012997
+C35=Less: Excise Shown under Manufacturing Expense | G35=-89929934 | H35=-229480648
+C36=Net Income  | G36=3197221386 [=G34+G35] | H36=1864532349 [=H34+H35]
+G37=0 [=G36-G26] | H37=0 [=H36-H26]

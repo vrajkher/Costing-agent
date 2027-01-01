@@ -1,0 +1,35 @@
+control_row,label,tb_accounts,tb_value,control_value,difference,status
+17,Salaries & Wages,"['Salary', 'Wages']",8365966.0,8365966.0,0.0,PASS
+18,Director Salary,['Directors Salary'],360000.0,360000.0,0.0,PASS
+19,PF and Leave Encashments,"['Employers Contribution to PF', 'Leave Encashment', 'Employers Contribution to ESIC']",1158971.0,1158971.0,0.0,PASS
+20,Staff and Labour Welfare,['Staff Welfare'],17002.0,17002.0,0.0,PASS
+21,Bonus,['BONUS'],553250.0,553350.0,100.0,FAIL
+22,Gratuity,['Gratuity'],60688.0,60688.0,0.0,PASS
+26,Power,['Power Charges'],542151921.0,542151921.0,0.0,PASS
+27,Fuel - Diesel,['Diesel Expenses'],3050005.0,3050005.0,0.0,PASS
+28,Labour Charges,['Labour Charges'],613920.0,613920.0,0.0,PASS
+29,Donations & Gifts,['Gift & Donation'],106800.0,106800.0,0.0,PASS
+30,Rates & Taxes,['Rates & Taxes'],884363.95,884364.0,0.05000000004656613,PASS
+31,Legal & Professional Charges,"['Legal & Professional Charges', 'Professional Fees']",827921.0,827921.0,0.0,PASS
+33,Repairs & Maintenance - Plant,"['Repairs To Others', 'Repairs to P&M']",820665.0,820665.0,0.0,PASS
+35,Compensation Cess,['Compensation Cess (Exp)'],424632.0,424632.0,0.0,PASS
+36,Water Exps.,['Water Exp'],328370.0,328370.0,0.0,PASS
+37,Rent of portacryo tank,['Rent of Portacryo Tank (Gas)'],296815.0,296815.0,0.0,PASS
+41,Insurance Charges,['Insurance Charges'],761347.0,761347.0,0.0,PASS
+42,Freight & Octroi on Sales,['Freight Outward to Sales'],7191354.0,7191354.0,0.0,PASS
+44,Bank Charges & Commission,['Bank Charges'],3077195.18,3077195.0,-0.18000000016763806,PASS
+49,Professional Tax,['Professional Tax'],100.0,2500.0,2400.0,FAIL
+50,Penalty,['VAT Penalty'],15500.0,19900.0,4400.0,FAIL
+51,Swachh Bharat Cess & KKC,"['Swachh Bharat Cess Tax 0.5%', 'Krishi Kalyan Cess Tax 0.5%']",184628.0,184628.0,0.0,PASS
+55,Advt. Exps.,['Advertisement Exps.'],15000.0,15000.0,0.0,PASS
+56,Income Tax exps.,['Incometax'],22860.0,22860.0,0.0,PASS
+58,Security Expenses,['Security Expense'],2726320.55,2726321.0,0.4500000001862645,PASS
+59,Interest,"['Interest  to Bank', 'Interest To Bank (LC)', 'Interest on Term Loan', 'Interest on Vehicle Loan', 'Interest on Loan (Deposit)', 'Interest on Income Tax', 'Interest on Servicetax', 'Interest on EPF']",31534935.44,31534935.0,-0.4400000013411045,PASS
+60,Rent - Shreejal Plant,['Rent of Shreejal Plant'],6015000.0,6015000.0,0.0,PASS
+61,Rent - Narmada Plant,"['Rent of Narmada Plant', 'Rent of Jamuna Plant']",44934000.0,44934000.0,0.0,PASS
+65,Shortage Of Finished Goods,['Shortage of Finish Goods'],189014.94,189015.0,0.059999999997671694,PASS
+40,"Telephone, Postage, Communication","['Telephone Exps.', 'Postage & Telegramme']",153638.0,153638.0,0.0,PASS
+106,Interest Receipt,['Interest Receipt A/C.'],-578314.0,-578314.0,0.0,PASS
+96,Sales Castings (gross less excise),['Sales of Casting'],-6156951.0,-6156951.0,0.0,PASS
+99,Sales Billets (gross less excise),['Sales Of Billet'],-2548398846.0,-2548398846.0,0.0,PASS
+100,Sales TMT Bars (gross less excise),"['Sales of TMT', 'Sales of TMT IGST']",-607295857.0,-607295857.0,0.0,PASS

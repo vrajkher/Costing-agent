@@ -1,0 +1,58 @@
+===== workings / Qty. state=visible
+B1=KOTHI STEEL LIMITED, GODHRA | F1=YEAR :- | G1=2017-18
+C3=TYPE OF THE PRODUCT
+A4=Sr. | B4=PARTICULARS | C4=INGOTS, CASTING, CI MOULD & Billets | G4=CTD BARS | H4=Billets (Awakhal)  | I4=TMT & Billet  (Mamsa)
+A5=No. | G5=RM
+C7=MT | G7=MT | H7=MT | I7=MT
+A9=1 | B9=RAW MATERIALS :- | K9=As per data provided by Co.
+K10=# | L10=check zero
+B11=Opening Stock # | C11=9498.02 [=-(-7214.975-249.25-1927.74-106.055)] | G11=0 | H11=970.295 [=970.295] | I11=840.81 | K11=11309.125 | L11=0 [=K11-C11-G11-H11-I11]
+B13=Purchases # | C13=72679.57 [=72679.57] | G13=0 | H13=12144.01 | I13=24483.64 | K13=109307.22 | L13=0 [=K13-C13-G13-H13-I13]
+B14=Less: Sales # | C14=-1548.6 [=-1548.6] | H14=-134.805 | I14=-20.79 | K14=-1704.195 | L14=0 [=K14-C14-G14-H14-I14]
+B16=Closing Stock # | C16=-6121.45 [=-6121.45] | G16=0 | H16=-944.02 | I16=-1017.505 | K16=-8082.975 | L16=0 [=K16-C16-G16-H16-I16] | N16=Net RM Consumed Qty | R16=Billets
+N17=Total | O17=Ingots | P17=Castings | Q17=CI Mould | R17=Godhra | S17=Awakhal | T17=Mamsa | U17=TMT Bars | V17=CTD Bars
+A18=3 | B18=RAW MATERIALS CONSUMED | C18=74507.54 [=SUM(C11:C16)] | G18=0 [=SUM(G11:G16)] | H18=12035.48 [=SUM(H11:H16)] | I18=24286.155 [=SUM(I11:I16)] | K18=110829.175 | L18=0 [=K18-C18-G18-H18-I18] | N18=74507.54 [=C18] | O18=0 [=$N$18/$C$34*D34] | P18=180.6706 [=$N$18/$C$34*E34] | Q18=0 [=$N$18/$C$34*F34] | R18=74326.8694 [=$N$18/$C$34*H34]
+A20=4 | B20=RUNNERS & RISERS :-
+B21=Add: Consumption # | C21=0 | G21=0 | H21=0 | I21=0 | N21=0 [=C21]
+B22=Less: Generation # | C22=0 | G22=0 | H22=0 | I22=0 | K22=0 | L22=0 [=K22-C22-G22] | N22=0 [=+C22] | O22=0 [=$N$22/$C$34*D34] | P22=0 [=$N$22/$C$34*E34] | Q22=0 [=$N$22/$C$34*F34] | R22=0 [=$N$22/$C$34*H34]
+W23=Total RM Cosumed qty
+B24=NET CONSUMPTION | C24=74507.54 [=SUM(C18:C23)] | G24=0 [=SUM(G18:G23)] | H24=12035.48 [=SUM(H18:H23)] | I24=24286.155 [=SUM(I18:I23)] | N24=74507.54 [=C24] | O24=0 [=O18+N21+O22] | P24=180.6706 [=P18+P22] | Q24=0 [=Q18+Q22] | R24=74326.8694 [=R18+R22] | S24=12035.48 [=H24] | T24=2883.9803 [=$I$24/SUM($J$34+$K$34)*J34] | U24=21402.1747 [=$I$24/SUM($J$34+$K$34)*K34] | V24=0 [=G24] | W24=110829.175 [=SUM(O24:V24)]
+O25=0 [=N24-SUM(O24:R24)] | U25=0 [=I24-T24-U24]
+A26=5 | B26=Production # | C26=71542.182 [=+D34+E34+F34+H34] | G26=0 | H26=11666.813 [=I34] | I26=22516.005 [=J34+K34] | K26=39983.843 [=11666.813+5597.995+2876.805+19842.23] | L26=5801.025 [=K26-H26-I26]
+K27=71542.182 | L27=0 [=K27-C26]
+A28=6 | B28=Burning Loss | C28=2965.358 [=+C24-C26] | G28=0 [=+G24-G26] | H28=368.667 [=+H24-H26] | I28=1770.15 [=+I24-I26]
+B30=As a % to Consumption | C30=3.9799 [=C28/C24*100] | H30=3.0632 [=H28/H24*100] | I30=7.2887 [=I28/I24*100]
+A32=7 | B32=Finished Goods | H32=Billets
+C33=Total (Godhra) | D33=Ingots | E33=Castings | F33=CI Mould | G33=CTD Bars | H33=Godhra | I33=Awakhal | J33=Mamsa | K33=TMT Bars  (Mamsa)
+B34=Production | C34=71542.182 [=SUM(D34:F34)+H34] | D34=0 | E34=173.48 | F34=0 | G34=0 [=+G26] | H34=71368.702 | I34=11666.813 | J34=2673.775 [=5597.995-2876.805-47.415] | K34=19842.23
+B36=Add : Opening Stock # | C36=175.11 [=+D36+E36+F36+H36] | D36=0 | E36=0 [=0] | F36=0.6 | G36=10.28 | H36=174.51 [=174.51] | I36=37.39 [=37.39] | J36=67.165 [=67.165] | K36=177.755 [=177.755]
+B38=Less: Closing Stock # | C38=-326.487 [=+D38+E38+F38+H38] | D38=0 | E38=0 | F38=-0.6 | G38=-10.28 | H38=-325.887 [=-264.247-61.64] | I38=-126.633 | J38=-27.555 | K38=-1402.045 [=-1402.045]
+B40=Sales  | C40=71390.805 [=SUM(C34:C39)] | D40=0 [=SUM(D34:D39)] | E40=173.48 [=SUM(E34:E39)] | F40=0 [=SUM(F34:F39)] | G40=0 [=SUM(G34:G39)] | H40=71217.325 [=SUM(H34:H39)] | I40=11577.57 [=SUM(I34:I39)] | J40=2713.385 [=SUM(J34:J39)] | K40=18617.94 [=SUM(K34:K39)]
+B41=Check # | C41=0 [=+D40+E40+F40+H40-C40] | D41=0 | E41=0 [=173.48-E40] | F41=0 [=0-F40] | G41=0 [=0-G40] | H41=0 [=71278.965-61.64-H40] | I41=0 [=11577.57-I40] | J41=0 [=2713.385-J40] | K41=0 [=18617.94-K40]
+A43=8 | B43=Runners & Risers - valuation based on avergare rate of opening stock and closing stock. | D43=Rs. | I43=Billets
+I44=Godhra | J44=Awakhal
+B45=Opening Stock # | C45=0 | D45=0 | G45=5.78 | H45=121380 [=121380] | K45=191.17 [=+G45+C45+G36+C36]
+H46=#
+B47=Generated  | C47=0 [=-C22] | D47=0 [=($K$47)/($D$66+$E$66+$F$66+$H$66)*D66] | E47=0 [=($K$47)/($D$66+$E$66+$F$66+$H$66)*E66] | F47=0 [=($K$47)/($D$66+$E$66+$F$66+$H$66)*F66] | G47=0 | H47=0 [=-H49+H51-H45] | I47=0 [=($K$47)/($D$66+$E$66+$F$66+$H$66)*H66] | J47=0 | K47=0 [=-D49+D51-D45]
+B49=Captive Consumption / Sales | C49=0 [=-C21] | D49=0 [=+C49*(0+23500)/2] | G49=0 | H49=0 [=+G49*(21000+21000)/2]
+B51=Closing Stock | C51=0 [=SUM(C45:C50)] | D51=0 [=+C51*23500] | G51=5.78 [=SUM(G45:G50)] | H51=121380 [=+G51*21000]
+B52=Check  as per Financial Account # | C52=0 [=0] | D52=0 | G52=5.78 [=5.78] | H52=121380
+B53=Check Balancing # | D53=0 [=+D45+D47+D49+E47+F47+I47] | G53=0 [=G52-G51] | H53=121380 [=+H45+H47+H49]
+A55=9 | B55=RM Average rate of Consumption - Cost
+B57=Quantity Consumed MT | C57=74507.54 [=+C18]
+B59=Value of Consumption Rs. | C59=1848805797.5 [=+C72+I73]
+B61=Rs. Per MT for this year | C61=24813.6739 [=(+C59/C57)]
+B62=Rs. Per MT for previous year # | C62=19960.1649 | H62=217.2751 [=Costing!V34] | I62=268.9758 [=Costing!V40] | J62=128.5006 [=Costing!V42] | K62=7063559.6397 [=Reco!E44]
+B63=Increase / (Decrease) in rate per MT | C63=4853.5089 [=C61-C62] | D63=0 [=Costing!V31] | E63=109.6095 [=Costing!V32] | F63=0 [=Costing!V33] | G63=0 [=Costing!V38] | H63=Billets | K63=77.5108 [=Costing!V44]
+D64=Ingots | E64=Castings | F64=CI Mould | G64=CTD Bars | H64=Godhra | I64=Awakhal | J64=Mamsa | K64=TMT Bars (Mamsa)
+A65=10 | B65=RM Cost Weightage based on quality of RM Input. But this is actually dependent/based on sales realisation rate | D65=1 | E65=1.085 | F65=1.2 | G65=0.75 | H65=0.867 | I65=1 | J65=0.979 | K65=1.16
+B66=Production MT | C66=71542.182 [=SUM(D66:H66)] | D66=0 [=+D34] | E66=173.48 [=+E34] | F66=0 [=+F34] | G66=0 [=+G34] | H66=71368.702 [=+H34] | I66=11666.813 [=+I34] | J66=2673.775 [=+J34] | K66=19842.23 [=+K34]
+B67=Equivalent Prod for RM Cost | C67=62064.8904 [=SUM(D67:H67)] | D67=0 [=+D66*D65] | E67=188.2258 [=+E66*E65] | F67=0 [=+F66*F65] | G67=0 [=+G66*G65] | H67=61876.6646 [=+H66*H65] | I67=11666.813 [=+I66*I65] | J67=2617.6257 [=+J66*J65] | K67=23016.9868 [=+K66*K65]
+B69=Total RM Cost as per P&L # | C69=1601523643.5 [=+Control!E13]
+B70=RM Expenses | C70=0 [=+Control!E46+Control!E47+Control!E53]
+B71=RM Sales | C71=-28931083.15 [=+Control!E102+Control!E76]
+B72=Total Net RM Cost | C72=1572592560.35 [=+C69+C70+C71]
+B73=Allocates RM Cost | C73=1572592560.35 [=SUM(D73:H73)] | D73=0 [=+$C$72/$C$67*D67] | E73=4769242.1702 [=+$C$72/$C$67*E67] | F73=0 [=+$C$72/$C$67*F67] | G73=0 [=+$C$72/$C$67*G67] | H73=1567823318.1798 [=+$C$72/$C$67*H67] | I73=276213237.15 [=Control!I13+Control!I102+Control!I76] | J73=54364675.7723 [=(Control!$J$13/(Qty.!$J$67+Qty.!$K$67))*Qty.!J67] | K73=478032826.7277 [=(Control!$J$13/(Qty.!$J$67+Qty.!$K$67))*Qty.!K67]
+B74=RM rate per MT | E74=27491.5966 [=+E73/E66] | F74=#DIV/0! [=+F73/F66] | H74=21967.9394 [=+H73/H66] | I74=23675.1234 [=+I73/I66] | J74=20332.5544 [=+J73/J66] | K74=24091.6886 [=+K73/K66]
+B76=Sales Realisation Rs. | C76=2606615852 [=SUM(D76:I76)] | D76=0 [=-Control!E95+Control!E69] | E76=6443421 [=-Control!E96+Control!E70] | F76=0 [=-Control!E97+Control!E71] | G76=0 [=-Control!E98+Control!E72] | H76=2238735458 [=-Control!E99+Control!E74] | I76=361436973 [=-Control!I99+Control!I74] | J76=86117117 [=-Control!J99+Control!J74] | K76=648978553 [=-Control!J100+Control!J75]
+B77=Rate Rs. Per MT | E77=37142.1547 [=+E76/E40] | F77=#DIV/0! [=+F76/F40] | H77=31435.2646 [=+H76/H40] | I77=31218.7249 [=+I76/I40] | J77=31737.8909 [=+J76/J40] | K77=34857.6992 [=+K76/K40]

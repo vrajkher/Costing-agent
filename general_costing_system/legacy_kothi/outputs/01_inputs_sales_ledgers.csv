@@ -1,0 +1,8 @@
+ledger,sheet,lines,qty_mt,value_rs,net_sales_col_total,excise,date_from,date_to,voucher_types
+godhra_billet_dup,Billet Godhra,2601,71280.5,2125321468.0,2125321468,56357675.0,2017-04-01,2018-03-31,"{""Excise Sales"": 610, ""Sales"": 1991}"
+casting,Sales of Casting,13,173.48,6156951.0,6156951,143235.0,2017-04-12,2018-03-06,"{""Excise Sales"": 3, ""Sales"": 10}"
+godhra_billet,Billet Godhra,2601,71280.5,2125321468.0,2125321468,56357675.0,2017-04-01,2018-03-31,"{""Excise Sales"": 610, ""Sales"": 1991}"
+awakhal_billet,Sales Of Billet,440,11577.57,343589931.0,342554835,9182295.0,2017-04-01,2018-03-31,"{""Excise Sales"": 103, ""Journal"": 1, ""Sales"": 336}"
+noname_billet,Sales Of Billet,118,2808.74,81557639.0,80522543,3922929.0,2017-04-02,2018-03-21,"{""Excise Sales"": 35, ""Journal"": 1, ""Sales"": 82}"
+combined_billet,Sales Of Billet,3157,85628.755,2549433942.0,2548398846,69204125.0,2017-04-01,2018-03-31,"{""Excise Sales"": 747, ""Journal"": 1, ""Sales"": 2409}"
+tmt,Sales of TMT,1246,18545.34,606924195.0,606924195,20841348.0,2017-04-01,2018-03-31,"{""Excise Sales"": 357, ""Sales"": 889}"

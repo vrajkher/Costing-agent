@@ -1,0 +1,13 @@
+===== workings / Proforma-D state=visible
+C2=KOTHI STEEL LIMITED, GODHRA [=Control!B1] | L2=PROFORMA - D
+C4=Statement Showing Movements of Finished Products for the year :-2016-17
+B6=Sr. | C6=Particulars | D6=Opening Stock | F6=Production | H6=Total | J6=Closing Stock | L6=Net Issued for Sales
+B7=No. | D7=Qty | E7=Amount | F7=Qty | G7=Amount | H7=Qty | I7=Amount | J7=Qty | K7=Amount | L7=Qty | M7=Amount
+D8=(MT) | E8=(Rs.) | F8=(MT) | G8=(Rs.) | H8=(MT) | I8=(Rs.) | J8=(MT) | K8=(Rs.) | L8=(MT) | M8=(Rs.)
+B11=1 | C11=MS Ingots | D11=0 [=Costing!G31] | E11=0 [=Costing!H31] | F11=0 [=Costing!E31] | G11=0 [=Costing!F31] | H11=0 [=+F11+D11] | I11=0 [=+G11+E11] | J11=0 [=Costing!I31] | K11=0 [=Costing!J31] | L11=0 [=+H11-J11] | M11=0 [=+I11-K11]
+B13=2 | C13=Castings | D13=0 [=Costing!G32] | E13=0 [=Costing!H32] | F13=173.48 [=Costing!E32] | G13=6028658.5197 [=Costing!F32] | H13=173.48 [=+F13+D13] | I13=6028658.5197 [=+G13+E13] | J13=0 [=Costing!I32] | K13=0 [=Costing!J32] | L13=173.48 [=+H13-J13] | M13=6028658.5197 [=+I13-K13]
+B15=3 | C15=C.I.Mould | D15=0.6 [=Costing!G33] | E15=18903.9535 [=Costing!H33] | F15=0 [=Costing!E33] | G15=0 [=Costing!F33] | H15=0.6 [=+F15+D15] | I15=18903.9535 [=+G15+E15] | J15=0.6 [=Costing!I33] | K15=18903.9535 [=Costing!J33] | L15=0 [=+H15-J15] | M15=0 [=+I15-K15]
+B17=4 | C17=CTD Bars | D17=10.28 [=Costing!G38] | E17=323815.7657 [=Costing!H38] | F17=0 [=Costing!E38] | G17=0 [=Costing!F38] | H17=10.28 [=+F17+D17] | I17=323815.7657 [=+G17+E17] | J17=10.28 [=Costing!I38] | K17=323815.7657 [=Costing!J38] | L17=0 [=+H17-J17] | M17=0 [=+I17-K17]
+B19=5 | C19=Billets | D19=279.065 [=Costing!G34+Costing!G40+Costing!G42] | E19=6786294.4386 [=Costing!H34+Costing!H40+Costing!H42] | F19=85709.29 [=Costing!E34+Costing!E40+Costing!E42] | G19=2494492190.8173 [=Costing!F34+Costing!F40+Costing!F42] | H19=85988.355 [=+F19+D19] | I19=2501278485.256 [=+G19+E19] | J19=480.075 [=Costing!I34+Costing!I40+Costing!I42] | K19=16885726.6819 [=Costing!J34+Costing!J40+Costing!J42] | L19=85508.28 [=+H19-J19] | M19=2484392758.5741 [=+I19-K19]
+B21=6 | C21=TMT Bars | D21=177.755 [=Costing!G44] | E21=4787494.0766 [=Costing!H44] | F21=19842.23 [=Costing!E44] | G21=640489890.6182 [=Costing!F44] | H21=20019.985 [=+F21+D21] | I21=645277384.6948 [=+G21+E21] | J21=1402.045 [=Costing!I44] | K21=50209579.1937 [=Costing!J44] | L21=18617.94 [=+H21-J21] | M21=595067805.5011 [=+I21-K21]
+C23=Total | D23=467.7 [=SUM(D11:D22)] | E23=11916508.2344 [=SUM(E11:E22)] | F23=105725 [=SUM(F11:F22)] | G23=3141010739.9552 [=SUM(G11:G22)] | H23=106192.7 [=SUM(H11:H22)] | I23=3152927248.1896 [=SUM(I11:I22)] | J23=1893 [=SUM(J11:J22)] | K23=67438025.5947 [=SUM(K11:K22)] | L23=104299.7 [=SUM(L11:L22)] | M23=3085489222.5949 [=SUM(M11:M22)]

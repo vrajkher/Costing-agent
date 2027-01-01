@@ -1,0 +1,26 @@
+===== annexure / C1 state=hidden
+A1=PART - C
+A2=For Service Sector
+A4=#REF! [=#REF!]
+A5=#REF! [=#REF!] | E5=Part C (1)   
+A6=#REF! [=#REF!]
+A8=Name of Service :
+A9=Service Code (if applicable) :
+A11=QUANTITATIVE INFORMATION
+A13=Sr. | B13=Particulars | C13=UoM | D13=Service Name 
+D14=2014-15 | E14=2013-14
+A15=1 | B15=Available Capacity :
+A16=(a) | B16=Installed Capacity
+A17=(b) | B17=Capacity enhanced during the year, if any
+A18=(c) | B18=Total available Capacity
+A20=2 | B20=Actual Services Provided :
+A21=(a) | B21=Own Services
+A22=(b) | B22=Services under contractual arrangements
+A23=(c) | B23=Outsourced Services
+A24=(d) | B24=Total Services
+A26=3 | B26=Total Services provided as per Service Tax Records
+A28=4 | B28=Capacity Utilization (in-house)
+A30=5 | B30=Actual Sales
+A31=(a) | B31=Services rendered - Domestic
+A32=(b) | B32=Services rendered - Export
+A33=(c) | B33=Total Services Rendered

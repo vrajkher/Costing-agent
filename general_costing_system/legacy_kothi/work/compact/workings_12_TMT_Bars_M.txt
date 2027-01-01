@@ -1,0 +1,72 @@
+===== workings / TMT Bars-M state=visible
+C2=Name of the Company | D2=KOTHI STEEL LIMITED
+C4=Address of the Company : | D4=Vejalpur Road, 
+D5=Village : Chikhodra,
+D6=Tal. Godhra - 389 001
+D8=PROFORMA - B | F8=Page - 1
+C10=Name of the Product : | D10=TMT Bars - Mamsa Plant
+C12=Statement Showing Cost of Production and  Cost of Sales for the year :-2016-17
+B14=A | C14=QUANTITATIVE DETAILS
+B16=Sr. | C16=Particulars | D16=Unit | E16=This | F16=Previous
+B17=No. | E17=Year | F17=Year 
+B19=1 | C19=Installed Capacity (Part of The Year) | D19=MT | E19=25200 [=70*30*12] | F19=0
+B21=2 | C21=Capacity enhanced during the year | D21=MT [=+D19] | E21=N/A | F21=N/A
+C22=by leasing arrangements
+B24=3 | C24=Actual Production | D24=MT [=+D21] | E24=19842.23 [=Costing!E44] | F24=0
+B26=4 | C26=Production as % of Installed Capacity | D26=% | E26=78.739 [=+E24/E19*100] | F26=0
+B28=5 | C28=Captive Consumption | D28=MT [=+D24] | E28=0 | F28=0
+B30=6 | C30=Quantity Sold / Transfer | D30=MT [=+D28] | E30=18617.94 [=Costing!P44] | F30=0
+B32=7 | C32=Closing Stocks | D32=MT [=+D30] | E32=1402.045 [=Costing!I44] | F32=0
+B34=8 | C34=Opening Stocks | D34=MT [=+D32] | E34=177.755 [=+E30+E32-E24] | F34=0
+C35=Check | E35=-0 [=Costing!G44-E34]
+B37=B | C37=COST INFORMATION | D37=TMT Bars - Mamsa Plant [=+D10] | G37=PROFORMA - B  | I37=Page - 2
+B39=Sr. | C39=Particulars | D39=Unit | E39=Qty | F39=Rate | G39=Amount | H39=Cost per MT
+B40=No. | H40=This Year | I40=Pre. Year
+B42=1 | C42=Cost of Materials
+C43= - Purchased Scrap | D43=MT [=+D34] | E43=21402.1747 [=Costing!E21] | F43=22335.7127 [=+G43/E43] | G43=478032826.7277 [=Costing!F21] | H43=24091.6886 [=+G43/$E$88] | I43=0
+C44= - Own Scrap | D44=MT [=+D43] | E44=0 [=Qty.!G21] | G44=0 [=-Qty.!H49] | H44=0 [=+G44/$E$88] | I44=0
+B46=2 | C46=Process Chemical Consumed | G46=0 | H46=0 [=+G46/$E$88] | I46=0
+B48=3 | C48=Utilities
+C49=- Power       ( In Lacs Units ) | D49=Kwhrs | E49=18928085.7038 [=Costing!D60] | F49=4.8329 [=4.832901704] | G49=117921973.9349 [=Costing!I21] | H49=5942.9799 [=+G49/$E$88] | I49=0
+C50=- Fuel | G50=0 | H50=0 [=+G50/$E$88] | I50=0
+C51=- Gas | G51=0 | H51=0 [=+G51/$E$88] | I51=0
+B53=4 | C53=Salaries, Wages and Labour Charges | G53=348881.3215 [=Costing!H21] | H53=17.5828 [=+G53/$E$88] | I53=0
+B55=5 | C55=Consumable Stores & Spares | G55=4437426.1947 [=Costing!J21] | H55=223.6355 [=+G55/$E$88] | I55=0
+B57=6 | C57=Depreciation | G57=0 [=Costing!M19] | H57=0 [=+G57/$E$88] | I57=0
+B59=7 | C59=Lease Rent | G59=39598088.6849 [=Costing!K21] | H59=1995.6471 [=+G59/$E$88] | I59=0
+B61=8 | C61=Repairs and Maintenance | G61=0 [=Costing!L19] | H61=0 [=+G61/$E$88] | I61=0
+B63=9 | C63=Other Works Overheads | G63=150693.7545 [=Costing!N21] | H63=7.5946 [=+G63/$E$88] | I63=0
+B65=10 | C65=Sub Total ( 2 to 9) | G65=162457063.8904 [=SUM(G46:G64)] | H65=8187.4398 [=SUM(H46:H64)] | I65=0
+B67=11 | C67=Royalty | G67=0 | H67=0 [=+G67/$E$88] | I67=0
+B69=12 | C69=Tech.Assistance / Foreign Knowhow Fee | G69=0 | H69=0 [=+G69/$E$88] | I69=0
+B71=13 | C71=Research & Development Charges | G71=0 | H71=0 [=+G71/$E$88] | I71=0
+B73=14 | C73=Quality Control Expenses | G73=0 | H73=0 [=+G73/$E$88] | I73=0
+B75=15 | C75=Administrative Overheads | G75=0 [=0] | H75=0 [=+G75/$E$88] | I75=0
+B77=16 | C77=Sub Total ( 1 + 10 to 15) | G77=640489890.6182 [=SUM(G65:G76)+G43+G44] | H77=32279.1284 [=SUM(H65:H76)+H43+H44] | I77=0
+B79=17 | C79=Adjustment for variences | G79=0 | H79=0 [=+G79/$E$88] | I79=0
+B81=18 | C81=Add :  Opening Stock Work in Process | G81=0 | H81=0 [=+G81/$E$88] | I81=0
+C82=Less : Closing Stock Work in Process | G82=0 | H82=0 [=+G82/$E$88] | I82=0
+B84=19 | C84=Less : Credits for recoveries/ Deffectives | D84=MT [=+D88] | E84=0 [=Qty.!R22] | F84=0 [=IF(G84<>0,(G84/E84),0)] | G84=0 [=Costing!O10] | H84=0 [=+G84/$E$88] | I84=0
+B86=20 | C86=Packing Cost | G86=0 | H86=0 [=+G86/$E$88] | I86=0
+B88=21 | C88=Cost of Production  | D88=MT | E88=19842.23 [=+E24] | F88=32279.1284 [=+G88/E88] | G88=640489890.6182 [=SUM(G77:G87)] | H88=32279.1284 [=SUM(H77:H87)] | I88=0
+B90=22 | C90=Finished Goods Purchases | D90=MT [=+D88] | G90=0
+B92=23 | C92=Add :  Opening Stock Finished Goods # | D92=MT [=+D90] | E92=177.755 [=Costing!G44] | F92=26933.105 [=+G92/E92] | G92=4787494.0766 [=Costing!H44]
+C93=Less : Closing Stock Finished Goods | D93=MT [=+D92] | E93=1402.045 [=Costing!I44] | F93=35811.6745 [=+G93/E93] | G93=50209579.1937 [=Costing!J44] | H93=-317.0636 [=+H95-H88] | I93=0
+B95=24 | C95=Total Cost of Sales  | D95=MT [=+D93] | E95=18617.94 [=+E88+E90+E92-E93] | F95=31962.0648 [=+G95/E95] | G95=595067805.5011 [=+G88+G90+G92-G93] | H95=31962.0648 [=+F95] | I95=0
+C97=KOTHI STEEL LIMITED [=D2]
+C99=Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2016-17 | H99=PROFORMA - C
+C102=Name of the Product : [=C10] | D102=TMT Bars - Mamsa Plant [=+D10]
+B104=Sr. | C104=Particulars | D104=Unit | E104=Qty | F104=Rate | G104=Amount | H104=Cost per MT
+B105=No. | H105=This Year | I105=Pre. Year
+B107=1 | C107=Cost of Sales | D107=MT [=+D90] | E107=18617.94 [=+E95] | F107=31962.0648 [=+F95] | G107=595067805.5011 [=+G95] | H107=31962.0648 [=+H95] | I107=0
+B109=2 | C109=Adjustments for Branch Stocks | G109=0 | H109=0 | I109=0
+B111=3 | C111=Bonus | G111=0 | H111=0 [=+G111/$E$121] | I111=0
+B113=4 | C113=Admn Overheads | G113=2243758.1161 [=Costing!M44] | H113=120.5159 [=+G113/$E$121] | I113=0
+B115=5 | C115=Financial Overheads | G115=6563676.5263 [=Costing!O44] | H115=352.5458 [=+G115/$E$121] | I115=0
+B117=6 | C117=Selling Overheads | G117=1977525.6754 [=Costing!N44] | H117=106.2161 [=+G117/$E$121] | I117=0
+B119=7 | C119=Distribution Overheads | G119=0 | H119=0 [=+G119/$E$121] | I119=0
+B121=8 | C121=Total Cost of Sales | D121=MT [=+D107] | E121=18617.94 [=+E107] | F121=32541.3427 [=+G121/E121] | G121=605852765.8188 [=SUM(G107:G120)] | H121=32541.3427 [=SUM(H107:H120)] | I121=0
+B123=9 | C123=Sales Realisation | D123=MT [=+D121] | E123=18617.94 [=+E121] | F123=32618.8535 [=+G123/E123] | G123=607295857 [=Costing!R44] | H123=32618.8535 [=+F123] | I123=0
+B125=10 | C125=Margin ( + / -) | D125=MT [=+D123] | E125=18617.94 [=+E123] | F125=77.5108 [=+G125/E125] | G125=1443091.1812 [=+G123-G121] | H125=77.5108 [=+H123-H121] | I125=0
+E126=18617.94 [=Costing!P44] | G126=1443091.1812 [=Costing!S44] | H126=77.5108 [=Costing!V44] | I126=0
+E127=0 [=E125-E126] | G127=0 [=G125-G126]

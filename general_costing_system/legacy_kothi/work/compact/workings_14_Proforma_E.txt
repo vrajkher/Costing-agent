@@ -1,0 +1,16 @@
+===== workings / Proforma-E state=visible
+C2=KOTHI STEEL LIMITED, GODHRA [=+Control!B1] | J2=PROFORMA - E
+C4=Statement showing Cost of Sales, Sales Realisation and Margin for the products for the year :- 2016-17
+B6=Sr. | C6=Particulars | D6=Issued for Sales | F6=Admn | G6=Financial | H6=S & D | I6=Total Cost | J6=Sales | K6=Margin
+G7=Overheads | H7=Overheads | I7=of Sales | J7=Realisation | K7=( + / -)
+B8=No. | D8=Qty
+D9=(MT) | E9=(Rs) | F9=(Rs) | G9=(Rs) | H9=(Rs) | I9=(Rs) | J9=(Rs) | K9=(Rs)
+B11=1 | C11=MS Ingots [='Proforma-D'!C11] | D11=0 [=+'Proforma-D'!L11] | E11=0 [=+'Proforma-D'!M11] | F11=0 [=Costing!M31] | G11=0 [=Costing!O31] | H11=0 [=Costing!N31] | I11=0 [=SUM(E11:H11)] | J11=0 [=Costing!R31] | K11=0 [=+J11-I11]
+B13=2 | C13=Castings [='Proforma-D'!C13] | D13=173.48 [=+'Proforma-D'!L13] | E13=6028658.5197 [=+'Proforma-D'!M13] | F13=22731.6137 [=Costing!M32] | G13=66497.0574 [=Costing!O32] | H13=20048.7597 [=Costing!N32] | I13=6137935.9504 [=SUM(E13:H13)] | J13=6156951 [=Costing!R32] | K13=19015.0496 [=+J13-I13]
+B15=3 | C15=C.I.Mould [='Proforma-D'!C15] | D15=0 [=+'Proforma-D'!L15] | E15=0 [=+'Proforma-D'!M15] | F15=0 [=Costing!M33] | G15=0 [=Costing!O33] | H15=0 [=Costing!N33] | I15=0 [=SUM(E15:H15)] | J15=0 [=Costing!R33] | K15=0 [=+J15-I15]
+B17=4 | C17=CTD Bars [='Proforma-D'!C17] | D17=0 [=+'Proforma-D'!L17] | E17=0 [=+'Proforma-D'!M17] | F17=0 [=Costing!M38] | G17=0 [=Costing!O38] | H17=0 [=Costing!N38] | I17=0 [=SUM(E17:H17)] | J17=0 [=Costing!R38] | K17=0 [=+J17-I17]
+B19=5 | C19=Billets [='Proforma-D'!C19] | D19=85508.28 [=+'Proforma-D'!L19] | E19=2484392758.5741 [=+'Proforma-D'!M19] | F19=9367632.3336 [=Costing!M34+Costing!M40+Costing!M42] | G19=27403642.4164 [=Costing!O34+Costing!O40+Costing!O42] | H19=8298301.5463 [=Costing!N34+Costing!N40+Costing!N42] | I19=2529462334.8704 [=SUM(E19:H19)] | J19=2548398846 [=Costing!R34+Costing!R40+Costing!R42] | K19=18936511.1296 [=+J19-I19]
+B21=6 | C21=TMT Bars [='Proforma-D'!C21] | D21=18617.94 [=+'Proforma-D'!L21] | E21=595067805.5011 [=+'Proforma-D'!M21] | F21=2243758.1161 [=Costing!M44] | G21=6563676.5263 [=Costing!O44] | H21=1977525.6754 [=Costing!N44] | I21=605852765.8188 [=SUM(E21:H21)] | J21=607295857 [=Costing!R44] | K21=1443091.1812 [=+J21-I21]
+C23=Total | D23=104299.7 [=SUM(D11:D22)] | E23=3085489222.5949 [=SUM(E11:E22)] | F23=11634122.0634 [=SUM(F11:F22)] | G23=34033816 [=SUM(G11:G22)] | H23=10295875.9814 [=SUM(H11:H22)] | I23=3141453036.6397 [=SUM(I11:I22)] | J23=3161851654 [=SUM(J11:J22)] | K23=20398617.3603 [=SUM(K11:K22)]
+K24=20398617.3603 [=Costing!S46]
+K25=0 [=K24-K23]

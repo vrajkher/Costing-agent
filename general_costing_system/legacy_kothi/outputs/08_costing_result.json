@@ -1,0 +1,166 @@
+{
+ "status": "DRAFT FOR CMA REVIEW - not signed, not filed, not sent",
+ "company": "Kothi Steel Limited, Godhra",
+ "period": "1 April 2017 to 31 March 2018",
+ "source_sha256": {
+  "01_costing_workings.xlsx": "584a93ce84d8763dd421f8d2e1b38a694c31fedcc3de4f62f734dcf808076c1b",
+  "02_cost_audit_annexure.xlsx": "d6422e7cc36b135b91a8124f2fd9b0019beaba43c385fb94211facfa6fef048e",
+  "03_cost_accounting_policy_converted.xlsx": "2b05cd45ec945ad377935191493d9471717d76ba2c94d83281d26c38d247df1e",
+  "04_input_trial_balance.xlsx": "d815e3dbeda6e65fc13687d3ada05bfd5910066770a1c3796daa50dc60025bcb",
+  "05_input_sales_excise_vat_rm_summary.xlsx": "83c61050ddc4c0bada2f74023ffd6f0e408083fed6d35f24c9e872498f2aebda",
+  "06_input_godhra_billet_and_casting_sales.xlsx": "e1d5e4fd597fa8747dd19609ea42c05975036d6a99a489d16020023957609d1f",
+  "07_input_godhra_billet_sales.xlsx": "67ee35c7ad2f8e66486ee923c1ad14c7cf6f8fade6c7d0573fb99892a488779d",
+  "08_input_awakhal_billet_sales.xlsx": "ae0896ac168d5849957742aeb0b8b326e0093176b47cfefc0904d0a67912fba6",
+  "09_input_billet_sales_plant_not_named.xlsx": "34393b8e3bcb4553e1af79a7b0749ca893c6ee1cb6fdc460106ae5e8a07dc3d7",
+  "10_input_combined_billet_sales.xlsx": "6d6e11833a9ba900ad685955dbac60f26673754acc0c831de0bf706abd919ea8",
+  "11_input_tmt_sales.xlsx": "04010caec4fec8464bf5d1c2555452180aa5d51e881d325ea328e797a63df4d0"
+ },
+ "rule_counts": {
+  "PASS": 89,
+  "REVIEW": 9,
+  "FAIL": 8,
+  "INFO": 8
+ },
+ "control_allocation_differences": [],
+ "product_comparison": {
+  "values_compared": 184,
+  "mismatches": []
+ },
+ "totals": {
+  "rm_cost": 2381203300.0,
+  "salaries": 4490214.446923597,
+  "power": 545576618.915948,
+  "stores": 106847554.7705163,
+  "direct_expenses": 50949000.0,
+  "repairs": 820665.0,
+  "depreciation": 20448995.0,
+  "factory_oh": 30674391.82181727,
+  "recoveries": 0.0,
+  "cost_of_production": 3141010739.955205,
+  "opening_value": 11916508.23437759,
+  "closing_value": 67438025.59469181,
+  "cogs": 3085489222.5948906,
+  "admin": 11634122.063388411,
+  "selling": 10295875.981406355,
+  "finance": 34033816.0,
+  "cost_of_sales": 3141453036.6396856,
+  "net_sales": 3161851654.0,
+  "margin": 20398617.360314533,
+  "production_qty": 105725.0,
+  "opening_qty": 467.7,
+  "closing_qty": 1893.0,
+  "sold_qty": 104299.7
+ },
+ "reconciliation": {
+  "cost_profit": 20398617.360314533,
+  "incomes_not_in_cost": 2284583.0,
+  "expenses_not_in_cost": -1385634.0,
+  "stock_increase_costing": 55521517.36031421,
+  "stock_increase_finance": 62585077.0,
+  "stock_valuation_difference": 7063559.639685787,
+  "financial_profit_rebuilt": 28361126.00000032,
+  "financial_profit_books": 28361126.0,
+  "difference": 3.203749656677246e-07,
+  "items": {
+   "add_amount_written_back": 290508.0,
+   "add_other_scrap_sales_pm": 1994075.0,
+   "less_donations": -106800.0,
+   "less_loss_on_sale_of_vehicles": -854105.0,
+   "less_income_tax": -22860.0,
+   "less_rolling_mill_depreciation": -401869.0
+  }
+ },
+ "quantities": {
+  "rm_consumed": {
+   "godhra": 74507.54000000001,
+   "awakhal": 12035.48,
+   "mamsa": 24286.155,
+   "ctd": 0.0,
+   "company": 110829.17499999999
+  },
+  "rm_consumed_by_product": {
+   "ingots": 0.0,
+   "casting": 180.67058730749926,
+   "cimould": 0.0,
+   "billets_g": 74326.86941269251,
+   "billets_a": 12035.48,
+   "billets_m": 2883.9802658209123,
+   "tmt": 21402.174734179083,
+   "ctd": 0.0
+  },
+  "sold": {
+   "ingots": 0.0,
+   "casting": 173.48,
+   "cimould": 0.0,
+   "billets_g": 71217.325,
+   "billets_a": 11577.57,
+   "billets_m": 2713.385,
+   "tmt": 18617.940000000002,
+   "ctd": 0.0
+  },
+  "burning_loss": {
+   "godhra": 2965.3580000000075,
+   "awakhal": 368.66699999999946,
+   "mamsa": 1770.1499999999978
+  },
+  "godhra_production": 71542.182,
+  "mamsa_production": 22516.005,
+  "total_production": 105725.0
+ },
+ "missing_inputs": [
+  {
+   "en": "Raw material purchase register / FIFO valuation workings",
+   "gu": "કાચા માલની ખરીદીનું રજિસ્ટર / FIFO મૂલ્યાંકનનું કાર્યપત્રક",
+   "why_en": "Needed to rebuild raw material consumption value independently. Plant-wise RM value is taken from the company Control sheet and summary.",
+   "why_gu": "કાચા માલના વપરાશની રકમ સ્વતંત્ર રીતે ફરી બનાવવા જોઈએ. પ્લાન્ટ પ્રમાણેની રકમ કંપનીના Control પત્રક અને સારાંશમાંથી લીધી છે."
+  },
+  {
+   "en": "Raw material stock quantities (opening, purchases, sales, closing) by plant, as a separate company input",
+   "gu": "પ્લાન્ટ પ્રમાણે કાચા માલના સ્ટોકના જથ્થા (શરૂઆત, ખરીદી, વેચાણ, અંત) અલગ ઇનપુટ તરીકે",
+   "why_en": "Only inside the workings Qty. sheet ('As per data provided by Co.'). Summary note says purchases were entered once for all plants.",
+   "why_gu": "ફક્ત કાર્યપત્રકના Qty. પત્રકમાં છે ('As per data provided by Co.'). સારાંશની નોંધ મુજબ ખરીદી બધા પ્લાન્ટ માટે એકસાથે નોંધાઈ છે."
+  },
+  {
+   "en": "Production and finished goods stock quantities by product, as a separate company input",
+   "gu": "ઉત્પાદન અને તૈયાર માલના સ્ટોકના જથ્થા અલગ ઇનપુટ તરીકે",
+   "why_en": "Only inside the workings Qty. sheet.",
+   "why_gu": "ફક્ત કાર્યપત્રકના Qty. પત્રકમાં છે."
+  },
+  {
+   "en": "Staff and worker numbers by cost centre, stores consumption %, power units and power allocation %",
+   "gu": "ખર્ચ કેન્દ્ર પ્રમાણે સ્ટાફ અને કામદારોની સંખ્યા, સ્ટોર્સ વપરાશની ટકાવારી, પાવરના યુનિટ અને પાવર વહેંચણીની ટકાવારી",
+   "why_en": "Allocation bases are only in Control rows 9-11 and 120-121.",
+   "why_gu": "વહેંચણીના આધાર ફક્ત Controlની લીટી 9-11 અને 120-121માં છે."
+  },
+  {
+   "en": "Depreciation schedule / fixed asset register",
+   "gu": "ઘસારાનું પત્રક / કાયમી મિલકત રજિસ્ટર",
+   "why_en": "Depreciation is not a separate account in the trial balance.",
+   "why_gu": "ટ્રાયલ બેલેન્સમાં ઘસારો અલગ ખાતા તરીકે નથી."
+  },
+  {
+   "en": "Opening finished goods stock values (previous year cost records)",
+   "gu": "તૈયાર માલના શરૂઆતના સ્ટોકની રકમ (ગયા વર્ષના પડતર રેકોર્ડ)",
+   "why_en": "Taken from Costing column H of the workings.",
+   "why_gu": "કાર્યપત્રકના Costingના H ખાનામાંથી લીધી છે."
+  },
+  {
+   "en": "Mamsa billet sales ledger named as Mamsa",
+   "gu": "મમસા નામ સાથેનું મમસાનું બિલેટ વેચાણ ખાતું",
+   "why_en": "The unnamed ledger (2,808.74 MT) does not match Mamsa costing sales (2,713.385 MT).",
+   "why_gu": "નામ વગરનું ખાતું (2,808.74 MT) મમસાના પડતર વેચાણ (2,713.385 MT) સાથે મળતું નથી."
+  },
+  {
+   "en": "Explanation of 61.64 MT in Godhra billet quantity and of extra amounts added to closing stock values",
+   "gu": "ગોધરા બિલેટના જથ્થામાં 61.64 MT અને અંતિમ સ્ટોકની રકમમાં ઉમેરેલી વધારાની રકમની સમજૂતી",
+   "why_en": "Needed before the CMA can accept those adjustments.",
+   "why_gu": "CMA આ ગોઠવણો સ્વીકારે તે પહેલાં જોઈએ."
+  },
+  {
+   "en": "Tax audit report (only figures quoted inside the workings and annexure are available)",
+   "gu": "ટૅક્સ ઑડિટ રિપોર્ટ (ફક્ત કાર્યપત્રક અને જોડાણમાં ટાંકેલા આંકડા મળે છે)",
+   "why_en": "The 0.3 MT difference cannot be traced to the original report.",
+   "why_gu": "0.3 MTનો તફાવત મૂળ રિપોર્ટ સુધી તપાસી શકાતો નથી."
+  }
+ ]
+}

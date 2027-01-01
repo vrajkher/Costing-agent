@@ -1,0 +1,35 @@
+===== annexure / D4 state=visible
+A1=Name Of The Company : Kothi Steel Limited [='D3'!A1]
+A2=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [='D3'!A2:C2]
+A3=For the Year : 1st April, 2017  to  31st March, 2018 [='D3'!A3]
+E4=Part - D4
+A6=FINANCIAL POSITION AND RATIO ANALYSIS (for the company as a whole)
+A8=Sr. | B8=Particulars | C8=UOM | D8=2017-18 | E8=2016-17
+A9=A. | B9=Financial Position
+A10=1 | B10=Paid-up Capital | C10=Rs. | D10=49567350 [=49567350] | E10=49567350
+A11=2 | B11=Reserves & Surplus | C11=Rs. | D11=248285460 | E11=232986927
+A12=3 | B12=Long Term Borrowings | C12=Rs. | D12=189028286 | E12=190269961
+A13=4 | B13=(a) Gross Assets | C13=Rs. | D13=562358095 | E13=509722349
+B14=(b) Net Assets | C14=Rs. | D14=358332567 | E14=338538541
+A15=5 | B15=(a) Current Assets | C15=Rs. | D15=474689223 | E15=535032471
+B16=(b) Less: Current Liabilities | C16=Rs. | D16=354410373 | E16=412417655
+B17=(c )Net Current Assets  | C17=Rs. | D17=120278850 [=+D15-D16] | E17=122614816
+A18=6 | B18=Average Capital Employed | C18=Rs. | D18=469882387 [=(D14+E14+D17+E17)/2] | E18=436904247.5
+A19=7 | B19=Net Worth | C19=Rs. | D19=297852810 [=D10+D11] | E19=282554277
+A21=B. | B21=Financial Performance
+A22=1 | B22=Value Added | C22=Rs. | D22=71757374 [='D3'!C22] | E22=74687665
+A23=2 | B23=Net Revenue from Operations of Company | C23=Rs. | D23=3161851654 [='A4'!G18] | E23=1862966513
+A24=3 | B24=Profit before Tax (PBT) | C24=Rs. | D24=28361126 [='D2'!D34] | E24=9975061
+A26=C. | B26=Profitability Ratios
+A27=1 | B27=PBT to Average Capital Employed  | C27=% | D27=6.0358 [=IF(D18<>0,(D24/D18),0)*100] | E27=2.2831
+A28=2 | B28=PBT to Net Worth  | C28=% | D28=9.5219 [=IF(D19<>0,(D24/D19),0)*100] | E28=3.5303
+A29=3 | B29=PBT to Value Added  | C29=% | D29=39.5236 [=IF(D22<>0,(D24/D22),0)*100] | E29=13.3557
+A30=4 | B30=PBT to Net Revenue from Operations  | C30=% | D30=0.897 [=IF(D23<>0,(D24/D23),0)*100] | E30=0.5354
+A32=D. | B32=Other Financial Ratios
+A33=1 | B33=Debt-Equity Ratio | C33=Ratio | D33=0.6346 [=IF((D19)<>0,(D12/(D19)),0)] | E33=0.6734
+A34=2 | B34=Current Assets to Current Liabilities | C34=Ratio | D34=1.3394 [=IF(D16<>0,(D15/D16),0)] | E34=1.2973
+A35=3 | B35=Valued Added to Net Revenue from Operations | C35=% | D35=2.2695 [=IF(D23<>0,(D22/D23*100),0)] | E35=4.0091
+A37=E. | B37=Working Capital Ratios
+A38=1 | B38=Raw Materials Stock to Consumption | C38=Months | D38=1.242 [=(249827063)/(+'D3'!C16/12)] | E38=2.5988
+A39=2 | B39=Stores & Spares to Consumption | C39=Months | D39=1.5714 [=(16547065)/((+'D3'!C18)/12)] | E39=3.3254
+A40=3 | B40=Finished Goods Stock to Sales | C40=Months | D40=0.2988 [=(78723012/D23)*12] | E40=0.1039

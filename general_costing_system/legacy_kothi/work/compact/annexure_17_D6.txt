@@ -1,0 +1,42 @@
+===== annexure / D6 state=visible
+A1=Name Of The Company : Kothi Steel Limited [='D5'!A1]
+A2=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [='D5'!A2:D2]
+A4=For the Year : 1st April, 2017  to  31st March, 2018 [='D5'!A4]
+F5=Part - D6
+A6=RECONCILIATION OF INDIRECT TAXES (for the company as a whole)
+G7=9 Months
+A8=Sr. | B8=Particulars | C8=Assessable Value (Rs.) | D8=Excise Duty (Rs.) | E8=Service Tax (Including Cess & Others) (Rs.) | F8=VAT, CST  (Rs.) | G8=Assessable Value (Rs.) | H8=IGST | I8=CGST | J8=SGST
+B11=Duties/Taxes Payable
+A12=1 | B12=Domestic | C12=721366283 [=553632492+1003680+166730111] | D12=89929934
+A13=2 | B13=Export
+A14=3 | B14=Stock Transfers (Net)
+A15=4 | B15=Others  | C15=8126708.75 | D15=0
+A16=5 | B16=Total Excise Duty (1 to 4) | C16=729492991.75 [=SUM(C12:C15)] | D16=89929934 [=SUM(D12:D15)] | E16=0 [=SUM(E12:E15)] | F16=0 [=SUM(F12:F15)] | G16=0 [=SUM(G12:G15)] | H16=0 [=SUM(H12:H15)] | I16=0 [=SUM(I12:I15)] | J16=0 [=SUM(J12:J15)]
+A18=6 | B18=Service Tax | E18=2786778
+A19=7 | B19=VAT, CST etc. | F19=40892311
+A20=8 | B20=Other State Taxes, If any
+A21=9 | B21=Total Duties / Taxes Payable (5 to 8) | C21=729492991.75 [=SUM(C16:C20)] | D21=89929934 [=SUM(D16:D20)] | E21=2786778 [=SUM(E16:E20)] | F21=40892311 [=SUM(F16:F20)] | G21=0 [=SUM(G16:G20)] | H21=0 [=SUM(H16:H20)] | I21=0 [=SUM(I16:I20)] | J21=0 [=SUM(J16:J20)]
+B23=Duties/Taxes Paid
+A24=10 | B24=Cenvat/VAT Credit Utilised - Inputs | D24=74149508 [=72742638+1559486-152616] | F24=32939351 [=31967734+971617]
+A25=11 | B25=Cenvat/VAT Credit Utilised - Capital Goods | D25=3243648
+A26=12 | B26=Cenvat/VAT Credit Utilised - Input Services | D26=2786778 [=2786778]
+A27=13 | B27=Cenvat/VAT Credit Utilised - Others | D27=0
+A28=14 | B28=Total (10 to 13) | D28=80179934 [=SUM(D24:D27)] | E28=0 [=SUM(E24:E27)] | F28=32939351 [=SUM(F24:F27)] | G28=0 [=SUM(G24:G27)] | H28=0 [=SUM(H24:H27)] | I28=0 [=SUM(I24:I27)] | J28=0 [=SUM(J24:J27)]
+A29=15 | B29=Paid through PLA/Cash | D29=9750000 [=9750000] | E29=2786778 | F29=7952960
+A30=16 | B30=Total Duties Taxes Paid (14 + 15) | D30=89929934 [=+D28+D29] | E30=2786778 [=+E28+E29] | F30=40892311 [=+F28+F29] | G30=0 [=+G28+G29] | H30=0 [=+H28+H29] | I30=0 [=+I28+I29] | J30=0 [=+J28+J29]
+A31=17 | B31=Duties/Taxes Recovered | D31=89929934 [=-'A4'!G35] | E31=0 | F31=40892311
+A32=18 | B32=Difference between Duties/Taxes Paid and Recovered | D32=0 [=D30-D31] | E32=2786778 [=E30-E31] | F32=0 [=F30-F31] | G32=0 [=G30-G31] | H32=0 [=H30-H31] | I32=0 [=I30-I31] | J32=0 [=J30-J31]
+A33=19 | B33=Interest/Penalty/Fines Paid | D33=0 | E33=0 | F33=0
+A34=Note 1: Reconciliation of Indirect Taxes for the company as a whole (Part - D6) are prima facie reviewed by us, but detailed Audit of the same has not been carried out by us.
+A35=Note 2: Assessable Value under 'Others' includes RM non exciseable.
+A36=Note 2 : The above amounts exclude taxes payable and paid under GST for the period July 17 to March 18 of Rs. 44,43,44,321/- by the Company. | G36=444344321 [=222138711+222138711+66899]
+A37=Note 3 : Difference between Service tax recovered and paid is on account of service tax paid  under reverse charge mechanism.
+B39=Signature to the Annexure to the Cost Audit Report Part A to D
+B41=Kiran J. Mehta and Co. (FRN-000025) | D41=For, Kothi Steel Limited
+B42=(Cost Auditor)
+B47=(Partner) | D47=(Managing Director) | F47=(Director)
+B48=Maitri K. Mehta | D48=Mohammed Firdos A. Kothi | F48=Suleman Abdulhakim Kothi
+B49=Membership No. - Fellow, M/23977 | D49=DIN - 00657598 | F49=DIN - 00657642
+B51=Place: Ahmedabad | D51=Place: Ahmedabad [=+B51] | F51=Place: Ahmedabad [=D51]
+B52=Date: 06-10-2018 | D52=Date: 06-10-2018 [=+B52] | F52=Date: 06-10-2018 [=D52]
+B57=Seal | D57=Stamp | F57=Stamp

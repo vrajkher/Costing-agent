@@ -1,0 +1,33 @@
+===== annexure / D2 state=visible
+A1=Name Of The Company : Kothi Steel Limited [='D1'!A3]
+A2=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [='D1'!A4:E4]
+A4=For the Year : 1st April, 2017  to  31st March, 2018 [='D1'!A5]
+E5=Part - D2
+A6=PROFIT RECONCILIATION (for the company as a whole)
+A8=Sr. | B8=Particulars | D8=2017-18 (Rs.) | E8=2016-17 (Rs.)
+A9=1 | B9=Profit/Loss as per Cost Accounting Records
+B10=(a) | C10=For the audited product(s)/service(s) | D10=20398617.3603 [='D1'!E20] | E10=9577125.3236 | F10=0 [=D10-'D1'!E20]
+B11=(b) | C11=For the un-audited product(s)/service(s) | D11=0 | E11=0
+A13=2 | B13=Add: | C13=Incomes not considered in cost accounts:
+B14=(a) | C14=- VAT Refund | D14=0 [=[1]Reco!$D$22] | E14=0
+B15=(b) | C15=- Amt Written back | D15=290508 [=[1]Reco!$D$25] | E15=75438
+B16=(c) | C16=- Other Scrap Sales (P & M) | D16=1994075 [=[1]Reco!$D$26]
+B17=(d) | C17=- Misc. Income | D17=0 [=[1]Reco!$D$27] | E17=182452
+A19=3 | B19=Less: | C19=Expenses not considered in cost accounts:
+B20=(a) | C20=- Donations & Gifts | D20=-106800 [=[1]Reco!$D$33] | E20=-30450
+B21=(b) | C21=- Loss of Sale of Vehicles | D21=-854105 [=[1]Reco!$D$34] | E21=-1783110
+B22=(c) | C22=- Income Tax Exps. | D22=-22860 [=[1]Reco!$D$35] | E22=-284316
+B23=(d) | C23=- Depreciation on Rolling Mill (Closed Unit) | D23=-401869 [=[1]Reco!$D$37] | E23=-740375
+A25=4 | B25=Add /Less: | C25=Difference in Valuation of stock between Financial accounts and Cost accounts | D25=7063559.6397 [=SUM(D27:D30)] | E25=2978296.6764
+B27=Add: | C27=Overvaluation of closing stock in financial accounts | D27=11163606.4053 [=H39] | E27=4100046.7656
+B28= Less: | C28=Undervaluation of closing stock in financial accounts | D28=0 | E28=0
+B29= Less: | C29=Overvaluation of opening stock in financial accounts | D29=-4100046.7656 [=-H38] | E29=-1121750.0892
+B30=Add: | C30=Undervaluation of opening stock in financial accounts | D30=0 | E30=0
+A32=5 | B32=Other adjustments, if any | D32=0 | E32=0
+A34=6 | B34=Profit/Loss before tax as per Financial Accounts (excluding other comprehensive income for companies following IND AS) | D34=28361126 [=SUM(D10:D25)+D32] | E34=9975061
+D35=28361126 [=[1]Control!$C$114] | E35=9975061
+D36=-0 [=D34-D35] | E36=Do Not Delete
+F37=Finance | G37=Costing | H37=Difference
+E38=Opening | F38=16137935 [=16137935] | G38=12037888.2344 [=[1]Reco!$D$84] | H38=4100046.7656 [=F38-G38]
+E39=Closing | F39=78723012 | G39=67559405.5947 [=[1]Reco!$E$84] | H39=11163606.4053 [=F39-G39]
+E40=Difference | F40=-62585077 [=F38-F39] | G40=-55521517.3603 [=G38-G39] | H40=-7063559.6397 [=H38-H39]

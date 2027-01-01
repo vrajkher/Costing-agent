@@ -1,0 +1,48 @@
+===== annexure / B1 state=visible
+A1=PART-B
+A2=For Manufacturing Sector
+A4=Name Of The Company : Kothi Steel Limited [=+'A4'!A1]
+A5=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [=+'A4'!A2:F2]
+A6=For the Year : 1st April, 2017  to  31st March, 2018 [=+'A4'!A3]
+N7=Part - B1   
+A8=Name of Product : M.S.Ingots, Casting, C.I.Mould, Billets & CTD Bars
+A9=CETA Heading : 7206 10 90, 7325 99 99,  8454 20 20, 7207 19 20 & 7214 20 90
+A11=QUANTITATIVE INFORMATION
+A13=Sr. | B13=Particulars | C13=UOM | D13=2017-18 | J13=2016-17
+D14=M.S.Ingots | E14=Casting | F14=C.I.Mould | G14=Billets | H14=CTD Bars  | I14=TMT Bars | J14=M.S.Ingots | K14=Casting | L14=C.I.Mould | M14=Billets | N14=CTD Bars  | O14=TMT Bars
+A15=1 | B15=Available Capacity :
+A16=(a) | B16=Installed Capacity | C16=MT | D16=Note 1 | J16=Note 1
+A17=(b) | B17=Capacity enhanced during the year, if any
+A18=(c) | B18=Capacity available through leasing arrangements, if any | C18=MT
+A19=(d) | B19=Capacity available through loan license /third parties
+A20=(e) | B20=Total available Capacity | C20=MT
+A22=2 | B22=Actual production :
+A23=(a) | B23=Self manufactured | C23=MT [=C16] | D23=0 [=0] | E23=173.48 [=[1]Costing!$E$32] | F23=0 [=[1]Costing!$E$33] | G23=85709.29 [=[1]Costing!$E$34+[1]Costing!$E$40+[1]Costing!$E$42] | H23=0 | I23=19842.23 [=[1]Costing!$E$44] | J23=0 | K23=311.85 | L23=26.03 | M23=73350.51 | N23=0 | O23=1340.305
+A24=(b) | B24=Produced under leasing arrangements
+A25=(c) | B25=Produced on loan license/by third parties on job work
+A26=(d) | B26=Total Production | D26=0 [=SUM(D23:D25)] | E26=173.48 [=SUM(E23:E25)] | F26=0 [=SUM(F23:F25)] | G26=85709.29 [=SUM(G23:G25)] | H26=0 [=SUM(H23:H25)] | I26=19842.23 [=SUM(I23:I25)] | J26=0 [=SUM(J23:J25)] | K26=311.85 [=SUM(K23:K25)] | L26=26.03 [=SUM(L23:L25)] | M26=73350.51 [=SUM(M23:M25)] | N26=0 [=SUM(N23:N25)] | O26=1340.305 [=SUM(O23:O25)]
+A28=3 | B28=Production as per Excise Records | D28=0 [=D26] | E28=29.52 [=21.5+8.02+0] | F28=0 [=F26] | G28=20062.8 [=5662.825+5599.35+5097.47+877.91+865.9+891.62+929.885+306.06+89.175-22.705-234.69] | H28=0 [=H26] | I28=5496.75 [=2391.695+1515.795+1589.26] | K28=311.85 [=K26] | L28=26.03 [=L26] | M28=73350.51 [=M26] | O28=1340.305 [=O26]
+A30=4 | B30=Capacity Utilization (in-house) | C30=% | D30=Note 1 | J30=Note 1
+A32=5 | B32=Finished Goods Purchased
+A33=(a) | B33=Domestic purchase
+A34=(b) | B34=Imports
+A35=(c) | B35=Total Purchases | C35=MT [=C16] | D35=0 [=SUM(D33:D34)] | E35=0 [=SUM(E33:E34)] | F35=0 [=SUM(F33:F34)] | G35=0 [=SUM(G33:G34)] | J35=0 | K35=0 | L35=0 | M35=0
+A37=6 | B37=Stock & Other Adjustments :
+A38=(a) | B38=(Increase)/Decrease in Stock of Finished Goods | C38=MT [=C16] | D38=0 | E38=0 [=[1]Costing!$G$32-[1]Costing!$I$32] | F38=0 [=[1]Costing!$G$33-[1]Costing!$I$33] | G38=-201.01 [=([1]Costing!$G$34+[1]Costing!$G$40+[1]Costing!$G$42)-([1]Costing!$I$34+[1]Costing!$I$40+[1]Costing!$I$42)] | H38=0 [=[1]Costing!$G$38-[1]Costing!$I$38] | I38=-1224.29 [=[1]Costing!$G$44-[1]Costing!$I$44] | J38=0 | K38=0 | L38=16.41 | M38=-113.375 | N38=0 | O38=-177.755
+A39=(b) | B39=Self/Captive Consumption 
+A40=(c) | B40=Other Quantitative Adjustments, if any
+A41=(d) | B41=Total Adjustments | C41=MT [=C16] | D41=0 | E41=0 [=SUM(E38:E40)] | F41=0 [=SUM(F38:F40)] | G41=-201.01 [=SUM(G38:G40)] | H41=0 [=SUM(H38:H40)] | I41=-1224.29 [=SUM(I38:I40)] | J41=0 | K41=0 [=SUM(K38:K40)] | L41=16.41 [=SUM(L38:L40)] | M41=-113.375 [=SUM(M38:M40)] | N41=0 [=SUM(N38:N40)] | O41=-177.755 [=SUM(O38:O40)]
+A43=7 | B43=Total Available Quantity for Sales [2(d)+5(c)-6(d)] | C43=MT [=C16] | D43=0 [=D26+D35+D41] | E43=173.48 [=E26+E35+E41] | F43=0 [=F26+F35+F41] | G43=85508.28 [=G26+G35+G41] | H43=0 [=H26+H35+H41] | I43=18617.94 [=I26+I35+I41] | J43=0 [=J26+J35+J41] | K43=311.85 [=K26+K35+K41] | L43=42.44 [=L26+L35+L41] | M43=73237.135 [=M26+M35+M41] | N43=0 [=N26+N35+N41] | O43=1162.55 [=O26+O35+O41]
+A45=8 | B45=Actual Sales :
+A46=(a) | B46=Domestic Sales of Product | C46=MT [=C16] | D46=0 | E46=173.48 [=[1]Costing!$K$32] | F46=0 [=[1]Costing!$K$33] | G46=85508.28 [=[1]Costing!$K$34+[1]Costing!$K$40+[1]Costing!$K$42] | H46=0 | I46=18617.94 [=[1]Costing!$K$44] | J46=0 | K46=311.85 | L46=42.44 | M46=73237.135 | N46=0 | O46=1162.55
+A47=(b) | B47=Domestic Sales of Traded Product
+A48=(c) | B48=Export Sales of Product | C48=MT [=C16]
+A49=(d) | B49=Export Sales Traded Product
+A50=(e) | B50=Total Quantity Sold | C50=MT [=C16] | D50=0 [=SUM(D46:D49)] | E50=173.48 [=SUM(E46:E49)] | F50=0 [=SUM(F46:F49)] | G50=85508.28 [=SUM(G46:G49)] | H50=0 [=SUM(H46:H49)] | I50=18617.94 [=SUM(I46:I49)] | J50=0 [=SUM(J46:J49)] | K50=311.85 [=SUM(K46:K49)] | L50=42.44 [=SUM(L46:L49)] | M50=73237.135 [=SUM(M46:M49)] | N50=0 [=SUM(N46:N49)] | O50=1162.55 [=SUM(O46:O49)]
+A51=Note : 1 (For the year 2017-18) : The installed capacity of the Godhra plant is 80,000 MT, the Awakhal plant is 12,000 MT and the Mamsa plant is 25,200 MT. The plant wise utilization of the Godhra plant is 89.43%, Awakhal plant is 97.22% and Mamsa plant is 89.35%. However, the overall capacity utilization is 90.21%.
+A52=Note : 2 (For the year 2016-17) : The installed capacity of the Godhra plant is 66,000 MT, the Awakhal plant is 12,000 MT and the Mamsa plant is 25,200 MT. The plant wise utilization of the Godhra plant is 93.40%, Awakhal plant is 93.13% and Mamsa plant is 8.76%. However, the overall capacity utilization is 72.70%.
+D53=0 [=+D26+D35+D41-D43] | E53=0 [=+E26+E35+E41-E43] | F53=0 [=+F26+F35+F41-F43] | G53=0 [=+G26+G35+G41-G43] | H53=0 [=+H26+H35+H41-H43] | I53=0 [=+I26+I35+I41-I43]
+D54=0 [=D43-D50] | E54=0 [=E43-E50] | F54=0 [=F43-F50] | G54=0 [=G43-G50] | H54=0 [=H43-H50] | I54=0 [=I43-I50] | N54=80000 | O54=12000 | P54=25200
+G55=As per Tax Audit Report | I55=104300 | L55=117200 [=SUM(N54:P54)] | M55=50400 [=25200+25200] | N55=Godhra | O55=Awakhal | P55=Mamsa
+G56=As per Costing | I56=104299.7 [=SUM(E50:I50)] | L56=105725 [=SUM(D23:I23)] | N56=71542.182 [=[1]Costing!$E$36] | O56=11666.813 [=[1]Costing!$E$40] | P56=22516.005 [=[1]Costing!$E$42+[1]Costing!$E$44]
+G57=Check to be zero | I57=0.3 [=I55-I56] | L57=90.209 [=L56/L55*100] | N57=89.4277 [=N56/N54*100] | O57=97.2234 [=O56/O54*100] | P57=89.3492 [=P56/P54*100]

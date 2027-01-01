@@ -1,0 +1,40 @@
+===== policy / A1 state=visible
+B1=Name Of The Company : KOTHI STEELS LIMITED
+B2=For the Year 2017-18
+B3=ANNEXURE TO THE COST AUDIT REPORT
+C4=Part - A1
+B5=GENERAL INFORMATION :
+B7=1. | C7=Corporate identity number or foreign company registration :
+C9=CIN - U27109GJ1991PLC016051
+B11=2. | C11=Name of the company :
+C13=KOTHI STEELS LIMITED
+B15=3. | C15=Address of registered office or of principal place of business In India of company :
+C17=Vejalpur Road, Village - Chhikhodra, Godhra, PIN - 389 001, Gujarat
+B19=4. | C19=Address of corporate office of company :
+C21=Vejalpur Road, Village - Chhikhodra, Godhra, PIN - 389 001, Gujarat
+B23=5. | C23=E-mail address of the company :
+C25=kothisteel@yahoo.com
+B27=6. | C27=Date of beginning of reporting Financial Year :
+C29=1st April, 2017
+B31=7. | C31=Date of end of reporting Financial Year :
+C33=31st March, 2018
+B35=8. | C35=Date of beginning of previous financial year :
+C37=1st April, 2016
+B39=9. | C39=Date of end of previous financial year :
+C41=31st March, 2017
+B43=10. | C43=Level of rounding used In cost statements :
+C45=Absolute
+B47=11. | C47=Reporting currency of entity :
+C49=INR
+B51=12. | C51=Number of cost auditors for reporting period :
+C53=1 (One)
+B55=13. | C55=Date of board of directors meeting in which annexure to cost audit report was approved :
+C57=06-10-2018
+B59=14. | C59=Whether cost auditors report has been qualified or has any reservations or contains adverse remarks :
+C61=No
+B63=15. | C63=Consolidated qualifications, reservations or adverse remarks of all cost auditors :
+C65=Nil
+B67=16. | C67=Consolidated observations or suggestions of all cost auditors :
+C69=Nil
+B71=17. | C71=Whether company has related party transactions for sale or purchase of goods or services :
+C73=Yes

@@ -1,0 +1,133 @@
+===== SHEET 'Sales Of Billet' dims=A1:R133 state=visible
+A1='KOTHI STEEL LIMITED'
+A2='Vejalpur Road'
+A3='Chikhodra'
+A4='Godhra'
+A5='Sales Of Billet'
+A6='Ledger Account'
+A7=''
+A8=''
+A9='1-Apr-2017 to 31-Mar-2018'
+A10='Date' | B10='Particulars' | C10='Voucher Type' | D10='Vch No.' | E10='Quantity' | F10='Alt. Units' | G10='Rate' | H10='Value' | I10='Gross Total' | J10='Sales Of Billet' | K10='Out Put Basic Excise @ 12.5%' | L10='Out Put Vat @ 4%' | M10='Out Put Add Vat @ 1%' | N10='Input Vat 4%' | O10='Input Add Vat 1%' | P10='SGST - 9%' | Q10='CGST - 9%' | R10='Rounding Off/up'
+A11=datetime.datetime(2017, 4, 2, 0, 0) | B11='Agarwal TMT Industries Pvt Ltd' | C11='Excise Sales' | D11='23' | E11=36.82 | G11=28000 | H11=1030960 | I11=1217821 | J11=1030960 | K11=128870 | L11=46393 | M11=11598
+A12=datetime.datetime(2017, 4, 15, 0, 0) | B12='Grace Castings Ltd' | C12='Excise Sales' | D12='179' | E12=20.235 | G12=28349.99 | H12=573662 | I12=677639 | J12=573662 | K12=71708 | L12=25815 | M12=6454
+A13=datetime.datetime(2017, 4, 15, 0, 0) | B13='Grace Castings Ltd' | C13='Excise Sales' | D13='181' | E13=24.43 | G13=28350.02 | H13=692591 | I13=818124 | J13=692591 | K13=86574 | L13=31167 | M13=7792
+A14=datetime.datetime(2017, 4, 15, 0, 0) | B14='Grace Castings Ltd' | C14='Excise Sales' | D14='183' | E14=24.27 | G14=28350.02 | H14=688055 | I14=812765 | J14=688055 | K14=86007 | L14=30962 | M14=7741
+A15=datetime.datetime(2017, 4, 15, 0, 0) | B15='Grace Castings Ltd' | C15='Excise Sales' | D15='184' | E15=25.16 | G15=28350 | H15=713286 | I15=842569 | J15=713286 | K15=89161 | L15=32098 | M15=8024
+A16=datetime.datetime(2017, 4, 15, 0, 0) | B16='Grace Castings Ltd' | C16='Excise Sales' | D16='186' | E16=25.37 | G16=28350.02 | H16=719240 | I16=849602 | J16=719240 | K16=89905 | L16=32366 | M16=8091
+A17=datetime.datetime(2017, 4, 16, 0, 0) | B17='Grace Castings Ltd' | C17='Excise Sales' | D17='199' | E17=29.75 | G17=28350.02 | H17=843413 | I17=996282 | J17=843413 | K17=105427 | L17=37954 | M17=9488
+A18=datetime.datetime(2017, 4, 16, 0, 0) | B18='VMS Industries Limited' | C18='Excise Sales' | D18='200' | E18=29.33 | G18=28000 | H18=821240 | I18=970090 | J18=821240 | K18=102655 | L18=36956 | M18=9239
+A19=datetime.datetime(2017, 4, 16, 0, 0) | B19='Khandelwal Steel Industries' | C19='Excise Sales' | D19='201' | E19=44.81 | G19=28350.01 | H19=1270364 | I19=1500618 | J19=1270364 | K19=158796 | L19=57166 | M19=14292
+A20=datetime.datetime(2017, 4, 17, 0, 0) | B20='VMS Industries Limited' | C20='Excise Sales' | D20='208' | E20=25.045 | G20=28000 | H20=701260 | I20=828364 | J20=701260 | K20=87658 | L20=31557 | M20=7889
+A21=datetime.datetime(2017, 4, 17, 0, 0) | B21='Khandelwal Steel Industries' | C21='Excise Sales' | D21='211' | E21=23.185 | G21=28350.01 | H21=657295 | I21=776430 | J21=657295 | K21=82162 | L21=29578 | M21=7395
+A22=datetime.datetime(2017, 4, 17, 0, 0) | B22='Haq Steels Pvt Ltd' | C22='Excise Sales' | D22='213' | E22=22.355 | G22=28500.02 | H22=637118 | I22=752596 | J22=637118 | K22=79640 | L22=28670 | M22=7168
+A23=datetime.datetime(2017, 4, 17, 0, 0) | B23='Haq Steels Pvt Ltd' | C23='Excise Sales' | D23='214' | E23=37.82 | G23=28500 | H23=1077870 | I23=1273234 | J23=1077870 | K23=134734 | L23=48504 | M23=12126
+A24=datetime.datetime(2017, 4, 18, 0, 0) | B24='Haq Steels Pvt Ltd' | C24='Excise Sales' | D24='222' | E24=44.885 | G24=28500.01 | H24=1279223 | I24=1511082 | J24=1279223 | K24=159903 | L24=57565 | M24=14391
+A25=datetime.datetime(2017, 4, 18, 0, 0) | B25='Haq Steels Pvt Ltd' | C25='Excise Sales' | D25='223' | E25=43.46 | G25=28500 | H25=1238610 | I25=1463107 | J25=1238610 | K25=154826 | L25=55737 | M25=13934
+A26=datetime.datetime(2017, 4, 19, 0, 0) | B26='Haq Steels Pvt Ltd' | C26='Excise Sales' | D26='236' | E26=38.51 | G26=28500 | H26=1097535 | I26=1296463 | J26=1097535 | K26=137192 | L26=49389 | M26=12347
+A27=datetime.datetime(2017, 4, 19, 0, 0) | B27='Haq Steels Pvt Ltd' | C27='Excise Sales' | D27='237' | E27=36.52 | G27=28500 | H27=1040820 | I27=1229469 | J27=1040820 | K27=130103 | L27=46837 | M27=11709
+A28=datetime.datetime(2017, 4, 19, 0, 0) | B28='HK Ispat Pvt.Ltd.' | C28='Excise Sales' | D28='241' | E28=26.225 | G28=28200 | H28=739545 | I28=873588 | J28=739545 | K28=92443 | L28=33280 | M28=8320
+A29=datetime.datetime(2017, 4, 19, 0, 0) | B29='VMS Industries Limited' | C29='Excise Sales' | D29='242' | E29=39.895 | G29=28000 | H29=1117060 | I29=1319528 | J29=1117060 | K29=139633 | L29=50268 | M29=12567
+A30=datetime.datetime(2017, 4, 20, 0, 0) | B30='Haq Steels Pvt Ltd' | C30='Excise Sales' | D30='253' | E30=38.93 | G30=28500 | H30=1109505 | I30=1310603 | J30=1109505 | K30=138688 | L30=49928 | M30=12482
+A31=datetime.datetime(2017, 4, 20, 0, 0) | B31='Haq Steels Pvt Ltd' | C31='Excise Sales' | D31='254' | E31=36.01 | G31=28500 | H31=1026285 | I31=1212300 | J31=1026285 | K31=128286 | L31=46183 | M31=11546
+A32=datetime.datetime(2017, 4, 20, 0, 0) | B32='VMS Industries Limited' | C32='Excise Sales' | D32='258' | E32=45.24 | G32=28000 | H32=1266720 | I32=1496313 | J32=1266720 | K32=158340 | L32=57002 | M32=14251
+A33=datetime.datetime(2017, 4, 21, 0, 0) | B33='Agarwal TMT Industries Pvt Ltd' | C33='Excise Sales' | D33='272' | E33=16.63 | G33=28400 | H33=472292 | I33=557895 | J33=472292 | K33=59037 | L33=21253 | M33=5313
+A34=datetime.datetime(2017, 4, 22, 0, 0) | B34='HK Ispat Pvt.Ltd.' | C34='Excise Sales' | D34='283' | E34=21.565 | G34=28400 | H34=612446 | I34=723452 | J34=612446 | K34=76556 | L34=27560 | M34=6890
+A35=datetime.datetime(2017, 4, 24, 0, 0) | B35='HK Ispat Pvt.Ltd.' | C35='Excise Sales' | D35='299' | E35=27.325 | G35=28600 | H35=781495 | I35=923141 | J35=781495 | K35=97687 | L35=35167 | M35=8792
+A36=datetime.datetime(2017, 4, 24, 0, 0) | B36='Bhairav Alloys Limited' | C36='Excise Sales' | D36='301' | E36=25.255 | G36=28800 | H36=727344 | I36=859175 | J36=727344 | K36=90918 | L36=32730 | M36=8183
+A37=datetime.datetime(2017, 4, 25, 0, 0) | B37='Bhairav Alloys Limited' | C37='Excise Sales' | D37='326' | E37=25.35 | G37=28800 | H37=730080 | I37=862407 | J37=730080 | K37=91260 | L37=32854 | M37=8213
+A38=datetime.datetime(2017, 4, 26, 0, 0) | B38='Haq Steels Pvt Ltd' | C38='Excise Sales' | D38='337' | E38=34.96 | G38=28800 | H38=1006848 | I38=1189339 | J38=1006848 | K38=125856 | L38=45308 | M38=11327
+A39=datetime.datetime(2017, 4, 26, 0, 0) | B39='Haq Steels Pvt Ltd' | C39='Excise Sales' | D39='338' | E39=35.02 | G39=28800 | H39=1008576 | I39=1191380 | J39=1008576 | K39=126072 | L39=45386 | M39=11346
+A40=datetime.datetime(2017, 5, 4, 0, 0) | B40='Haq Steels Pvt Ltd' | C40='Excise Sales' | D40='433' | E40=34.845 | G40=28800 | H40=1003536 | I40=1185427 | J40=1003536 | K40=125442 | L40=45159 | M40=11290
+A41=datetime.datetime(2017, 5, 5, 0, 0) | B41='Haq Steels Pvt Ltd' | C41='Excise Sales' | D41='437' | E41=29.775 | G41=28800 | H41=857520 | I41=1012945 | J41=857520 | K41=107190 | L41=38588 | M41=9647
+A42=datetime.datetime(2017, 5, 5, 0, 0) | B42='Haq Steels Pvt Ltd' | C42='Excise Sales' | D42='438' | E42=15.64 | G42=28800 | H42=450432 | I42=532072 | J42=450432 | K42=56304 | L42=20269 | M42=5067
+A43=datetime.datetime(2017, 5, 22, 0, 0) | B43='HK Ispat Pvt.Ltd.' | C43='Excise Sales' | D43='648' | E43=39.51 | G43=27000 | H43=1066770 | I43=1260122 | J43=1066770 | K43=133346 | L43=48005 | M43=12001
+A44=datetime.datetime(2017, 5, 25, 0, 0) | B44='HK Ispat Pvt.Ltd.' | C44='Excise Sales' | D44='690' | E44=9.415 | G44=27000 | H44=254205 | I44=300280 | J44=254205 | K44=31776 | L44=11439 | M44=2860
+A45=datetime.datetime(2017, 6, 3, 0, 0) | B45='Kothi Steel Ltd (Mamsa)' | C45='Excise Sales' | D45='802' | E45=38.055 | G45=27200 | H45=1035096 | I45=1222707 | J45=1035096 | K45=129387 | N45=46579 | O45=11645
+A46=datetime.datetime(2017, 6, 3, 0, 0) | B46='Kothi Steel Ltd (Mamsa)' | C46='Journal' | D46='' | I46=1222707 | J46=1035096 | K46=129387 | L46=46579 | M46=11645
+A47=datetime.datetime(2017, 7, 13, 0, 0) | B47='HK Ispat Pvt.Ltd.' | C47='Sales' | D47='130' | E47=29.205 | G47=26800 | H47=782694 | I47=923578 | J47=782694 | P47=70442 | Q47=70442
+A48=datetime.datetime(2017, 7, 14, 0, 0) | B48='HK Ispat Pvt.Ltd.' | C48='Sales' | D48='141' | E48=30.15 | G48=26700 | H48=805005 | I48=949905 | J48=805005 | P48=72450 | Q48=72450
+A49=datetime.datetime(2017, 8, 4, 0, 0) | B49='Agarwal TMT Industries Pvt Ltd' | C49='Sales' | D49='399' | E49=23.56 | G49=27100 | H49=638476 | I49=753402 | J49=638476 | P49=57463 | Q49=57463
+A50=datetime.datetime(2017, 8, 24, 0, 0) | B50='HK Ispat Pvt.Ltd.' | C50='Sales' | D50='618' | E50=26.925 | G50=27800 | H50=748515 | I50=883247 | J50=748515 | P50=67366 | Q50=67366
+A51=datetime.datetime(2017, 8, 24, 0, 0) | B51='HK Ispat Pvt.Ltd.' | C51='Sales' | D51='619' | E51=23.605 | G51=27800 | H51=656219 | I51=774339 | J51=656219 | P51=59060 | Q51=59060
+A52=datetime.datetime(2017, 8, 25, 0, 0) | B52='HK Ispat Pvt.Ltd.' | C52='Sales' | D52='628' | E52=22.355 | G52=28300.02 | H52=632647 | I52=746523 | J52=632647 | P52=56938 | Q52=56938
+A53=datetime.datetime(2017, 8, 25, 0, 0) | B53='HK Ispat Pvt.Ltd.' | C53='Sales' | D53='629' | E53=21.69 | G53=28300 | H53=613827 | I53=724315 | J53=613827 | P53=55244 | Q53=55244
+A54=datetime.datetime(2017, 8, 31, 0, 0) | B54='HK Ispat Pvt.Ltd.' | C54='Sales' | D54='685' | E54=26.305 | G54=28600 | H54=752323 | I54=887741 | J54=752323 | P54=67709 | Q54=67709
+A55=datetime.datetime(2017, 9, 1, 0, 0) | B55='HK Ispat Pvt.Ltd.' | C55='Sales' | D55='693' | E55=29.72 | G55=28400 | H55=844048 | I55=995976 | J55=844048 | P55=75964 | Q55=75964
+A56=datetime.datetime(2017, 9, 5, 0, 0) | B56='HK Ispat Pvt.Ltd.' | C56='Sales' | D56='733' | E56=19.21 | G56=28600 | H56=549406 | I56=648300 | J56=549406 | P56=49447 | Q56=49447
+A57=datetime.datetime(2017, 9, 5, 0, 0) | B57='HK Ispat Pvt.Ltd.' | C57='Sales' | D57='734' | E57=17.88 | G57=28600 | H57=511368 | I57=603414 | J57=511368 | P57=46023 | Q57=46023
+A58=datetime.datetime(2017, 9, 5, 0, 0) | B58='HK Ispat Pvt.Ltd.' | C58='Sales' | D58='735' | E58=18.73 | G58=28600 | H58=535678 | I58=632100 | J58=535678 | P58=48211 | Q58=48211
+A59=datetime.datetime(2017, 9, 5, 0, 0) | B59='HK Ispat Pvt.Ltd.' | C59='Sales' | D59='736' | E59=19.51 | G59=28600 | H59=557986 | I59=658424 | J59=557986 | P59=50219 | Q59=50219
+A60=datetime.datetime(2017, 9, 8, 0, 0) | B60='HK Ispat Pvt.Ltd.' | C60='Sales' | D60='777' | E60=20.05 | G60=28200 | H60=565410 | I60=667184 | J60=565410 | P60=50887 | Q60=50887
+A61=datetime.datetime(2017, 9, 8, 0, 0) | B61='HK Ispat Pvt.Ltd.' | C61='Sales' | D61='778' | E61=30.01 | G61=28200 | H61=846282 | I61=998612 | J61=846282 | P61=76165 | Q61=76165
+A62=datetime.datetime(2017, 9, 25, 0, 0) | B62='HK Ispat Pvt.Ltd.' | C62='Sales' | D62='988' | E62=18.92 | G62=27200 | H62=514624 | I62=607256 | J62=514624 | P62=46316 | Q62=46316
+A63=datetime.datetime(2017, 9, 25, 0, 0) | B63='HK Ispat Pvt.Ltd.' | C63='Sales' | D63='989' | E63=20.35 | G63=27200 | H63=553520 | I63=653154 | J63=553520 | P63=49817 | Q63=49817
+A64=datetime.datetime(2017, 9, 25, 0, 0) | B64='HK Ispat Pvt.Ltd.' | C64='Sales' | D64='990' | E64=19.98 | G64=27200 | H64=543456 | I64=641278 | J64=543456 | P64=48911 | Q64=48911
+A65=datetime.datetime(2017, 9, 25, 0, 0) | B65='HK Ispat Pvt.Ltd.' | C65='Sales' | D65='991' | E65=20.55 | G65=27200 | H65=558960 | I65=659572 | J65=558960 | P65=50306 | Q65=50306
+A66=datetime.datetime(2017, 9, 25, 0, 0) | B66='HK Ispat Pvt.Ltd.' | C66='Sales' | D66='992' | E66=20.27 | G66=27200 | H66=551344 | I66=650586 | J66=551344 | P66=49621 | Q66=49621
+A67=datetime.datetime(2017, 9, 27, 0, 0) | B67='HK Ispat Pvt.Ltd.' | C67='Sales' | D67='1019' | E67=20.05 | G67=27000 | H67=541350 | I67=638794 | J67=541350 | P67=48722 | Q67=48722
+A68=datetime.datetime(2017, 9, 27, 0, 0) | B68='HK Ispat Pvt.Ltd.' | C68='Sales' | D68='1020' | E68=19.51 | G68=27000 | H68=526770 | I68=621588 | J68=526770 | P68=47409 | Q68=47409
+A69=datetime.datetime(2017, 9, 27, 0, 0) | B69='HK Ispat Pvt.Ltd.' | C69='Sales' | D69='1021' | E69=19.98 | G69=27000 | H69=539460 | I69=636562 | J69=539460 | P69=48551 | Q69=48551
+A70=datetime.datetime(2017, 9, 27, 0, 0) | B70='HK Ispat Pvt.Ltd.' | C70='Sales' | D70='1022' | E70=20.27 | G70=27000 | H70=547290 | I70=645802 | J70=547290 | P70=49256 | Q70=49256
+A71=datetime.datetime(2017, 9, 27, 0, 0) | B71='HK Ispat Pvt.Ltd.' | C71='Sales' | D71='1023' | E71=20.19 | G71=27000 | H71=545130 | I71=643254 | J71=545130 | P71=49062 | Q71=49062
+A72=datetime.datetime(2017, 9, 28, 0, 0) | B72='HK Ispat Pvt.Ltd.' | C72='Sales' | D72='1035' | E72=20.05 | G72=27000 | H72=541350 | I72=638794 | J72=541350 | P72=48722 | Q72=48722
+A73=datetime.datetime(2017, 9, 28, 0, 0) | B73='HK Ispat Pvt.Ltd.' | C73='Sales' | D73='1036' | E73=14.98 | G73=27000 | H73=404460 | I73=477262 | J73=404460 | P73=36401 | Q73=36401
+A74=datetime.datetime(2017, 9, 28, 0, 0) | B74='HK Ispat Pvt.Ltd.' | C74='Sales' | D74='1037' | E74=15 | G74=27000 | H74=405000 | I74=477900 | J74=405000 | P74=36450 | Q74=36450
+A75=datetime.datetime(2017, 9, 29, 0, 0) | B75='HK Ispat Pvt.Ltd.' | C75='Sales' | D75='1050' | E75=13.235 | G75=27200 | H75=359992 | I75=424790 | J75=359992 | P75=32399 | Q75=32399
+A76=datetime.datetime(2017, 9, 29, 0, 0) | B76='HK Ispat Pvt.Ltd.' | C76='Sales' | D76='1051' | E76=14.365 | G76=27200 | H76=390728 | I76=461060 | J76=390728 | P76=35166 | Q76=35166
+A77=datetime.datetime(2017, 9, 29, 0, 0) | B77='HK Ispat Pvt.Ltd.' | C77='Sales' | D77='1052' | E77=13 | G77=27200 | H77=353600 | I77=417248 | J77=353600 | P77=31824 | Q77=31824
+A78=datetime.datetime(2017, 9, 29, 0, 0) | B78='HK Ispat Pvt.Ltd.' | C78='Sales' | D78='1053' | E78=11.07 | G78=27200 | H78=301104 | I78=355302 | J78=301104 | P78=27099 | Q78=27099
+A79=datetime.datetime(2017, 10, 15, 0, 0) | B79='HK Ispat Pvt.Ltd.' | C79='Sales' | D79='1243' | E79=27.86 | G79=26800 | H79=746648 | I79=881044 | J79=746648 | P79=67198 | Q79=67198
+A80=datetime.datetime(2017, 10, 21, 0, 0) | B80='HK Ispat Pvt.Ltd.' | C80='Sales' | D80='1297' | E80=6.31 | G80=26700 | H80=168477 | I80=198803 | J80=168477 | P80=15163 | Q80=15163
+A81=datetime.datetime(2017, 11, 1, 0, 0) | B81='HK Ispat Pvt.Ltd.' | C81='Sales' | D81='1439' | E81=19.03 | G81=28000 | H81=532840 | I81=628752 | J81=532840 | P81=47956 | Q81=47956
+A82=datetime.datetime(2017, 11, 1, 0, 0) | B82='HK Ispat Pvt.Ltd.' | C82='Sales' | D82='1440' | E82=19.885 | G82=28000 | H82=556780 | I82=657000 | J82=556780 | P82=50110 | Q82=50110
+A83=datetime.datetime(2017, 11, 1, 0, 0) | B83='HK Ispat Pvt.Ltd.' | C83='Sales' | D83='1441' | E83=22.135 | G83=28000 | H83=619780 | I83=731340 | J83=619780 | P83=55780 | Q83=55780
+A84=datetime.datetime(2017, 11, 1, 0, 0) | B84='HK Ispat Pvt.Ltd.' | C84='Sales' | D84='1442' | E84=20.555 | G84=28000 | H84=575540 | I84=679138 | J84=575540 | P84=51799 | Q84=51799
+A85=datetime.datetime(2017, 11, 1, 0, 0) | B85='HK Ispat Pvt.Ltd.' | C85='Sales' | D85='1443' | E85=21.69 | G85=28000 | H85=607320 | I85=716638 | J85=607320 | P85=54659 | Q85=54659
+A86=datetime.datetime(2017, 11, 1, 0, 0) | B86='HK Ispat Pvt.Ltd.' | C86='Sales' | D86='1444' | E86=22.405 | G86=28000 | H86=627340 | I86=740262 | J86=627340 | P86=56461 | Q86=56461
+A87=datetime.datetime(2017, 11, 1, 0, 0) | B87='HK Ispat Pvt.Ltd.' | C87='Sales' | D87='1445' | E87=20.1 | G87=28000 | H87=562800 | I87=664104 | J87=562800 | P87=50652 | Q87=50652
+A88=datetime.datetime(2017, 11, 1, 0, 0) | B88='HK Ispat Pvt.Ltd.' | C88='Sales' | D88='1446' | E88=13.82 | G88=28000 | H88=386960 | I88=456612 | J88=386960 | P88=34826 | Q88=34826
+A89=datetime.datetime(2017, 11, 2, 0, 0) | B89='HK Ispat Pvt.Ltd.' | C89='Sales' | D89='1458' | E89=19.89 | G89=28000 | H89=556920 | I89=657166 | J89=556920 | P89=50123 | Q89=50123
+A90=datetime.datetime(2017, 11, 2, 0, 0) | B90='HK Ispat Pvt.Ltd.' | C90='Sales' | D90='1462' | E90=21.995 | G90=28000 | H90=615860 | I90=726714 | J90=615860 | P90=55427 | Q90=55427
+A91=datetime.datetime(2017, 11, 2, 0, 0) | B91='HK Ispat Pvt.Ltd.' | C91='Sales' | D91='1463' | E91=19.79 | G91=28000 | H91=554120 | I91=653862 | J91=554120 | P91=49871 | Q91=49871
+A92=datetime.datetime(2017, 11, 2, 0, 0) | B92='HK Ispat Pvt.Ltd.' | C92='Sales' | D92='1464' | E92=21.085 | G92=28000 | H92=590380 | I92=696648 | J92=590380 | P92=53134 | Q92=53134
+A93=datetime.datetime(2017, 11, 2, 0, 0) | B93='HK Ispat Pvt.Ltd.' | C93='Sales' | D93='1465' | E93=17.89 | G93=28000 | H93=500920 | I93=591086 | J93=500920 | P93=45083 | Q93=45083
+A94=datetime.datetime(2017, 11, 3, 0, 0) | B94='HK Ispat Pvt.Ltd.' | C94='Sales' | D94='1474' | E94=23.43 | G94=28000 | H94=656040 | I94=774128 | J94=656040 | P94=59044 | Q94=59044
+A95=datetime.datetime(2017, 11, 3, 0, 0) | B95='HK Ispat Pvt.Ltd.' | C95='Sales' | D95='1475' | E95=24.39 | G95=28000 | H95=682920 | I95=805846 | J95=682920 | P95=61463 | Q95=61463
+A96=datetime.datetime(2017, 11, 6, 0, 0) | B96='HK Ispat Pvt.Ltd.' | C96='Sales' | D96='1507' | E96=23.84 | G96=28000 | H96=667520 | I96=787674 | J96=667520 | P96=60077 | Q96=60077
+A97=datetime.datetime(2017, 11, 6, 0, 0) | B97='HK Ispat Pvt.Ltd.' | C97='Sales' | D97='1508' | E97=22.98 | G97=28000 | H97=643440 | I97=759260 | J97=643440 | P97=57910 | Q97=57910
+A98=datetime.datetime(2017, 11, 6, 0, 0) | B98='HK Ispat Pvt.Ltd.' | C98='Sales' | D98='1509' | E98=24.68 | G98=28000 | H98=691040 | I98=815428 | J98=691040 | P98=62194 | Q98=62194
+A99=datetime.datetime(2017, 11, 6, 0, 0) | B99='HK Ispat Pvt.Ltd.' | C99='Sales' | D99='1510' | E99=23.58 | G99=28000 | H99=660240 | I99=779084 | J99=660240 | P99=59422 | Q99=59422
+A100=datetime.datetime(2017, 11, 7, 0, 0) | B100='HK Ispat Pvt.Ltd.' | C100='Sales' | D100='1522' | E100=22.77 | G100=27800 | H100=633006 | I100=746948 | J100=633006 | P100=56971 | Q100=56971
+A101=datetime.datetime(2017, 11, 7, 0, 0) | B101='HK Ispat Pvt.Ltd.' | C101='Sales' | D101='1523' | E101=24.505 | G101=27800 | H101=681239 | I101=803863 | J101=681239 | P101=61312 | Q101=61312
+A102=datetime.datetime(2017, 11, 7, 0, 0) | B102='HK Ispat Pvt.Ltd.' | C102='Sales' | D102='1524' | E102=24.22 | G102=27800 | H102=673316 | I102=794512 | J102=673316 | P102=60598 | Q102=60598
+A103=datetime.datetime(2017, 11, 7, 0, 0) | B103='HK Ispat Pvt.Ltd.' | C103='Sales' | D103='1525' | E103=29.33 | G103=27800 | H103=815374 | I103=962142 | J103=815374 | P103=73384 | Q103=73384
+A104=datetime.datetime(2017, 11, 11, 0, 0) | B104='Vishwas Traders' | C104='Sales' | D104='1577' | E104=26.04 | G104=29830.99 | H104=776799 | I104=916623 | J104=776799 | P104=69912 | Q104=69912
+A105=datetime.datetime(2017, 11, 12, 0, 0) | B105='HK Ispat Pvt.Ltd.' | C105='Sales' | D105='1591' | E105=13.22 | G105=28300 | H105=374126 | I105=441468 | J105=374126 | P105=33671 | Q105=33671
+A106=datetime.datetime(2017, 11, 12, 0, 0) | B106='Vishwas Traders' | C106='Sales' | D106='1594' | E106=31.26 | G106=29816.35 | H106=932059 | I106=1099831 | J106=932059 | P106=83886 | Q106=83886
+A107=datetime.datetime(2017, 11, 17, 0, 0) | B107='HK Ispat Pvt.Ltd.' | C107='Sales' | D107='1663' | E107=9.745 | G107=29300.05 | H107=285529 | I107=336925 | J107=285529 | P107=25698 | Q107=25698
+A108=datetime.datetime(2017, 12, 9, 0, 0) | B108='HK Ispat Pvt.Ltd.' | C108='Sales' | D108='1939' | E108=16.265 | G108=30700.03 | H108=499336 | I108=589216 | J108=499336 | P108=44940 | Q108=44940
+A109=datetime.datetime(2017, 12, 30, 0, 0) | B109='HK Ispat Pvt.Ltd.' | C109='Sales' | D109='2209' | E109=33.28 | G109=33000 | H109=1098240 | I109=1295924 | J109=1098240 | P109=98842 | Q109=98842
+A110=datetime.datetime(2018, 1, 10, 0, 0) | B110='HK Ispat Pvt.Ltd.' | C110='Sales' | D110='2341' | E110=17.59 | G110=33500 | H110=589265 | I110=695333 | J110=589265 | P110=53034 | Q110=53034
+A111=datetime.datetime(2018, 1, 18, 0, 0) | B111='HK Ispat Pvt.Ltd.' | C111='Sales' | D111='2450' | E111=13.555 | G111=34400 | H111=466292 | I111=550224 | J111=466292 | P111=41966 | Q111=41966
+A112=datetime.datetime(2018, 1, 20, 0, 0) | B112='Mahavir Rolling Mill Ltd.' | C112='Sales' | D112='2473' | E112=36.345 | G112=34200 | H112=1242999 | I112=1466739 | J112=1242999 | P112=111870 | Q112=111870
+A113=datetime.datetime(2018, 1, 24, 0, 0) | B113='Grace Castings Ltd' | C113='Sales' | D113='2526' | E113=37.375 | G113=34349.99 | H113=1283831 | I113=1514921 | J113=1283831 | P113=115545 | Q113=115545
+A114=datetime.datetime(2018, 1, 25, 0, 0) | B114='HK Ispat Pvt.Ltd.' | C114='Sales' | D114='2538' | E114=16.325 | G114=35000 | H114=571375 | I114=674223 | J114=571375 | P114=51424 | Q114=51424
+A115=datetime.datetime(2018, 2, 1, 0, 0) | B115='HK Ispat Pvt.Ltd.' | C115='Sales' | D115='2650' | E115=19.345 | G115=35000 | H115=677075 | I115=798949 | J115=677075 | P115=60937 | Q115=60937
+A116=datetime.datetime(2018, 2, 12, 0, 0) | B116='HK Ispat Pvt.Ltd.' | C116='Sales' | D116='2793' | E116=10.955 | G116=34600 | H116=379043 | I116=447271 | J116=379043 | P116=34114 | Q116=34114
+A117=datetime.datetime(2018, 2, 16, 0, 0) | B117='HK Ispat Pvt.Ltd.' | C117='Sales' | D117='2847' | E117=30.05 | G117=34300 | H117=1030715 | I117=1216243 | J117=1030715 | P117=92764 | Q117=92764
+A118=datetime.datetime(2018, 2, 20, 0, 0) | B118='HK Ispat Pvt.Ltd.' | C118='Sales' | D118='2896' | E118=7.87 | G118=34400 | H118=270728 | I118=319460 | J118=270728 | P118=24366 | Q118=24366
+A119=datetime.datetime(2018, 2, 23, 0, 0) | B119='Ekta Metals' | C119='Sales' | D119='2933' | E119=25.075 | G119=33800 | H119=847535 | I119=1000091 | J119=847535 | P119=76278 | Q119=76278
+A120=datetime.datetime(2018, 2, 24, 0, 0) | B120='HK Ispat Pvt.Ltd.' | C120='Sales' | D120='2948' | E120=21.69 | G120=34200 | H120=741798 | I120=875322 | J120=741798 | P120=66762 | Q120=66762
+A121=datetime.datetime(2018, 2, 24, 0, 0) | B121='HK Ispat Pvt.Ltd.' | C121='Sales' | D121='2949' | E121=16.425 | G121=34200 | H121=561735 | I121=662847 | J121=561735 | P121=50556 | Q121=50556
+A122=datetime.datetime(2018, 2, 24, 0, 0) | B122='HK Ispat Pvt.Ltd.' | C122='Sales' | D122='2950' | E122=12.325 | G122=34200 | H122=421515 | I122=497387 | J122=421515 | P122=37936 | Q122=37936
+A123=datetime.datetime(2018, 2, 26, 0, 0) | B123='New Panchmahal Mineral' | C123='Sales' | D123='2967' | E123=38.005 | G123=34400 | H123=1307372 | I123=1542698 | J123=1307372 | P123=117663 | Q123=117663
+A124=datetime.datetime(2018, 3, 5, 0, 0) | B124='HK Ispat Pvt.Ltd.' | C124='Sales' | D124='3040' | E124=25.29 | G124=35000 | H124=885150 | I124=1044478 | J124=885150 | P124=79664 | Q124=79664
+A125=datetime.datetime(2018, 3, 5, 0, 0) | B125='HK Ispat Pvt.Ltd.' | C125='Sales' | D125='3041' | E125=24.72 | G125=35000 | H125=865200 | I125=1020936 | J125=865200 | P125=77868 | Q125=77868
+A126=datetime.datetime(2018, 3, 8, 0, 0) | B126='HK Ispat Pvt.Ltd.' | C126='Sales' | D126='3068' | E126=10.32 | G126=34500 | H126=356040 | I126=420128 | J126=356040 | P126=32044 | Q126=32044
+A127=datetime.datetime(2018, 3, 14, 0, 0) | B127='Grace Castings Ltd' | C127='Sales' | D127='3138' | E127=35.08 | G127=33600 | H127=1178688 | I127=1390852 | J127=1178688 | P127=106082 | Q127=106082
+A128=datetime.datetime(2018, 3, 21, 0, 0) | B128='HK Ispat Pvt.Ltd.' | C128='Sales' | D128='3230' | E128=10.15 | G128=33700 | H128=342055 | I128=403625 | J128=342055 | P128=30785 | Q128=30785
+B129='Grand Total' | C129='' | D129='' | E129=2808.74 | H129=81557639 | I129=95053252 | J129=80522543 | K129=3664155 | L129=1272514 | M129=318128 | N129=46579 | O129=11645 | P129=4608844 | Q129=4608844
+G131=29037.09100877974 | I131=606924195
+G132=78788807.18685782 | I132=688481834
+I133=502591738.82

@@ -1,0 +1,926 @@
+===== SHEET 'Qty.' dims=A1:W184 state=visible
+B1='KOTHI STEEL LIMITED, GODHRA' | F1='YEAR :-' | G1='2017-18'
+C3='TYPE OF THE PRODUCT'
+A4='Sr.' | B4='PARTICULARS' | C4='INGOTS, CASTING, CI MOULD & Billets' | G4='CTD BARS' | H4='Billets (Awakhal) ' | I4='TMT & Billet\n (Mamsa)'
+A5='No.' | G5='RM'
+C7='MT' | G7='MT' | H7='MT' | I7='MT'
+A9=1 | B9='RAW MATERIALS :-' | K9='As per data provided by Co.'
+K10='#' | L10='check zero'
+B11='Opening Stock #' | C11='=-(-7214.975-249.25-1927.74-106.055)' | G11=0 | H11='=970.295' | I11=840.81 | K11=11309.125 | L11='=K11-C11-G11-H11-I11'
+B13='Purchases #' | C13='=72679.57' | G13=0 | H13=12144.01 | I13=24483.64 | K13=109307.22 | L13='=K13-C13-G13-H13-I13'
+B14='Less: Sales #' | C14='=-1548.6' | H14=-134.805 | I14=-20.79 | K14=-1704.195 | L14='=K14-C14-G14-H14-I14'
+B16='Closing Stock #' | C16='=-6121.45' | G16=0 | H16=-944.02 | I16=-1017.505 | K16=-8082.975 | L16='=K16-C16-G16-H16-I16' | N16='Net RM Consumed Qty' | R16='Billets'
+N17='Total' | O17='Ingots' | P17='Castings' | Q17='CI Mould' | R17='Godhra' | S17='Awakhal' | T17='Mamsa' | U17='TMT Bars' | V17='CTD Bars'
+A18=3 | B18='RAW MATERIALS CONSUMED' | C18='=SUM(C11:C16)' | G18='=SUM(G11:G16)' | H18='=SUM(H11:H16)' | I18='=SUM(I11:I16)' | K18=110829.175 | L18='=K18-C18-G18-H18-I18' | N18='=C18' | O18='=$N$18/$C$34*D34' | P18='=$N$18/$C$34*E34' | Q18='=$N$18/$C$34*F34' | R18='=$N$18/$C$34*H34'
+A20=4 | B20='RUNNERS & RISERS :-'
+B21='Add: Consumption #' | C21=0 | G21=0 | H21=0 | I21=0 | N21='=C21'
+B22='Less: Generation #' | C22=0 | G22=0 | H22=0 | I22=0 | K22=0 | L22='=K22-C22-G22' | N22='=+C22' | O22='=$N$22/$C$34*D34' | P22='=$N$22/$C$34*E34' | Q22='=$N$22/$C$34*F34' | R22='=$N$22/$C$34*H34'
+W23='Total RM Cosumed qty'
+B24='NET CONSUMPTION' | C24='=SUM(C18:C23)' | G24='=SUM(G18:G23)' | H24='=SUM(H18:H23)' | I24='=SUM(I18:I23)' | N24='=C24' | O24='=O18+N21+O22' | P24='=P18+P22' | Q24='=Q18+Q22' | R24='=R18+R22' | S24='=H24' | T24='=$I$24/SUM($J$34+$K$34)*J34' | U24='=$I$24/SUM($J$34+$K$34)*K34' | V24='=G24' | W24='=SUM(O24:V24)'
+O25='=N24-SUM(O24:R24)' | U25='=I24-T24-U24'
+A26=5 | B26='Production #' | C26='=+D34+E34+F34+H34' | G26=0 | H26='=I34' | I26='=J34+K34' | K26='=11666.813+5597.995+2876.805+19842.23' | L26='=K26-H26-I26'
+K27=71542.182 | L27='=K27-C26'
+A28=6 | B28='Burning Loss' | C28='=+C24-C26' | G28='=+G24-G26' | H28='=+H24-H26' | I28='=+I24-I26'
+B30='As a % to Consumption' | C30='=C28/C24*100' | H30='=H28/H24*100' | I30='=I28/I24*100'
+A32=7 | B32='Finished Goods' | H32='Billets'
+C33='Total (Godhra)' | D33='Ingots' | E33='Castings' | F33='CI Mould' | G33='CTD Bars' | H33='Godhra' | I33='Awakhal' | J33='Mamsa' | K33='TMT Bars\n (Mamsa)'
+B34='Production' | C34='=SUM(D34:F34)+H34' | D34=0 | E34=173.48 | F34=0 | G34='=+G26' | H34=71368.702 | I34=11666.813 | J34='=5597.995-2876.805-47.415' | K34=19842.23
+B36='Add : Opening Stock #' | C36='=+D36+E36+F36+H36' | D36=0 | E36='=0' | F36=0.6 | G36=10.28 | H36='=174.51' | I36='=37.39' | J36='=67.165' | K36='=177.755'
+B38='Less: Closing Stock #' | C38='=+D38+E38+F38+H38' | D38=0 | E38=0 | F38=-0.6 | G38=-10.28 | H38='=-264.247-61.64' | I38=-126.633 | J38=-27.555 | K38='=-1402.045'
+B40='Sales ' | C40='=SUM(C34:C39)' | D40='=SUM(D34:D39)' | E40='=SUM(E34:E39)' | F40='=SUM(F34:F39)' | G40='=SUM(G34:G39)' | H40='=SUM(H34:H39)' | I40='=SUM(I34:I39)' | J40='=SUM(J34:J39)' | K40='=SUM(K34:K39)'
+B41='Check #' | C41='=+D40+E40+F40+H40-C40' | D41=0 | E41='=173.48-E40' | F41='=0-F40' | G41='=0-G40' | H41='=71278.965-61.64-H40' | I41='=11577.57-I40' | J41='=2713.385-J40' | K41='=18617.94-K40'
+A43=8 | B43='Runners & Risers - valuation based on avergare rate of opening stock and closing stock.' | D43='Rs.' | I43='Billets'
+I44='Godhra' | J44='Awakhal'
+B45='Opening Stock #' | C45=0 | D45=0 | G45=5.78 | H45='=121380' | K45='=+G45+C45+G36+C36'
+H46='#'
+B47='Generated ' | C47='=-C22' | D47='=($K$47)/($D$66+$E$66+$F$66+$H$66)*D66' | E47='=($K$47)/($D$66+$E$66+$F$66+$H$66)*E66' | F47='=($K$47)/($D$66+$E$66+$F$66+$H$66)*F66' | G47=0 | H47='=-H49+H51-H45' | I47='=($K$47)/($D$66+$E$66+$F$66+$H$66)*H66' | J47=0 | K47='=-D49+D51-D45'
+B49='Captive Consumption / Sales' | C49='=-C21' | D49='=+C49*(0+23500)/2' | G49=0 | H49='=+G49*(21000+21000)/2'
+B51='Closing Stock' | C51='=SUM(C45:C50)' | D51='=+C51*23500' | G51='=SUM(G45:G50)' | H51='=+G51*21000'
+B52='Check  as per Financial Account #' | C52='=0' | D52=0 | G52='=5.78' | H52=121380
+B53='Check Balancing #' | D53='=+D45+D47+D49+E47+F47+I47' | G53='=G52-G51' | H53='=+H45+H47+H49'
+A55=9 | B55='RM Average rate of Consumption - Cost'
+B57='Quantity Consumed MT' | C57='=+C18'
+B59='Value of Consumption Rs.' | C59='=+C72+I73'
+B61='Rs. Per MT for this year' | C61='=(+C59/C57)'
+B62='Rs. Per MT for previous year #' | C62=19960.164936362457 | H62='=Costing!V34' | I62='=Costing!V40' | J62='=Costing!V42' | K62='=Reco!E44'
+B63='Increase / (Decrease) in rate per MT' | C63='=C61-C62' | D63='=Costing!V31' | E63='=Costing!V32' | F63='=Costing!V33' | G63='=Costing!V38' | H63='Billets' | K63='=Costing!V44'
+D64='Ingots' | E64='Castings' | F64='CI Mould' | G64='CTD Bars' | H64='Godhra' | I64='Awakhal' | J64='Mamsa' | K64='TMT Bars (Mamsa)'
+A65=10 | B65='RM Cost Weightage based on quality of RM Input. But this is actually dependent/based on sales realisation rate' | D65=1 | E65=1.085 | F65=1.2 | G65=0.75 | H65=0.867 | I65=1 | J65=0.979 | K65=1.16
+B66='Production MT' | C66='=SUM(D66:H66)' | D66='=+D34' | E66='=+E34' | F66='=+F34' | G66='=+G34' | H66='=+H34' | I66='=+I34' | J66='=+J34' | K66='=+K34'
+B67='Equivalent Prod for RM Cost' | C67='=SUM(D67:H67)' | D67='=+D66*D65' | E67='=+E66*E65' | F67='=+F66*F65' | G67='=+G66*G65' | H67='=+H66*H65' | I67='=+I66*I65' | J67='=+J66*J65' | K67='=+K66*K65'
+B69='Total RM Cost as per P&L #' | C69='=+Control!E13'
+B70='RM Expenses' | C70='=+Control!E46+Control!E47+Control!E53'
+B71='RM Sales' | C71='=+Control!E102+Control!E76'
+B72='Total Net RM Cost' | C72='=+C69+C70+C71'
+B73='Allocates RM Cost' | C73='=SUM(D73:H73)' | D73='=+$C$72/$C$67*D67' | E73='=+$C$72/$C$67*E67' | F73='=+$C$72/$C$67*F67' | G73='=+$C$72/$C$67*G67' | H73='=+$C$72/$C$67*H67' | I73='=Control!I13+Control!I102+Control!I76' | J73='=(Control!$J$13/(Qty.!$J$67+Qty.!$K$67))*Qty.!J67' | K73='=(Control!$J$13/(Qty.!$J$67+Qty.!$K$67))*Qty.!K67'
+B74='RM rate per MT' | E74='=+E73/E66' | F74='=+F73/F66' | H74='=+H73/H66' | I74='=+I73/I66' | J74='=+J73/J66' | K74='=+K73/K66'
+B76='Sales Realisation Rs.' | C76='=SUM(D76:I76)' | D76='=-Control!E95+Control!E69' | E76='=-Control!E96+Control!E70' | F76='=-Control!E97+Control!E71' | G76='=-Control!E98+Control!E72' | H76='=-Control!E99+Control!E74' | I76='=-Control!I99+Control!I74' | J76='=-Control!J99+Control!J74' | K76='=-Control!J100+Control!J75'
+B77='Rate Rs. Per MT' | E77='=+E76/E40' | F77='=+F76/F40' | H77='=+H76/H40' | I77='=+I76/I40' | J77='=+J76/J40' | K77='=+K76/K40'
+===== SHEET 'Control' dims=A1:P756 state=visible
+B1='KOTHI STEEL LIMITED, GODHRA' | D1='2017-18' | J1='=Reco!E44' | M1='PROFORMA - F' | N1='Page - 1'
+H2='=Costing!S36' | I2='=Costing!S40' | J2='=Costing!S42+Costing!S44'
+B3='Statement Showing Allocation of cost to Various Cost Centers' | G3='Godhra ' | I3='Awakhal' | J3='Mamsa'
+G4='CTD Bars' | H4='Ingots, CI Mould, Casting & Billets' | I4='Billets' | J4='Billets & TMT Bars'
+A5='Sr.' | B5='Details' | C5='Total as per' | D5='Not for' | E5='Direct' | F5='Balance' | G5='Godhra ' | H5='Godhra' | I5='Shreejal' | J5='Narmada' | K5='Godhra' | L5='Godhra' | M5='Common' | N5='Common' | O5='Common' | P5='Check to '
+C6='P & L A/c' | D6='Costing' | E6='Treatment' | F6='Amount' | G6='Rolling Mill' | H6='Plant' | I6='Plant' | J6='Plant' | K6='Power' | L6='Factory Ohs' | M6='Admin Ohs' | N6='S & D Ohs' | O6='Financial Ohs' | P6='Be Zero'
+C7='#'
+B9='Staff (Nos.) #' | F9='=SUM(G9:N9)' | G9=0 | H9=15 | I9=2 | J9=2 | K9=5 | L9=10 | M9=15 | N9=2
+B10='Workers (Nos.) #' | F10='=SUM(G10:N10)' | G10=0 | H10=18 | I10=6 | J10=7 | K10=2 | L10=3 | M10=0 | N10=0
+B11='Stores Consumption (%) #' | F11='=SUM(G11:N11)' | G11=0 | H11='=81.8775-7' | I11=6 | J11=4 | K11=4.5 | L11='=11' | M11=0 | N11=0
+A13=1 | B13='Raw Materials - Total' | C13=2413710135 | E13='=+C13-I13-J13' | F13='=+C13-D13-E13' | I13=279788989 | J13=532397502.5 | P13='=+F13-SUM(G13:O13)'
+P14='=+F14-SUM(G14:O14)'
+A15=2 | B15='Share Trading' | C15=0 | D15='=+C15' | F15='=+C15-D15-E15' | P15='=+F15-SUM(G15:O15)'
+P16='=+F16-SUM(G16:O16)'
+A17=3 | B17='Salaries & Wages  ' | C17=8365966 | F17='=+C17-D17-E17' | G17='=+$F$17/$F$9*G9' | H17='=F17-SUM(I17:O17)' | I17='=+$F$17/$F$9*I9' | J17='=$F$17/$F$9*J9' | K17='=+$F$17/$F$9*K9' | L17='=+$F$17/$F$9*L9' | M17='=+$F$17/$F$9*M9' | N17='=+$F$17/$F$9*N9' | P17='=+F17-SUM(G17:O17)'
+B18='Director Salary' | C18=360000 | F18='=+C18-D18-E18' | M18='=F18' | P18='=+F18-SUM(G18:O18)'
+B19='PF and Leave Encashments' | C19='=972347+186624' | F19='=+C19-D19-E19' | G19='=+$F$19/$F$9*G9' | H19='=F19-SUM(I19:O19)' | I19='=+$F$19/$F$9*I9' | J19='=$J$17/$F$17*F19' | K19='=+$F$19/$F$9*K9' | L19='=+$F$19/$F$9*L9' | M19='=+$F$19/$F$9*M9' | N19='=+$F$19/$F$9*N9' | P19='=+F19-SUM(G19:O19)'
+B20='Staff and Labour Welfare' | C20=17002 | F20='=+C20-D20-E20' | G20='=(G9+G10)/($F$9+$F$10)*$F$20' | H20='=F20-SUM(I20:O20)' | I20='=(I9+I10)/($F$9+$F$10)*$F$20' | J20='=$J$17/$F$17*F20' | K20='=(K9+K10)/($F$9+$F$10)*$F$20' | L20='=(L9+L10)/($F$9+$F$10)*$F$20' | M20='=(M9+M10)/($F$9+$F$10)*$F$20' | N20='=(N9+N10)/($F$9+$F$10)*$F$20' | P20='=+F20-SUM(G20:O20)'
+B21='Bonus' | C21=553350 | F21='=+C21-D21-E21' | G21='=+$F$21/($F$10+$F$9)*(G10+G9)' | H21='=F21-SUM(I21:O21)' | I21='=+$F$21/($F$10+$F$9)*(I10+I9)' | J21='=$J$17/$F$17*F21' | K21='=+$F$21/($F$10+$F$9)*(K10+K9)' | L21='=+$F$21/($F$10+$F$9)*(L10+L9)' | M21='=+$F$21/($F$10+$F$9)*(M10+M9)' | N21='=+$F$21/($F$10+$F$9)*(N10+N9)' | P21='=+F21-SUM(G21:O21)'
+B22='Gratuity' | C22=60688 | F22='=+C22-D22-E22' | M22='=F22' | P22='=+F22-SUM(G22:O22)'
+B23='  Sub Total' | C23='=SUM(C17:C22)' | D23='=SUM(D17:D22)' | E23='=SUM(E17:E22)' | F23='=SUM(F17:F22)' | G23='=SUM(G17:G22)' | H23='=SUM(H17:H22)' | I23='=SUM(I17:I22)' | J23='=SUM(J17:J22)' | K23='=SUM(K17:K22)' | L23='=SUM(L17:L22)' | M23='=SUM(M17:M22)' | N23='=SUM(N17:N22)' | O23='=SUM(O17:O22)' | P23='=+F23-SUM(G23:O23)'
+P24='=+F24-SUM(G24:O24)'
+A25=4 | B25='Stores & Spares' | C25=126359641 | F25='=+C25-D25-E25' | G25='=+$F$25/$F$11*G11' | H25='=+$F$25/$F$11*H11' | I25='=+$F$25/$F$11*I11' | J25='=+$F$25/$F$11*J11' | K25='=+$F$25/$F$11*K11' | L25='=+$F$25/$F$11*L11' | M25='=+$F$25/$F$11*M11' | N25='=+$F$25/$F$11*N11' | P25='=+F25-SUM(G25:O25)'
+B26='Power ' | C26=542151921 | F26='=+C26-D26-E26' | I26=47529764 | J26='=126594898+7217267' | K26='=+F26-I26-J26' | P26='=+F26-SUM(G26:O26)'
+B27='Fuel - Furnace Oil / Diesel (Truck)' | C27=3050005 | F27='=+C27-D27-E27' | L27='=F27/2' | N27='=F27/2' | P27='=+F27-SUM(G27:O27)'
+B28='Labour Charges # (Godhra Plant)' | C28=613920 | F28='=+C28-D28-E28' | G28=0 | H28='=+F28-G28' | P28='=+F28-SUM(G28:O28)'
+B29='Donations & Gifts' | C29=106800 | D29='=+C29' | F29='=+C29-D29-E29' | P29='=+F29-SUM(G29:O29)'
+B30='Rates & Taxes' | C30=884364 | F30='=+C30-D30-E30' | M30='=+F30' | P30='=+F30-SUM(G30:O30)'
+B31='Legal & Professional Charges' | C31=827921 | F31='=+C31-D31-E31' | M31='=+F31' | P31='=+F31-SUM(G31:O31)'
+B32='Hire charges of lifting crane' | C32=0 | F32='=+C32-D32-E32' | L32='=F32' | P32='=+F32-SUM(G32:O32)'
+B33='Repairs & Maintenance - Plant' | C33=820665 | F33='=+C33-D33-E33' | H33='=+F33' | P33='=+F33-SUM(G33:O33)'
+B34='Repairs & Maintenance - Others' | C34=0 | F34='=+C34-D34-E34' | M34='=+F34' | P34='=+F34-SUM(G34:O34)'
+B35='Copensation Cess' | C35='=424632' | F35='=+C35-D35-E35' | M35='=F35' | P35='=+F35-SUM(G35:O35)'
+B36='Water Exps.' | C36=328370 | F36='=+C36-D36-E36' | L36='=F36' | P36='=+F36-SUM(G36:O36)'
+B37='Rent of portacryo tank - Godhra' | C37=296815 | F37='=+C37-D37-E37' | L37='=F37' | P37='=+F37-SUM(G37:O37)'
+B38='Travelling Exps.' | C38=0 | F38='=+C38-D38-E38' | M38='=+F38' | P38='=+F38-SUM(G38:O38)'
+B39="Audiror's Remuneration" | C39='=29500' | F39='=+C39-D39-E39' | M39='=+F39' | P39='=+F39-SUM(G39:O39)'
+B40='Telephone, Postage, Communication ' | C40=153638 | F40='=+C40-D40-E40' | M40='=+F40' | P40='=+F40-SUM(G40:O40)'
+B41='Insurance Charges' | C41=761347 | F41='=+C41-D41-E41' | M41='=+F41' | P41='=+F41-SUM(G41:O41)'
+B42='Freight & Octroi on Sales' | C42=7191354 | F42='=+C42-D42-E42' | N42='=+F42' | P42='=+F42-SUM(G42:O42)'
+B43='Loss on Sale of Vehicles & Fixed Asstes' | C43=854105 | D43='=+C43' | F43='=+C43-D43-E43' | P43='=+F43-SUM(G43:O43)'
+B44='Bank Charges & Commission' | C44=3077195 | F44='=+C44-D44-E44' | O44='=+F44' | P44='=+F44-SUM(G44:O44)'
+B45='Misc. Exps.' | C45=0 | F45='=+C45-D45-E45' | M45='=+F45' | P45='=+F45-SUM(G45:O45)'
+B46='Insurance Charges - Marine' | C46=0 | E46='=+C46' | F46='=+C46-D46-E46' | P46='=+F46-SUM(G46:O46)'
+B47='Discount & Commission' | C47='=0' | E47=0 | F47='=+C47-D47-E47' | O47='=+F47' | P47='=+F47-SUM(G47:O47)'
+B48='Freight - Misc.' | C48=0 | F48='=+C48-D48-E48' | N48='=+F48' | P48='=+F48-SUM(G48:O48)'
+B49='Professional Tax' | C49=2500 | F49='=+C49-D49-E49' | M49='=+F49' | P49='=+F49-SUM(G49:O49)'
+B50='Penalty ' | C50=19900 | F50='=+C50-D50-E50' | M50='=+F50' | P50='=+F50-SUM(G50:O50)'
+B51='Swachh Bharat Cess 0.5% & KKC' | C51='=92314+92314' | F51='=+C51-D51-E51' | M51='=C51' | P51='=+F51-SUM(G51:O51)'
+B52='Rent - Land' | C52=5000 | F52='=+C52-D52-E52' | L52='=+F52' | P52='=+F52-SUM(G52:O52)'
+B53='Sales Tax - Purchase' | C53='=0' | E53='=+C53' | F53='=+C53-D53-E53' | P53='=+F53-SUM(G53:O53)'
+B54='Vat Exps.' | C54=0 | F54='=+C54-D54-E54' | N54='=+F54' | P54='=+F54-SUM(G54:O54)'
+B55='Advt. Exps.' | C55=15000 | F55='=+C55-D55-E55' | N55='=+F55' | P55='=+F55-SUM(G55:O55)'
+B56='Income Tax exps.' | C56=22860 | D56='=+C56' | F56='=+C56-D56-E56' | P56='=+F56-SUM(G56:O56)'
+B57='Interest on Excise duty & Income tax' | C57=0 | F57='=+C57-D57-E57' | O57='=+F57' | P57='=+F57-SUM(G57:O57)'
+B58='Security Expenses' | C58=2726321 | F58='=+C58-D58-E58' | I58=342000 | J58='=28500*6' | L58='=+F58-I58-J58' | P58='=+F58-SUM(G58:O58)'
+B59='Interest  ' | C59='=15762780+1459403+14917+232590+12979764+1085481' | F59='=+C59-D59-E59' | O59='=+F59' | P59='=+F59-SUM(G59:O59)'
+B60='Rent - Shreejal Plant - Awakhal' | C60=6015000 | F60='=+C60-D60-E60' | I60='=F60' | P60='=+F60-SUM(G60:O60)'
+B61='Rent - Narmada Plant - Mamsa' | C61=44934000 | F61='=+C61-D61-E61' | J61='=F61'
+B62='Vehicle Exps.' | C62=0 | F62='=+C62-D62-E62' | M62='=F62'
+B63='Bed Debt  /  Balance W/Off' | C63=0 | D63='=+C63' | F63='=+C63-D63-E63' | P63='=+F63-SUM(G63:O63)'
+B64='Preliminary Expenses Written Off' | C64=0 | D64='=C64' | F64='=+C64-D64-E64' | P64='=+F64-SUM(G64:O64)'
+B65='Shortage Of Finished Goods' | C65=189015 | F65='=+C65-D65-E65' | N65='=F65'
+B66='Service Tax on Freight Outward' | C66=0 | F66='=+C66-D66-E66' | N66='=+F66' | P66='=+F66-SUM(G66:O66)'
+B67='Sub Total' | C67='=SUM(C25:C66)' | D67='=SUM(D25:D66)' | E67='=SUM(E25:E66)' | F67='=SUM(F25:F66)' | G67='=SUM(G25:G66)' | H67='=SUM(H25:H66)' | I67='=SUM(I25:I66)' | J67='=SUM(J25:J66)' | K67='=SUM(K25:K66)' | L67='=SUM(L25:L66)' | M67='=SUM(M25:M66)' | N67='=SUM(N25:N66)' | O67='=SUM(O25:O66)' | P67='=+F67-SUM(G67:O67)'
+P68='=+F68-SUM(G68:O68)'
+A69=5 | B69='Excise on Ingots' | C69=0 | E69='=+C69' | F69='=+C69-D69-E69' | P69='=+F69-SUM(G69:O69)'
+B70='Excise on Castings' | C70=143235 | E70='=+C70' | P70='=+F70-SUM(G70:O70)'
+B71='Excise on CI Moulds' | C71=0 | E71='=+C71' | F71='=+C71-D71-E71' | P71='=+F71-SUM(G71:O71)'
+B72='Excise on CTD Bars' | C72=0 | E72='=+C72' | F72='=+C72-D72-E72' | P72='=+F72-SUM(G72:O72)'
+B73='Excise Expenses' | C73=0 | F73='=+C73-D73-E73' | N73='=F73' | P73='=+F73-SUM(G73:O73)'
+B74='Excise on Billets' | C74=68945351 | E74='=+C74-I74-J74' | F74='=+C74-D74-E74' | I74=8923521 | J74=3664155 | P74='=+F74-SUM(G74:O74)'
+B75='Excise on TMT Bars (Mamsa Plant)' | C75=20841348 | F75='=+C75-D75-E75' | J75='=F75'
+B76='Excise on RM Sales' | C76=0 | E76='=C76-I76' | F76='=+C76-D76-E76' | I76='=C76*0.22' | P76='=+F76-SUM(G76:O76)'
+B77='  Sub Total' | C77='=SUM(C69:C76)' | D77='=SUM(D69:D76)' | E77='=SUM(E69:E76)' | F77='=SUM(F69:F76)' | G77='=SUM(G69:G76)' | H77='=SUM(H69:H76)' | I77='=SUM(I69:I76)' | J77='=SUM(J69:J76)' | K77='=SUM(K69:K76)' | L77='=SUM(L69:L76)' | M77='=SUM(M69:M76)' | N77='=SUM(N69:N76)' | O77='=SUM(O69:O76)' | P77='=+F77-SUM(G77:O77)'
+P78='=+F78-SUM(G78:O78)'
+A79=6 | B79='Depreciation' | P79='=+F79-SUM(G79:O79)'
+B80='- Building Shed' | C80=2255328 | F80='=+C80-D80-E80' | L80='=+F80' | P80='=+F80-SUM(G80:O80)'
+B81='- Plant & Machinery' | C81=20448995 | F81='=+C81-D81-E81' | H81='=F81' | P81='=+F81-SUM(G81:O81)'
+B82='- Furniture' | C82=142 | F82='=+C82-D82-E82' | M82='=+F82' | P82='=+F82-SUM(G82:O82)'
+B83='- Electrical Installations' | C83=6445840 | F83='=+C83-D83-E83' | K83='=+F83' | P83='=+F83-SUM(G83:O83)'
+B84='- Office Equipments' | C84=348209 | F84='=+C84-D84-E84' | M84='=+F84' | P84='=+F84-SUM(G84:O84)'
+B85='- Vehicles' | C85=2644593 | F85='=+C85-D85-E85' | M85='=+F85' | P85='=+F85-SUM(G85:O85)'
+B86='- Tractor, Crane' | C86=918504 | F86='=+C86-D86-E86' | N86='=+F86' | P86='=+F86-SUM(G86:O86)'
+B87='- Weighing Scales' | C87=70362 | F87='=+C87-D87-E87' | N87='=+F87' | P87='=+F87-SUM(G87:O87)'
+B88='- Security Equipments' | C88=967 | F88='=+C88-D88-E88' | L88='=+F88' | P88='=+F88-SUM(G88:O88)'
+B89='- Laboratory Equipments' | C89=71537 | F89='=+C89-D89-E89' | L89='=+F89' | P89='=+F89-SUM(G89:O89)'
+B90='- Computer' | C90=31527 | F90='=+C90-D90-E90' | M90='=+F90' | P90='=+F90-SUM(G90:O90)'
+B91='- Rolling Mill' | C91='=397373+3478+1018' | D91='=C91' | F91='=+C91-D91-E91' | G91='=F91-K91-L91' | K91=0 | L91=0 | P91='=+F91-SUM(G91:O91)'
+B92='  Sub Total' | C92='=SUM(C80:C91)' | D92='=SUM(D80:D91)' | E92='=SUM(E80:E91)' | F92='=SUM(F80:F91)' | G92='=SUM(G80:G91)' | H92='=SUM(H80:H91)' | I92='=SUM(I80:I91)' | J92='=SUM(J80:J91)' | K92='=SUM(K80:K91)' | L92='=SUM(L80:L91)' | M92='=SUM(M80:M91)' | N92='=SUM(N80:N91)' | O92='=SUM(O80:O91)' | P92='=+F92-SUM(G92:O92)'
+P93='=+F93-SUM(G93:O93)'
+A94=7 | B94='Sales ' | P94='=+F94-SUM(G94:O94)'
+B95='Ingots' | C95=0 | E95='=+C95' | F95='=+C95-D95-E95' | P95='=+F95-SUM(G95:O95)'
+B96='Castings' | C96='=-6300186' | E96='=+C96' | F96='=+C96-D96-E96' | P96='=+F96-SUM(G96:O96)'
+B97='C.I.Mould' | C97=0 | E97='=+C97' | F97='=+C97-D97-E97' | P97='=+F97-SUM(G97:O97)'
+B98='CTD Bars' | C98=0 | E98='=+C98' | F98='=+C98-D98-E98' | P98='=+F98-SUM(G98:O98)'
+B99='Billets' | C99=-2617344197 | E99='=+C99-I99-J99' | F99='=+C99-D99-E99' | I99=-352513452 | J99=-82452962 | P99='=+F99-SUM(G99:O99)'
+B100='TMT Bars' | C100=-628137205 | F100='=+C100-D100-E100' | J100='=F100'
+B101='Others Scrap sales (P&M)' | C101='=-1994075' | D101='=C101' | F101='=+C101-D101-E101'
+B102='Raw Materials' | C102=-32506835 | E102='=C102-I102-J102' | F102='=+C102-D102-E102' | I102='=C102*0.11' | J102=0 | P102='=+F102-SUM(G102:O102)'
+B103='  Sub Total' | C103='=SUM(C95:C102)' | D103='=SUM(D95:D102)' | E103='=SUM(E95:E102)' | F103='=SUM(F95:F102)' | G103='=SUM(G95:G102)' | H103='=SUM(H95:H102)' | I103='=SUM(I95:I102)' | J103='=SUM(J95:J102)' | K103='=SUM(K95:K102)' | L103='=SUM(L95:L102)' | M103='=SUM(M95:M102)' | N103='=SUM(N95:N102)' | O103='=SUM(O95:O102)' | P103='=+F103-SUM(G103:O103)'
+P104='=+F104-SUM(G104:O104)'
+A105=8 | B105='Other Income and Stocks' | P105='=+F105-SUM(G105:O105)'
+B106='Interest Receipt' | C106=-578314 | F106='=+C106-D106-E106' | O106='=+F106' | P106='=+F106-SUM(G106:O106)'
+B107='VAT Refund' | C107=0 | D107='=+C107' | F107='=+C107-D107-E107' | P107='=+F107-SUM(G107:O107)'
+B108='Amt written off' | C108=-290508 | D108='=+C108' | F108='=+C108-D108-E108' | L108='=+F108' | P108='=+F108-SUM(G108:O108)'
+B109='Profit on Sale of Vehicles/Assets' | C109=0 | D109='=+C109' | F109='=+C109-D109-E109' | P109='=+F109-SUM(G109:O109)'
+B110='Interest Others' | C110=0 | F110='=+C110-D110-E110' | O110='=+F110' | P110='=+F110-SUM(G110:O110)'
+B111='Misc. Income' | C111=0 | D111='=+C111' | F111='=+C111-D111-E111' | P111='=+F111-SUM(G111:O111)'
+B112='Stock Increase / Decrease (-/+)' | C112=-62585077 | D112='=+C112' | F112='=+C112-D112-E112' | P112='=+F112-SUM(G112:O112)'
+P113='=+F113-SUM(G113:O113)'
+A114=9 | B114='Margin (+/-)' | C114='=-(+C13+C15+C23+C67+C77+C92+C103+C106+C107+C108+C109+C110+C111+C112)' | D114='=-(+D13+D15+D23+D67+D77+D92+D103+D106+D107+D108+D109+D110+D111+D112)' | E114='=-(+E13+E15+E23+E67+E77+E92+E103+E106+E107+E108+E109+E110+E111+E112)' | F114='=-(+F13+F15+F23+F67+F77+F92+F103+F106+F107+F108+F109+F110+F111+F112)' | G114='=-(+G13+G15+G23+G67+G77+G92+G103+G106+G107+G108+G109+G110+G111+G112)' | H114='=-(+H13+H15+H23+H67+H77+H92+H103+H106+H107+H108+H109+H110+H111+H112)' | I114='=-(+I13+I15+I23+I67+I77+I92+I103+I106+I107+I108+I109+I110+I111+I112)' | J114='=-(+J13+J15+J23+J67+J77+J92+J103+J106+J107+J108+J109+J110+J111+J112)' | K114='=-(+K13+K15+K23+K67+K77+K92+K103+K106+K107+K108+K109+K110+K111+K112)' | L114='=-(+L13+L15+L23+L67+L77+L92+L103+L106+L107+L108+L109+L110+L111+L112)' | M114='=-(+M13+M15+M23+M67+M77+M92+M103+M106+M107+M108+M109+M110+M111+M112)' | N114='=-(+N13+N15+N23+N67+N77+N92+N103+N106+N107+N108+N109+N110+N111+N112)' | O114='=-(+O13+O15+O23+O67+O77+O92+O103+O106+O107+O108+O109+O110+O111+O112)' | P114='=-(+P13+P15+P23+P67+P77+P92+P103+P106+P108+P109+P111+P112)'
+C115='=SUM(D114:F114)' | D115='=+C115-C114' | F115='=SUM(G114:P114)'
+B116='#      ' | C116='=28361126-C114'
+A118=10 | B118='Allocation of Power'
+B120='Total Units (Purchased & Own Generated)' | E120='#' | F120=71617200
+B121='Basis % ' | F121='=SUM(G121:O121)' | G121='=0.05/2*0' | H121='=100-G121-L121-M121' | L121=2.049986 | M121=0.535101
+B122='Units Allocated' | F122='=SUM(G122:O122)' | G122='=+$F$120*G121/100' | H122='=+$F$120*H121/100' | K122='=+$F$120*K121/100' | L122='=+$F$120*L121/100' | M122='=+$F$120*M121/100'
+B123='Amount Allocated' | F123='=SUM(G123:O123)' | G123='=-$K$123*G121/100' | H123='=-$K$123*H121/100' | K123='=-K114' | L123='=-$K$123*L121/100' | M123='=-$K$123*M121/100'
+A125=11 | B125='Factory Overheads Allocated'
+B127='Basis Conversion Cost' | F127='=SUM(G127:O127)' | G127='=-G114' | H127='=-H114'
+B128='Amount Allocated' | F128='=SUM(G128:O128)' | G128='=-$L$128/$F$127*G127' | H128='=-$L$128/$F$127*H127' | L128='=-L114-L123'
+A130=13 | B130='Total' | C130='=+C114+C128+C123' | D130='=+D114+D128+D123' | E130='=+E114+E128+E123' | F130='=+F114+F128+F123' | G130='=+G114+G128+G123' | H130='=+H114+H128+H123' | I130='=+I114+I128+I123' | J130='=+J114+J128+J123' | K130='=+K114+K128+K123' | L130='=+L114+L128+L123' | M130='=+M114+M128+M123' | N130='=+N114+N128+N123' | O130='=+O114+O128+O123'
+C131='=SUM(D130:F130)' | F131='=SUM(G130:P130)'
+C132='=C130-C131' | F132='=F130-F131'
+===== SHEET 'Costing' dims=A1:Y68 state=visible
+A1='KOTHI STEEL LIMITED, GODHRA' | E1='2017-18'
+A2='Statement Showing Product Wise Cost of Sales, Sales Realisation and margin'
+A3='A'
+A4='Sr. No.' | B4='Product Name' | C4='UOM' | D4='CETA Heading' | E4='Net RM Consumed' | G4='Production ' | H4='Salaries & Wages' | I4='Power' | J4='Stores & Spares' | K4=' Direct Exps.' | L4='Repairs & Maintenance' | M4='Depreciation' | N4='Factory Overheads' | O4='Credit for Recoveries' | P4='Total Cost Of Production'
+B5='(Godhra Plant 1 to 5)' | E5='Qty' | F5='Amt (Rs.)' | G5='Qty' | H5='Amt (Rs.)' | I5='Amt (Rs.)' | J5='Amt (Rs.)' | K5='Amt (Rs.)' | L5='Amt (Rs.)' | M5='Amt (Rs.)' | N5='Amt (Rs.)' | O5='Amt (Rs.)' | P5='Amt (Rs.)'
+A7=1 | B7='M.S.Ingots' | C7='MT' | D7='7206 10 90' | E7='=Qty.!O24' | F7='=Qty.!D73-Qty.!D49' | G7='=Qty.!D34' | H7='=$H$13/$G$13*G7' | I7='=$I$13/$G$13*G7' | J7='=$J$13/$G$13*G7' | K7='=$K$13/$G$13*G7' | L7='=$L$13/$G$13*G7' | M7='=$M$13/$G$13*G7' | N7='=(F7+H7+I7+J7+K7+L7+M7)/($F$13+$H$13+$I$13+$J$13+$K$13+$L$13+$M$13)*$N$13' | O7='=-Qty.!D47' | P7='=SUM(H7:O7)+F7'
+A8=2 | B8='Casting' | C8='MT' | D8='7325 99 99' | E8='=Qty.!P24' | F8='=Qty.!E73' | G8='=Qty.!E34' | H8='=$H$13/$G$13*G8' | I8='=$I$13/$G$13*G8' | J8='=$J$13/$G$13*G8' | K8='=$K$13/$G$13*G8' | L8='=$L$13/$G$13*G8' | M8='=$M$13/$G$13*G8' | N8='=(F8+H8+I8+J8+K8+L8+M8)/($F$13+$H$13+$I$13+$J$13+$K$13+$L$13+$M$13)*$N$13' | O8='=-Qty.!E47' | P8='=SUM(H8:O8)+F8'
+A9=3 | B9='C.I.Mould' | C9='MT' | D9='8454 20 20' | E9='=Qty.!Q24' | F9='=Qty.!F73' | G9='=Qty.!F34' | H9='=$H$13/$G$13*G9' | I9='=$I$13/$G$13*G9' | J9='=$J$13/$G$13*G9' | K9='=$K$13/$G$13*G9' | L9='=$L$13/$G$13*G9' | M9='=$M$13/$G$13*G9' | N9='=(F9+H9+I9+J9+K9+L9+M9)/($F$13+$H$13+$I$13+$J$13+$K$13+$L$13+$M$13)*$N$13' | O9='=-Qty.!F47' | P9='=SUM(H9:O9)+F9'
+A10=4 | B10='Billets ' | C10='MT' | D10='7207 19 20' | E10='=Qty.!R24' | F10='=Qty.!H73' | G10='=Qty.!H34' | H10='=$H$13/$G$13*G10' | I10='=$I$13/$G$13*G10' | J10='=$J$13/$G$13*G10' | K10='=$K$13/$G$13*G10' | L10='=$L$13/$G$13*G10' | M10='=$M$13/$G$13*G10' | N10='=(F10+H10+I10+J10+K10+L10+M10)/($F$13+$H$13+$I$13+$J$13+$K$13+$L$13+$M$13)*$N$13' | O10='=-Qty.!I47' | P10='=SUM(H10:O10)+F10' | Q10='=+P10/G10'
+B12='Sub Total' | E12='=SUM(E7:E10)' | F12='=SUM(F7:F10)' | G12='=SUM(G7:G10)' | H12='=SUM(H7:H10)' | I12='=SUM(I7:I10)' | J12='=SUM(J7:J10)' | K12='=SUM(K7:K10)' | L12='=SUM(L7:L10)' | M12='=SUM(M7:M10)' | N12='=SUM(N7:N11)' | O12='=SUM(O7:O11)' | P12='=SUM(P7:P11)'
+B13='As Per Control & Qty' | F13='=Qty.!D73-Qty.!D49+Qty.!E73+Qty.!F73+Qty.!H73' | G13='=Qty.!C34' | H13='=Control!H23+Control!H28' | I13='=-Control!H123' | J13='=Control!H25' | L13='=Control!H33' | M13='=Control!H92' | N13='=-Control!H128' | O13='=-SUM(Qty.!D47:F47)-Qty.!I47'
+A15=5 | B15='CTD Bars' | C15='MT' | D15='7214 99 90' | E15='=Qty.!V24' | F15='=Qty.!G73' | G15='=Qty.!G34' | H15='=Control!G23' | I15='=-Control!G123' | J15='=Control!G25' | K15='=Control!G28' | L15='=Control!G33' | M15='=Control!G92' | N15='=-Control!G128' | O15='=-Qty.!H47' | P15='=SUM(H15:O15)+F15'
+A17=6 | B17='Billets (Awakhal Plant)' | C17='MT' | D17='7207 19 20' | E17='=Qty.!S24' | F17='=Qty.!I73' | G17='=Qty.!I34' | H17='=Control!I23' | I17='=Control!I26' | J17='=Control!I25' | K17='=Control!I60' | L17='=Control!I33' | M17='=Control!I92' | N17='=Control!I58' | O17='=Qty.!J47' | P17='=SUM(H17:O17)+F17' | Q17='=+P17/G17'
+A19=7 | B19='Billets (Mamsa Plant)' | C19='MT' | D19='7207 19 20' | E19='=Qty.!T24' | F19='=Qty.!J73' | G19='=Qty.!J34' | H19='=((Control!$J$23)/($G$19+$G$21))*G19' | I19='=((Control!$J$26)/($G$19+$G$21))*G19' | J19='=((Control!$J$25)/($G$19+$G$21))*G19' | K19='=((Control!$J$61)/($G$19+$G$21))*G19' | L19=0 | M19=0 | N19='=((Control!$J$58)/($G$19+$G$21))*G19' | O19=0 | P19='=SUM(H19:O19)+F19' | Q19='=+P19/G19'
+A21=8 | B21='TMT Bars (Mamsa Plant)' | C21='MT' | D21='7214 20 90' | E21='=Qty.!U24' | F21='=Qty.!K73' | G21='=Qty.!K34' | H21='=((Control!$J$23)/($G$19+$G$21))*G21' | I21='=((Control!$J$26)/($G$19+$G$21))*G21' | J21='=((Control!$J$25)/($G$19+$G$21))*G21' | K21='=((Control!$J$61)/($G$19+$G$21))*G21' | L21=0 | M21=0 | N21='=((Control!$J$58)/($G$19+$G$21))*G21' | O21=0 | P21='=SUM(H21:O21)+F21' | Q21='=+P21/G21'
+B23='Grand Total' | E23='=E12+E15+E17+E19+E21' | F23='=F12+F15+F17+F19+F21' | G23='=G12+G15+G17+G19+G21' | H23='=H12+H15+H17+H19+H21' | I23='=I12+I15+I17+I19+I21' | J23='=J12+J15+J17+J19+J21' | K23='=K12+K15+K17+K19+K21' | L23='=L12+L15+L17+L19+L21' | M23='=M12+M15+M17+M19+M21' | N23='=N12+N15+N17+N19+N21' | O23='=O12+O15+O17+O19+O21' | P23='=P12+P15+P17+P19+P21'
+B24='As Per Control & Qty' | E24='=SUM(Qty.!O24:V24)' | F24='=Control!C13+Control!C102+Control!C76-Qty.!D49' | G24='=SUM(Qty.!D34:K34)' | H24='=SUM(Control!G23:J23)++Control!H28' | I24='=-SUM(Control!G123:I123)+Control!I26+Control!J26' | J24='=SUM(Control!G25:J25)' | K24='=+Control!I60+Control!J61' | L24='=SUM(Control!G33:I33)' | M24='=SUM(Control!G92:I92)' | N24='=-SUM(Control!G128:I128)+Control!I58+Control!J58' | O24='=-SUM(Qty.!D47:F47)-Qty.!H47-Qty.!I47-Qty.!J47' | P24='=-SUM(Control!G130:H130)+Control!E13+Control!E76+Control!E102+Control!I13+Control!I76+Control!I102+Control!I23+Control!I67-SUM(Qty.!D47:F47)-Qty.!H47-Qty.!I47-Qty.!J47-Qty.!D49+Control!J26+Control!J25+Control!J23+Control!J13+Control!J58+Control!J61'
+B25='Check to be Zero' | E25='=E23-E24' | F25='=F23-F24' | G25='=G23-G24' | H25='=H23-H24' | I25='=I23-I24' | J25='=J23-J24' | K25='=K23-K24' | L25='=L23-L24' | M25='=M23-M24' | N25='=N23-N24' | O25='=O23-O24' | P25='=P23-P24'
+A27='B'
+A28='Sr. No.' | B28='Product Name' | C28='UOM' | D28='CETA Heading' | E28='Total Cost Of Production' | G28='Opening Stock' | I28='Closing Stock' | K28='Total Cost of Goods Sold' | M28='Admin. O/hs' | N28='Selling & Distribution O/hs' | O28='Finance O/hs' | P28='Cost Of Sales' | R28='Net Sales realisation ' | S28='Margin As Per Cost Accounts' | T28='Cost of Sales' | U28='Net Sales' | V28='Margin ' | W28='Cost of Sales' | X28='Net Sales' | Y28='Margin '
+B29='(Godhra Plant)' | E29='Qty' | F29='Amt (Rs.)' | G29='Qty' | H29='Amt (Rs.)' | I29='Qty' | J29='Amt (Rs.)' | K29='Qty' | L29='Amt (Rs.)' | M29='Amt (Rs.)' | N29='Amt (Rs.)' | O29='Amt (Rs.)' | P29='Qty' | Q29='Amt (Rs.)' | R29='Amt (Rs.)' | S29='Amt (Rs.)' | T29='Per Unit (Rs.)' | W29='Per Unit (Rs.)'
+A31=1 | B31='M.S.Ingots' | C31='MT' | D31='=D7' | E31='=G7' | F31='=P7' | G31='=Qty.!D36' | H31=0 | I31='=-Qty.!D38' | J31=0 | K31='=E31+G31-I31' | L31='=F31+H31-J31' | M31='=$M$47/$L$46*L31' | N31='=($N$47)/$R$47*R31' | O31='=$O$47/SUM($L$46:$N$46)*SUM(L31:N31)' | P31='=K31' | Q31='=L31+M31+N31+O31' | R31='=-Control!C95-Control!C69' | S31='=R31-Q31'
+A32=2 | B32='Casting' | C32='MT' | D32='=D8' | E32='=G8' | F32='=P8' | G32='=Qty.!E36' | H32=0 | I32='=-Qty.!E38' | J32='=(F32+H32)/(E32+G32)*I32' | K32='=E32+G32-I32' | L32='=F32+H32-J32' | M32='=$M$47/$L$46*L32' | N32='=($N$47)/$R$47*R32' | O32='=$O$47/SUM($L$46:$N$46)*SUM(L32:N32)' | P32='=K32' | Q32='=L32+M32+N32+O32' | R32='=-Control!C96-Control!C70' | S32='=R32-Q32' | T32='=Q32/P32' | U32='=R32/P32' | V32='=S32/P32' | W32=41962.70455406209 | X32=49766.820586820584 | Y32=7804.116032758495
+A33=3 | B33='C.I.Mould' | C33='MT' | D33='=D9' | E33='=G9' | F33='=P9' | G33='=Qty.!F36' | H33=18903.953460589393 | I33='=-Qty.!F38' | J33='=(F33+H33)/(E33+G33)*I33' | K33='=E33+G33-I33' | L33='=F33+H33-J33' | M33='=$M$47/$L$46*L33' | N33='=($N$47)/$R$47*R33' | O33='=$O$47/SUM($L$46:$N$46)*SUM(L33:N33)' | P33='=K33' | Q33='=L33+M33+N33+O33' | R33='=-Control!C97-Control!C71' | S33='=R33-Q33' | W33=32266.988033059293 | X33=32999.99999999999 | Y33=733.0119669407014
+A34=4 | B34='Billets ' | C34='MT' | D34='=D10' | E34='=G10' | F34='=P10' | G34='=Qty.!H36' | H34=4169246.239191284 | I34='=-Qty.!H38' | J34='=(F34+H34)/(E34+G34)*I34+1890000' | K34='=E34+G34-I34' | L34='=F34+H34-J34' | M34='=$M$47/$L$46*L34' | N34='=($N$47)/$R$47*R34' | O34='=$O$47/SUM($L$46:$N$46)*SUM(L34:N34)' | P34='=K34' | Q34='=L34+M34+N34+O34' | R34='=-Control!E99-Control!E74' | S34='=R34-Q34' | T34='=Q34/P34' | U34='=R34/P34' | V34='=S34/P34' | W34=24464.576686890006 | X34=24063.345908069783 | Y34=-401.2307788202228
+B36='Sub Total' | E36='=SUM(E31:E34)' | F36='=SUM(F31:F34)' | G36='=SUM(G31:G34)' | H36='=SUM(H31:H34)' | I36='=SUM(I31:I34)' | J36='=SUM(J31:J34)' | K36='=SUM(K31:K34)' | L36='=SUM(L31:L34)' | M36='=SUM(M31:M34)' | N36='=SUM(N31:N34)' | O36='=SUM(O31:O34)' | P36='=SUM(P31:P34)' | Q36='=SUM(Q31:Q34)' | R36='=SUM(R31:R34)' | S36='=SUM(S31:S34)'
+A38=5 | B38='CTD Bars' | C38='MT' | D38='=D15' | E38='=G15' | F38='=P15' | G38='=Qty.!G36' | H38=323815.76565199206 | I38='=-Qty.!G38' | J38='=(F38+H38)/(E38+G38)*I38' | K38='=E38+G38-I38' | L38='=F38+H38-J38' | M38='=$M$47/$L$46*L38' | N38='=($N$47-$N$49)/$R$47*R38' | O38='=$O$47/SUM($L$46:$N$46)*SUM(L38:N38)' | P38='=K38' | Q38='=L38+M38+N38+O38' | R38='=-Control!C98-Control!C72' | S38='=R38-Q38'
+A40=6 | B40='Billets (Awakhal Plant)' | C40='MT' | D40='=D17' | E40='=G17' | F40='=P17' | G40='=Qty.!I36' | H40=845399.1920344731 | I40='=-Qty.!I38' | J40='=(F40+H40)/(E40+G40)*I40+850000' | K40='=E40+G40-I40' | L40='=F40+H40-J40' | M40='=$M$47/$L$46*L40' | N40='=($N$47)/$R$47*R40' | O40='=$O$47/SUM($L$46:$N$46)*SUM(L40:N40)' | P40='=K40' | Q40='=L40+M40+N40+O40' | R40='=-Control!I99-Control!I74' | S40='=R40-Q40' | T40='=Q40/P40' | U40='=R40/P40' | V40='=S40/P40' | W40=23162.510561265884 | X40=25646.30095094091 | Y40=2483.790389675025
+A42=7 | B42='=B19' | C42='MT' | D42='=D19' | E42='=G19' | F42='=P19' | G42='=Qty.!J36' | H42=1771649.0074212737 | I42='=-Qty.!J38' | J42='=(F42+H42)/(E42+G42)*I42+200000' | K42='=E42+G42-I42' | L42='=F42+H42-J42' | M42='=$M$47/$L$46*L42' | N42='=($N$47)/$R$47*R42' | O42='=$O$47/SUM($L$46:$N$46)*SUM(L42:N42)' | P42='=K42' | Q42='=L42+M42+N42+O42' | R42='=-Control!J99-Control!J74' | S42='=R42-Q42' | T42='=Q42/P42' | U42='=R42/P42' | V42='=S42/P42' | W42=27014.098175032024 | X42=27604.77741449478 | Y42=590.6792394627585
+A44=8 | B44='=B21' | C44='MT' | D44='=D21' | E44='=G21' | F44='=P21' | G44='=Qty.!K36' | H44=4787494.076617977 | I44='=-Qty.!K38' | J44='=(F44+H44)/(E44+G44)*I44+(3580*1402.05)' | K44='=E44+G44-I44' | L44='=F44+H44-J44' | M44='=$M$47/$L$46*L44' | N44='=($N$47)/$R$47*R44' | O44='=$O$47/SUM($L$46:$N$46)*SUM(L44:N44)' | P44='=K44' | Q44='=L44+M44+N44+O44' | R44='=-Control!J100-Control!J75' | S44='=R44-Q44' | T44='=Q44/P44' | U44='=R44/P44' | V44='=S44/P44' | W44=27591.051812825823 | X44=30598.67102490215 | Y44=3007.619212076329
+B46='Grand Total' | E46='=E36+E38+E40+E42+E44' | F46='=F36+F38+F40+F42+F44' | G46='=G36+G38+G40+G42+G44' | H46='=H36+H38+H40+H42+H44' | I46='=I36+I38+I40+I42+I44' | J46='=J36+J38+J40+J42+J44' | K46='=K36+K38+K40+K42+K44' | L46='=L36+L38+L40+L42+L44' | M46='=M36+M38+M40+M42+M44' | N46='=N36+N38+N40+N42+N44' | O46='=O36+O38+O40+O42+O44' | P46='=P36+P38+P40+P42+P44' | Q46='=Q36+Q38+Q40+Q42+Q44' | R46='=R36+R38+R40+R42+R44' | S46='=S36+S38+S40+S42+S44'
+B47='As Per Control & Qty' | E47='=Qty.!C34+Qty.!G34+Qty.!I34+Qty.!J34+Qty.!K34' | F47='=P23' | G47='=Qty.!C36+Qty.!G36+Qty.!I36+Qty.!J36+Qty.!K36' | H47=11916508.23437759 | I47='=-Qty.!C38-Qty.!G38-Qty.!I38-Qty.!J38-Qty.!K38' | K47='=E47+G47-I47' | M47='=-Control!M130' | N47='=-Control!N130' | O47='=-Control!O130' | R47='=-Control!C103-Control!C77+Control!C102+Control!C76+Control!D101'
+B48='Check to be Zero' | E48='=E46-E47' | G48='=G46-G47' | H48='=H46-H47' | I48='=I46-I47' | K48='=K46-K47' | M48='=M46-M47' | N48='=N46-N47' | O48='=O46-O47' | R48='=R46-R47'
+B49='As per Tax Audit Report' | E49='=105725' | G49='=468' | I49=1893 | J49='=Reco!E44' | K49='=104300'
+B50='Check to be zero' | E50='=E49-E46' | G50='=G49-G46' | I50='=I49-I46' | K50='=K49-K46'
+A51='C' | B51='Utilities Working' | J51='=J33/I33'
+B52='Product Name' | C52='UOM' | D52='Units' | E52='Rate' | F52='Amt' | J52='=J34/I34'
+A53=1 | B53='M.S.Ingots' | C53='KWhr' | F53='=I7' | J53='=J38/I38'
+A54=2 | B54='Casting' | C54='KWhr' | D54='=F54/E54' | E54=5.04 | F54='=I8' | J54='=J40/I40'
+A55=3 | B55='C.I.Mould' | C55='KWhr' | D55='=F55/E55' | E55=5.04 | F55='=I9' | J55='=J42/I42'
+A56=4 | B56='Billets (Godhra Plant)' | C56='KWhr' | D56='=F56/E56+1' | E56=5.04 | F56='=I10' | J56='=J44/I44'
+A57=5 | B57='CTD Bars' | C57='KWhr' | F57='=I15'
+A58=6 | B58='Billets (Awakhal Plant)' | C58='KWhr' | D58='=10195050' | E58='=F58/D58' | F58='=I17'
+A59=7 | B59='=B42' | C59='KWhr' | D59='=F59/E59' | E59='=(4.7+7.76)/2' | F59='=I19'
+A60=8 | B60='=B44' | C60='KWhr' | D60='=F60/E60' | E60='=(4.7+7.76)/2' | F60='=I21'
+B61='Total' | D61='=SUM(D53:D60)' | E61='=F61/D61' | F61='=SUM(F53:F60)'
+F62='=I23'
+F63='=F61-F62'
+A64='D' | B64='Increase/Decrease in Stock Valuation Working (+/-)'
+B65='As per' | D65='Opening' | E65='Closing' | F65='Difference'
+B66='Finance'
+B67='Costing'
+B68='As per Finance (+/-)'
+===== SHEET 'Reco' dims=B2:F104 state=visible
+C2='=+Control!B1'
+C4='Statement showing Reconciliation of Profit / Loss between '
+C5='Cost and Financial Accounts for the year :- 2016-17'
+B7='Sr.' | C7='Particulars' | D7='Amount' | E7='Amount'
+B8='No.' | D8='(Rs.)' | E8='(Rs.)'
+B10=1 | C10='Profit / Loss ( + / -) as per Cost Accounts'
+C12='- Ingots and Castings' | D12='=Costing!S31'
+C13='- Castings' | D13='=Costing!S32'
+C14='- CTD Bars' | D14='=Costing!S38'
+C15='- C.I.Mould' | D15='=Costing!S33'
+C16='- Billets (Godhra Plant)' | D16='=Costing!S34'
+C17='- Billets (Awakhal plant)' | D17='=Costing!S40'
+C18='- Billets (Mamsa Plant)' | D18='=Costing!S42'
+C19='- TMT Bars (Mamsa Plant)' | D19='=Costing!S44' | E19='=SUM(D12:D19)'
+B21=2 | C21='Add : Incomes of Finacial Account'
+C22='         not included in Cost Accounts'
+C24='- VAT Refund' | D24='=-Control!D107'
+C25='- Amt Written back' | D25='=-Control!D108'
+C26='- Other Scrap Sales (P & M)' | D26='=-Control!D101'
+C27='- Profit on Sale of Vehicles/Assets' | D27='=-Control!D109'
+C28='- Misc. Income' | D28='=-Control!D111' | E28='=SUM(D24:D28)'
+B30=2 | C30='Add / Less : Expenses / Income of Finacial Account'
+C31='not included in Cost Accounts'
+C33='- Donations & Gifts' | D33='=-Control!D29'
+C34='- Loss of Sale of Vehicles' | D34='=-Control!D43'
+C35='- Income Tax Exps.' | D35='=-Control!D56'
+C36='- Interest on Excise Duty & Income Tax' | D36='=-Control!D57'
+C37='- Depreciation on Rolling Mill (Closed Unit)' | D37='=-Control!D91'
+C38='- Penalty ' | D38='=-Control!D50' | E38='=SUM(D33:D38)'
+B40=3 | C40='Stock Valuation Difference'
+C42='- As per Costing ' | D42='=+F78'
+C43='- As per Accounts ' | D43='=+F54'
+C44='Net Increase / Decrease ( + / -) ' | D44='=+D43-D42' | E44='=+D44'
+B47=4 | C47='Profit / Loss ( + / -) as per Finacial Accounts' | E47='=SUM(E10:E46)'
+C49='Check' | E49='=+Control!C114' | F49='=+E49-E47'
+C51='Stock valuation Difference (Increase/Decrease) (+/-)' | E51='2017-18'
+B54='A' | C54='As per Financial Accounts' | F54='=-Control!D112'
+B56='B' | C56='As per Costing' | D56='Opening' | E56='Closing'
+B58=1 | C58='Ingots ' | D58='=Costing!H31' | E58='=Costing!J31' | F58='=+E58-D58'
+B60=2 | C60='Castings' | D60='=Costing!H32' | E60='=Costing!J32' | F60='=+E60-D60'
+B62=3 | C62='CTD Bars' | D62='=Costing!H38' | E62='=Costing!J38' | F62='=+E62-D62'
+B64=4 | C64='C.I.Mould' | D64='=Costing!H33' | E64='=Costing!J33' | F64='=+E64-D64'
+B66=5 | C66='Runners & Risers - Ingots' | D66='=+Qty.!D45' | E66='=+Qty.!D51' | F66='=+E66-D66'
+B68=6 | C68='Runners & Risers - CTD Bars' | D68='=+Qty.!H45' | E68='=+Qty.!H51' | F68='=+E68-D68'
+B70=7 | C70='Billets (Godhra Plant)' | D70='=Costing!H34' | E70='=Costing!J34' | F70='=+E70-D70'
+B72=8 | C72='Billets (Awakhal Plant)' | D72='=Costing!H40' | E72='=Costing!J40' | F72='=+E72-D72'
+B74=9 | C74='Billets (Mamsa Plant)' | D74='=Costing!H42' | E74='=Costing!J42' | F74='=+E74-D74'
+B76=10 | C76='TMT Bars (Mamsa Plant)' | D76='=Costing!H44' | E76='=Costing!J44' | F76='=+E76-D76'
+C78='Net Increase/Decresae As per Costing' | F78='=SUM(F58:F76)'
+B80='C' | C80='Net Difference between both the records' | F80='=+F78-F54'
+C84='Total of stock valuation' | D84='=SUM(D57:D76)' | E84='=SUM(E57:E76)' | F84='=D84-E84'
+D85=12037888.23437759
+D86='=D84-D85'
+===== SHEET 'Proforma-A' dims=B1:G29 state=visible
+C2='=+Control!B1' | F2='PROFORMA - A'
+B4='Statement showing Cost of Production of internally manufactured materials'
+B6='e.g. sponge irons, ferro alloy etc as detailed below used in manufacture'
+B8='of the Ingots and Castings products for the year: 2016-17'
+C18='N  O  T    A  P  P  L  I  C  A  B  L  E'
+===== SHEET 'B&C Ingots' dims=B1:L127 state=visible
+C2='Name of the Company' | D2='KOTHI STEEL LIMITED'
+C4='Address of the Company :' | D4='Vejalpur Road, '
+D5='Village : Chikhodra,'
+D6='Tal. Godhra - 389 001'
+D8='PROFORMA - B' | F8='Page - 1'
+C10='Name of the Product :' | D10='MS Ingots'
+C12='Statement Showing Cost of Production and  Cost of Sales for the year :- 2016-17'
+B14='A' | C14='QUANTITATIVE DETAILS'
+B16='Sr.' | C16='Particulars' | D16='Unit' | E16='This' | F16='Previous'
+B17='No.' | E17='Year' | F17='Year '
+B19=1 | C19='Installed Capacity' | D19='MT' | E19=0 | F19=66000
+B21=2 | C21='Capacity enhanced during the year' | D21='=+D19' | E21=0 | F21=0
+C22='by leasing arrangements'
+B24=3 | C24='Actual Production' | D24='=+D21' | E24='=Costing!G7' | F24=8976.96
+B26=4 | C26='Production as % of Installed Capacity' | D26='%' | E26=0 | F26=13.601454545454544
+B28=5 | C28='Captive Consumption' | D28='=+D24' | E28=0 | F28=0
+B30=6 | C30='Quantity Sold / Transfer' | D30='=+D28' | E30='=Costing!K31' | F30=9190.4
+B32=7 | C32='Closing Stocks' | D32='=+D30' | E32='=Costing!I31' | F32=0
+B34=8 | C34='Opening Stocks' | D34='=+D32' | E34='=+E30+E32-E24' | F34=213.4400000000005
+C35='Check' | E35='=Costing!G31'
+B37='B' | C37='COST INFORMATION' | D37='=+D10' | G37='PROFORMA - B ' | I37='Page - 2'
+B39='Sr.' | C39='Particulars' | D39='Unit' | E39='Qty' | F39='Rate' | G39='Amount' | H39='Cost per MT'
+B40='No.' | H40='This Year' | I40='Pre. Year'
+B42=1 | C42='Cost of Materials'
+C43=' - Purchased Scrap' | D43='=+D34' | E43='=Qty.!O18' | F43=0 | G43='=Qty.!D73' | H43=0 | I43=20651.479790068795
+C44=' - Own Scrap' | D44='=+D43' | E44='=Qty.!N21' | F44=0 | G44='=-Qty.!D49' | H44=0 | I44=524.3086189534097
+B46=2 | C46='Process Chemical Consumed' | G46=0 | H46=0 | I46=0
+B48=3 | C48='Utilities'
+C49='- Power       ( In Lacs Units )' | D49='Kwhrs' | E49='=Costing!D53' | F49='=4.832901704' | G49='=Costing!I7' | H49='=+G49/$E$88' | I49=4872.9571511013155
+C50='- Fuel' | G50=0 | H50='=+G50/$E$88' | I50=0
+C51='- Gas' | G51=0 | H51='=+G51/$E$88' | I51=0
+B53=4 | C53='Salaries, Wages and Labour Charges' | G53='=Costing!H7+Costing!K7' | H53='=+G53/$E$88' | I53=76.57878075557271
+B55=5 | C55='Consumable Stores & Spares' | G55='=Costing!J7' | H55='=+G55/$E$88' | I55=697.2231787094229
+B57=6 | C57='Depreciation' | G57='=Costing!M7' | H57='=+G57/$E$88' | I57=358.86620591852864
+B59=7 | C59='Lease Rent' | G59=0 | H59='=+G59/$E$88' | I59=0
+B61=8 | C61='Repairs and Maintenance' | G61='=Costing!L7' | H61='=+G61/$E$88' | I61=14.906283975914198
+B63=9 | C63='Other Works Overheads' | G63='=Costing!N7' | H63='=+G63/$E$88' | I63=357.1454403386016
+B65=10 | C65='Sub Total ( 2 to 9)' | G65='=SUM(G46:G64)' | H65='=SUM(H46:H64)' | I65=6377.677040799355
+B67=11 | C67='Royalty' | G67=0 | H67='=+G67/$E$88' | I67=0
+B69=12 | C69='Tech.Assistance / Foreign Knowhow Fee' | G69=0 | H69='=+G69/$E$88' | I69=0
+B71=13 | C71='Research & Development Charges' | G71=0 | H71='=+G71/$E$88' | I71=0
+B73=14 | C73='Quality Control Expenses' | G73=0 | H73='=+G73/$E$88' | I73=0
+B75=15 | C75='Administrative Overheads' | G75=0 | H75='=+G75/$E$88' | I75=0
+B77=16 | C77='Sub Total ( 1 + 10 to 15)' | G77='=SUM(G65:G76)+G43+G44' | H77='=SUM(H65:H76)+H43+H44' | I77=27553.46544982156
+B79=17 | C79='Adjustment for variences' | G79=0 | H79='=+G79/$E$88' | I79=0
+B81=18 | C81='Add :  Opening Stock Work in Process' | G81=0 | H81='=+G81/$E$88' | I81=0
+C82='Less : Closing Stock Work in Process' | G82=0 | H82='=+G82/$E$88' | I82=0
+B84=19 | C84='Less : Credits for recoveries/ Deffectives' | D84='=+D88' | E84='=Qty.!O22' | F84='=+G84/E84' | G84='=Costing!O7' | H84='=+G84/$E$88' | I84=-72.32573028211885
+B86=20 | C86='Packing Cost' | G86=0 | H86='=+G86/$E$88' | I86=0
+B88=21 | C88='Cost of Production ' | D88='MT' | E88='=+E24' | F88='=+G88/E88' | G88='=SUM(G77:G87)' | H88='=SUM(H77:H87)' | I88=27481.139719539442
+B90=22 | C90='Finished Goods Purchases' | D90='=+D88' | G90=0
+B92=23 | C92='Add :  Opening Stock Finished Goods #' | D92='=+D90' | E92=213.44 | F92='=+G92/E92' | G92='=Costing!H31'
+C93='Less : Closing Stock Finished Goods' | D93='=+D92' | E93='=+E32' | F93=0 | G93='=+(G88+G92)/(E88+E92)*E93' | H93='=+H95-H88' | I93=74.65419138641664
+B95=24 | C95='Total Cost of Sales ' | D95='=+D93' | E95='=+E88+E90+E92-E93' | F95='=+G95/E95' | G95='=+G88+G90+G92-G93' | H95='=+F95' | I95=27555.79391092586
+C97='=D2'
+C99='Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2016-17' | H99='PROFORMA - C'
+C102='=C10' | D102='=+D10'
+B104='Sr.' | C104='Particulars' | D104='Unit' | E104='Qty' | F104='Rate' | G104='Amount' | H104='Cost per MT'
+B105='No.' | H105='This Year' | I105='Pre. Year'
+B107=1 | C107='Cost of Sales' | D107='=+D90' | E107='=+E95' | F107='=+F95' | G107='=+G95' | H107='=+H95' | I107=27555.79391092586
+B109=2 | C109='Adjustments for Branch Stocks' | G109=0 | H109=0 | I109=0
+B111=3 | C111='Bonus' | G111=0 | H111='=+G111/$E$121' | I111=0
+B113=4 | C113='Admn Overheads' | G113='=Costing!M31' | H113='=+G113/$E$121' | I113=93.82813775098315
+B115=5 | C115='Financial Overheads' | G115='=Costing!O31' | H115='=+G115/$E$121' | I115=522.5470202159582
+B117=6 | C117='Selling Overheads' | G117='=Costing!N31' | H117='=+G117/$E$121' | I117=126.68482888698738
+B119=7 | C119='Distribution Overheads' | G119=0 | H119='=+G119/$E$121' | I119=0
+B121=8 | C121='Total Cost of Sales' | D121='=+D107' | E121='=+E107' | F121='=+G121/E121' | G121='=SUM(G107:G120)' | H121='=SUM(H107:H120)' | I121=28298.85389777979
+B123=9 | C123='Sales Realisation' | D123='=+D121' | E123='=+E121' | F123='=+G123/E123' | G123='=Costing!R31' | H123='=+F123' | I123=27792.72893454039
+B125=10 | C125='Margin ( + / -)' | D125='=+D123' | E125='=+E123' | F125='=+G125/E125' | G125='=+G123-G121' | H125='=+H123-H121' | I125=-506.1249632393992
+E126='=Qty.!D40-E125' | G126='=Costing!S31' | H126='=Costing!V31' | I126=-506.1249632393931
+E127='=Costing!P31-E125' | G127='=G125-G126' | H127='=H125-H126'
+===== SHEET 'Castings' dims=B1:L127 state=visible
+C2='Name of the Company' | D2='KOTHI STEEL LIMITED'
+C4='Address of the Company :' | D4='Vejalpur Road, '
+D5='Village : Chikhodra,'
+D6='Tal. Godhra - 389 001'
+D8='PROFORMA - B' | F8='Page - 1'
+C10='Name of the Product :' | D10='Castings'
+C12='Statement Showing Cost of Production and  Cost of Sales for the year :- 2016-17'
+B14='A' | C14='QUANTITATIVE DETAILS'
+B16='Sr.' | C16='Particulars' | D16='Unit' | E16='This' | F16='Previous'
+B17='No.' | E17='Year' | F17='Year '
+B19=1 | C19='Installed Capacity' | D19='MT' | E19=66000 | F19=66000
+B21=2 | C21='Capacity enhanced during the year' | D21='=+D19' | E21=0 | F21=0
+C22='by leasing arrangements'
+B24=3 | C24='Actual Production' | D24='=+D21' | E24='=Costing!G8' | F24=493.74
+B26=4 | C26='Production as % of Installed Capacity' | D26='%' | E26='=+E24/(E19+E21)*100' | F26=0.7480909090909091
+B28=5 | C28='Captive Consumption' | D28='=+D24' | E28=0 | F28=0
+B30=6 | C30='Quantity Sold / Transfer' | D30='=+D28' | E30='=Costing!K32' | F30=493.74
+B32=7 | C32='Closing Stocks' | D32='=+D30' | E32='=Costing!I32' | F32=0
+B34=8 | C34='Opening Stocks' | D34='=+D32' | E34='=+E30+E32-E24' | F34=0
+C35='Check' | E35='=Costing!G32'
+B37='B' | C37='COST INFORMATION' | D37='=+D10' | G37='PROFORMA - B ' | I37='Page - 2'
+B39='Sr.' | C39='Particulars' | D39='Unit' | E39='Qty' | F39='Rate' | G39='Amount' | H39='Cost per MT'
+B40='No.' | H40='This Year' | I40='Pre. Year'
+B42=1 | C42='Cost of Materials'
+C43=' - Purchased Scrap' | D43='=+D34' | E43='=Costing!E8' | F43='=+G43/E43' | G43='=Costing!F8' | H43='=+G43/$E$88' | I43=35107.51564311695
+B46=2 | C46='Process Chemical Consumed' | G46=0 | H46='=+G46/$E$88' | I46=0
+B48=3 | C48='Utilities'
+C49='- Power       ( In Lacs Units )' | D49='Kwhrs' | E49='=Costing!D54' | F49='=4.832901704' | G49='=Costing!I8' | H49='=+G49/$E$88' | I49=4872.9571511013155
+C50='- Fuel' | G50=0 | H50='=+G50/$E$88' | I50=0
+C51='- Gas' | G51=0 | H51='=+G51/$E$88' | I51=0
+B53=4 | C53='Salaries, Wages and Labour Charges' | G53='=Costing!H8+Costing!K8' | H53='=+G53/$E$88' | I53=76.57878075557272
+B55=5 | C55='Consumable Stores & Spares' | G55='=Costing!J8' | H55='=+G55/$E$88' | I55=697.2231787094229
+B57=6 | C57='Depreciation' | G57='=Costing!M8' | H57='=+G57/$E$88' | I57=358.86620591852864
+B59=7 | C59='Lease Rent' | G59=0 | H59='=+G59/$E$88' | I59=0
+B61=8 | C61='Repairs and Maintenance' | G61='=Costing!L8' | H61='=+G61/$E$88' | I61=14.906283975914198
+B63=9 | C63='Other Works Overheads' | G63='=Costing!N8' | H63='=+G63/$E$88' | I63=540.0986066479816
+B65=10 | C65='Sub Total ( 2 to 9)' | G65='=SUM(G46:G64)' | H65='=SUM(H46:H64)' | I65=6560.630207108736
+B67=11 | C67='Royalty' | G67=0 | H67='=+G67/$E$88' | I67=0
+B69=12 | C69='Tech.Assistance / Foreign Knowhow Fee' | G69=0 | H69='=+G69/$E$88' | I69=0
+B71=13 | C71='Research & Development Charges' | G71=0 | H71='=+G71/$E$88' | I71=0
+B73=14 | C73='Quality Control Expenses' | G73=0 | H73='=+G73/$E$88' | I73=0
+B75=15 | C75='Administrative Overheads' | G75='=0' | H75='=+G75/$E$88' | I75=0
+B77=16 | C77='Sub Total ( 1 + 10 to 15)' | G77='=SUM(G65:G76)+G43+G44' | H77='=SUM(H65:H76)+H43+H44' | I77=41668.14585022569
+B79=17 | C79='Adjustment for variences' | G79=0 | H79='=+G79/$E$88' | I79=0
+B81=18 | C81='Add :  Opening Stock Work in Process' | G81=0 | H81='=+G81/$E$88' | I81=0
+C82='Less : Closing Stock Work in Process' | G82=0 | H82='=+G82/$E$88' | I82=0
+B84=19 | C84='Less : Credits for recoveries/ Deffectives' | D84='=+D88' | E84='=Qty.!P22' | F84='=+G84/E84' | G84='=Costing!O8' | H84='=+G84/$E$88' | I84=-72.32573028211885
+B86=20 | C86='Packing Cost' | G86=0 | H86='=+G86/$E$88' | I86=0
+B88=21 | C88='Cost of Production ' | D88='MT' | E88='=+E24' | F88='=+G88/E88' | G88='=SUM(G77:G87)' | H88='=SUM(H77:H87)' | I88=41595.820119943564
+B90=22 | C90='Finished Goods Purchases' | D90='=+D88' | G90=0
+B92=23 | C92='Add :  Opening Stock Finished Goods #' | D92='=+D90' | E92='=Costing!G32' | F92='=+G92/E92' | G92='=Costing!H32'
+C93='Less : Closing Stock Finished Goods' | D93='=+D92' | E93='=Costing!I32' | F93='=+G93/E93' | G93='=Costing!J32' | H93='=+H95-H88' | I93=0
+B95=24 | C95='Total Cost of Sales ' | D95='=+D93' | E95='=+E88+E90+E92-E93' | F95='=+G95/E95' | G95='=+G88+G90+G92-G93' | H95='=+F95' | I95=41595.820119943564
+C97='=D2'
+C99='Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2016-17' | H99='PROFORMA - C'
+C102='=C10' | D102='=+D10'
+B104='Sr.' | C104='Particulars' | D104='Unit' | E104='Qty' | F104='Rate' | G104='Amount' | H104='Cost per MT'
+B105='No.' | H105='This Year' | I105='Pre. Year'
+B107=1 | C107='Cost of Sales' | D107='=+D90' | E107='=+E95' | F107='=+F95' | G107='=+G95' | H107='=+H95' | I107=41595.820119943564
+B109=2 | C109='Adjustments for Branch Stocks' | G109=0 | H109=0 | I109=0
+B111=3 | C111='Bonus' | G111=0 | H111='=+G111/$E$121' | I111=0
+B113=4 | C113='Admn Overheads' | G113='=Costing!M32' | H113='=+G113/$E$121' | I113=141.634763008287
+B115=5 | C115='Financial Overheads' | G115='=Costing!O32' | H115='=+G115/$E$121' | I115=788.7913491941631
+B117=6 | C117='Selling Overheads' | G117='=Costing!N32' | H117='=+G117/$E$121' | I117=37.92259260087226
+B119=7 | C119='Distribution Overheads' | G119=0 | H119='=+G119/$E$121' | I119=0
+B121=8 | C121='Total Cost of Sales' | D121='=+D107' | E121='=+E107' | F121='=+G121/E121' | G121='=SUM(G107:G120)' | H121='=SUM(H107:H120)' | I121=42564.16882474689
+B123=9 | C123='Sales Realisation' | D123='=+D121' | E123='=+E121' | F123='=+G123/E123' | G123='=Costing!R32' | H123='=+F123' | I123=47938.0746951837
+B125=10 | C125='Margin ( + / -)' | D125='=+D123' | E125='=+E123' | F125='=+G125/E125' | G125='=+G123-G121' | H125='=+H123-H121' | I125=5373.905870436807
+E126='=Qty.!E40-E125' | G126='=Costing!S32' | H126='=Costing!V32' | I126=5373.90587043681
+E127='=Costing!P32-E125' | G127='=G125-G126' | H127='=H125-H126'
+===== SHEET 'C.I.Mould' dims=B2:L127 state=visible
+C2='Name of the Company' | D2='KOTHI STEEL LIMITED'
+C4='Address of the Company :' | D4='Vejalpur Road, '
+D5='Village : Chikhodra,'
+D6='Tal. Godhra - 389 001'
+D8='PROFORMA - B' | F8='Page - 1'
+C10='Name of the Product :' | D10='C.I.Mould'
+C12='Statement Showing Cost of Production and  Cost of Sales for the year :- 2016-17'
+B14='A' | C14='QUANTITATIVE DETAILS'
+B16='Sr.' | C16='Particulars' | D16='Unit' | E16='This' | F16='Previous'
+B17='No.' | E17='Year' | F17='Year '
+B19=1 | C19='Installed Capacity' | D19='MT' | E19='=50*365' | F19=18250
+B21=2 | C21='Capacity enhanced during the year' | D21='=+D19' | E21='N/A' | F21='N/A'
+C22='by leasing arrangements'
+B24=3 | C24='Actual Production' | D24='=+D21' | E24='=Costing!G9' | F24=26.555
+B26=4 | C26='Production as % of Installed Capacity' | D26='%' | E26='=+E24/E19*100' | F26=0.1455068493150685
+B28=5 | C28='Captive Consumption' | D28='=+D24' | E28=0 | F28=0
+B30=6 | C30='Quantity Sold / Transfer' | D30='=+D28' | E30='=Costing!K33' | F30=21.19
+B32=7 | C32='Closing Stocks' | D32='=+D30' | E32='=Costing!I33' | F32=17.01
+B34=8 | C34='Opening Stocks' | D34='=+D32' | E34='=+E30+E32-E24' | F34=11.645000000000003
+C35='Check' | E35='=Costing!G33'
+B37='B' | C37='COST INFORMATION' | D37='=+D10' | G37='PROFORMA - B ' | I37='Page - 2'
+B39='Sr.' | C39='Particulars' | D39='Unit' | E39='Qty' | F39='Rate' | G39='Amount' | H39='Cost per MT'
+B40='No.' | H40='This Year' | I40='Pre. Year'
+B42=1 | C42='Cost of Materials'
+C43=' - Purchased Scrap' | E43='=Costing!E9' | F43='=G43/E43' | G43='=Costing!F9' | H43='=+G43/$E$88' | I43=24781.775748082553
+C44=' - Own Scrap' | G44=0 | H44='=+G44/$E$88' | I44=0
+B46=2 | C46='Process Chemical Consumed' | G46=0 | H46='=+G46/$E$88' | I46=0
+B48=3 | C48='Utilities'
+C49='- Power        ( In Lacs Units )' | D49='Kwhrs' | E49='=Costing!D55' | F49='=4.832901704' | G49='=Costing!I9' | H49='=+G49/$E$88' | I49=4872.9571511013155
+C50='- Fuel' | G50=0 | H50='=+G50/$E$88' | I50=0
+C51='- Gas' | G51=0 | H51='=+G51/$E$88' | I51=0
+B53=4 | C53='Salaries, Wages and Labour Charges' | G53='=Costing!H9+Costing!K9' | H53='=+G53/$E$88' | I53=76.57878075557271
+B55=5 | C55='Consumable Stores & Spares' | G55='=Costing!J9' | H55='=+G55/$E$88' | I55=697.2231787094229
+B57=6 | C57='Depreciation' | G57='=Costing!M9' | H57='=+G57/$E$88' | I57=358.86620591852864
+B59=7 | C59='Lease Rent' | G59=0 | H59='=+G59/$E$88' | I59=0
+B61=8 | C61='Repairs and Maintenance' | G61='=Costing!L9' | H61='=+G61/$E$88' | I61=14.906283975914198
+B63=9 | C63='Other Works Overheads' | G63='=Costing!N9' | H63='=+G63/$E$88' | I63=404.499712373019
+B65=10 | C65='Sub Total ( 2 to 9)' | G65='=SUM(G46:G64)' | H65='=SUM(H46:H64)' | I65=6425.031312833773
+B67=11 | C67='Royalty' | G67=0 | H67='=+G67/$E$88' | I67=0
+B69=12 | C69='Tech.Assistance / Foreign Knowhow Fee' | G69=0 | H69='=+G69/$E$88' | I69=0
+B71=13 | C71='Research & Development Charges' | G71=0 | H71='=+G71/$E$88' | I71=0
+B73=14 | C73='Quality Control Expenses' | G73=0 | H73='=+G73/$E$88' | I73=0
+B75=15 | C75='Administrative Overheads' | G75=0 | H75='=+G75/$E$88' | I75=0
+B77=16 | C77='Sub Total ( 1 + 10 to 15)' | G77='=SUM(G65:G76)+G43+G44' | H77='=SUM(H65:H76)+H43+H44' | I77=31206.807060916326
+B79=17 | C79='Adjustment for variences' | G79=0 | H79='=+G79/$E$88' | I79=0
+B81=18 | C81='Add :  Opening Stock Work in Process' | G81=0 | H81='=+G81/$E$88' | I81=0
+C82='Less : Closing Stock Work in Process' | G82=0 | H82='=+G82/$E$88' | I82=0
+B84=19 | C84='Less : Credits for recoveries/ Deffectives' | E84='=Qty.!Q22' | F84='=G84/E84' | G84='=Costing!O9' | H84='=+G84/$E$88' | I84=-72.32573028211885
+B86=20 | C86='Packing Cost' | G86=0 | H86='=+G86/$E$88' | I86=0
+B88=21 | C88='Cost of Production ' | D88='MT' | E88='=+E24' | F88='=+G88/E88' | G88='=SUM(G77:G87)' | H88='=SUM(H77:H87)' | I88=31134.481330634208
+B90=22 | C90='Finished Goods Purchases' | D90='=+D88' | G90=0
+B92=23 | C92='Add :  Opening Stock Finished Goods #' | D92='=+D90' | E92='=Costing!G33' | F92='=+G92/E92' | G92='=Costing!H33'
+C93='Less : Closing Stock Finished Goods' | D93='=+D92' | E93='=Costing!I33' | F93='=+G93/E93' | G93='=+(G88+G92)/(E88+E92)*E93' | H93='=+H95-H88' | I93=1589.8276703182528
+B95=24 | C95='Total Cost of Sales ' | D95='=+D93' | E95='=+E88+E90+E92-E93' | F95='=+G95/E95' | G95='=+G88+G90+G92-G93' | H95='=+F95' | I95=32724.30900095246
+C97='=D2'
+C99='Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2016-17' | H99='PROFORMA - C'
+C102='=C10' | D102='=+D10'
+B104='Sr.' | C104='Particulars' | D104='Unit' | E104='Qty' | F104='Rate' | G104='Amount' | H104='Cost per MT'
+B105='No.' | H105='This Year' | I105='Pre. Year'
+B107=1 | C107='Cost of Sales' | D107='=+D90' | E107='=+E95' | F107='=+F95' | G107='=+G95' | H107='=+H95' | I107=32724.30900095246
+B109=2 | C109='Adjustments for Branch Stocks' | G109=0 | H109=0 | I109=0
+B111=3 | C111='Bonus' | G111=0 | H111='=+G111/$E$121' | I111=0
+B113=4 | C113='Admn Overheads' | G113='=Costing!M33' | H113='=+G113/$E$121' | I113=111.42705532899451
+B115=5 | C115='Financial Overheads' | G115='=Costing!O33' | H115='=+G115/$E$121' | I115=620.5587910967006
+B117=6 | C117='Selling Overheads' | G117='=Costing!N33' | H117='=+G117/$E$121' | I117=27.687610515653034
+B119=7 | C119='Distribution Overheads' | G119=0 | H119='=+G119/$E$121' | I119=0
+B121=8 | C121='Total Cost of Sales' | D121='=+D107' | E121='=+E107' | F121='=+G121/E121' | G121='=SUM(G107:G120)' | H121='=SUM(H107:H120)' | I121=33483.98245789381
+B123=9 | C123='Sales Realisation' | D123='=+D121' | E123='=+E121' | F123='=+G123/E123' | G123='=Costing!R33' | H123='=+F123' | I123=35000
+B125=10 | C125='Margin ( + / -)' | D125='=+D123' | E125='=+E123' | F125='=+G125/E125' | G125='=+G123-G121' | H125='=+H123-H121' | I125=1516.0175421061867
+E126='=Qty.!F40-E125' | G126='=Costing!S33' | H126='=Costing!V33' | I126=1516.0175421061924
+E127='=Costing!P33-E125' | G127='=G125-G126' | H127='=H125-H126'
+===== SHEET 'B&C CTD Bars' dims=B2:L127 state=visible
+C2='Name of the Company' | D2='KOTHI STEEL LIMITED'
+C4='Address of the Company :' | D4='Vejalpur Road, '
+D5='Village : Chikhodra,'
+D6='Tal. Godhra - 389 001'
+D8='PROFORMA - B' | F8='Page - 1'
+C10='Name of the Product :' | D10='CTD Bars'
+C12='Statement Showing Cost of Production and  Cost of Sales for the year :-2016-17'
+B14='A' | C14='QUANTITATIVE DETAILS'
+B16='Sr.' | C16='Particulars' | D16='Unit' | E16='This' | F16='Previous'
+B17='No.' | E17='Year' | F17='Year '
+B19=1 | C19='Installed Capacity (Part of The Year)' | D19='MT' | E19=0 | F19=3000
+B21=2 | C21='Capacity enhanced during the year' | D21='=+D19' | E21='N/A' | F21='N/A'
+C22='by leasing arrangements'
+B24=3 | C24='Actual Production' | D24='=+D21' | E24='=Costing!G15' | F24=17.56
+B26=4 | C26='Production as % of Installed Capacity' | D26='%' | E26=0 | F26=0.5853333333333333
+B28=5 | C28='Captive Consumption' | D28='=+D24' | E28=0 | F28=0
+B30=6 | C30='Quantity Sold / Transfer' | D30='=+D28' | E30='=Costing!K38' | F30=24.15
+B32=7 | C32='Closing Stocks' | D32='=+D30' | E32='=Costing!I38' | F32=10.28
+B34=8 | C34='Opening Stocks' | D34='=+D32' | E34='=+E30+E32-E24' | F34=16.87
+C35='Check' | E35='=Costing!G38'
+B37='B' | C37='COST INFORMATION' | D37='=+D10' | G37='PROFORMA - B ' | I37='Page - 2'
+B39='Sr.' | C39='Particulars' | D39='Unit' | E39='Qty' | F39='Rate' | G39='Amount' | H39='Cost per MT'
+B40='No.' | H40='This Year' | I40='Pre. Year'
+B42=1 | C42='Cost of Materials'
+C43=' - Purchased Scrap' | D43='=+D34' | E43='=Costing!E15' | F43='=+G43/E43' | G43='=Costing!F15' | H43='=+G43/$E$88' | I43=15488.609842551597
+C44=' - Own Scrap' | D44='=+D43' | E44='=Qty.!G21' | G44='=-Qty.!H49' | H44='=+G44/$E$88' | I44=0
+B46=2 | C46='Process Chemical Consumed' | G46=0 | H46='=+G46/$E$88' | I46=0
+B48=3 | C48='Utilities'
+C49='- Power       ( In Lacs Units )' | D49='Kwhrs' | E49='=Costing!D57' | F49='=4.832901704' | G49='=Costing!I15' | H49='=+G49/$E$88' | I49=3677.9575230513083
+C50='- Fuel' | G50=0 | H50='=+G50/$E$88' | I50=0
+C51='- Gas' | G51=0 | H51='=+G51/$E$88' | I51=0
+B53=4 | C53='Salaries, Wages and Labour Charges' | G53='=Costing!H15+Costing!K15' | H53='=+G53/$E$88' | I53=3139.9493282506623
+B55=5 | C55='Consumable Stores & Spares' | G55='=Costing!J15' | H55='=+G55/$E$88' | I55=3143.9202947038725
+B57=6 | C57='Depreciation' | G57='=Costing!M15' | H57='=+G57/$E$88' | I57=69.41420842824077
+B59=7 | C59='Lease Rent' | G59=0 | H59='=+G59/$E$88' | I59=0
+B61=8 | C61='Repairs and Maintenance' | G61='=Costing!L15' | H61='=+G61/$E$88' | I61=0
+B63=9 | C63='Other Works Overheads' | G63='=Costing!N15' | H63='=+G63/$E$88' | I63=1793.0100727848103
+B65=10 | C65='Sub Total ( 2 to 9)' | G65='=SUM(G46:G64)' | H65='=SUM(H46:H64)' | I65=11824.251427218893
+B67=11 | C67='Royalty' | G67=0 | H67='=+G67/$E$88' | I67=0
+B69=12 | C69='Tech.Assistance / Foreign Knowhow Fee' | G69=0 | H69='=+G69/$E$88' | I69=0
+B71=13 | C71='Research & Development Charges' | G71=0 | H71='=+G71/$E$88' | I71=0
+B73=14 | C73='Quality Control Expenses' | G73=0 | H73='=+G73/$E$88' | I73=0
+B75=15 | C75='Administrative Overheads' | G75='=0' | H75='=+G75/$E$88' | I75=0
+B77=16 | C77='Sub Total ( 1 + 10 to 15)' | G77='=SUM(G65:G76)+G43+G44' | H77='=SUM(H65:H76)+H43+H44' | I77=27312.86126977049
+B79=17 | C79='Adjustment for variences' | G79=0 | H79='=+G79/$E$88' | I79=0
+B81=18 | C81='Add :  Opening Stock Work in Process' | G81=0 | H81='=+G81/$E$88' | I81=0
+C82='Less : Closing Stock Work in Process' | G82=0 | H82='=+G82/$E$88' | I82=0
+B84=19 | C84='Less : Credits for recoveries/ Deffectives' | D84='=+D88' | E84='=-Qty.!G47' | F84='=IF(G84<>0,(G84/E84),0)' | G84='=Costing!O15' | H84='=+G84/$E$88' | I84=-107.63097949886189
+B86=20 | C86='Packing Cost' | G86=0 | H86='=+G86/$E$88' | I86=0
+B88=21 | C88='Cost of Production ' | D88='MT' | E88='=+E24' | F88='=+G88/E88' | G88='=SUM(G77:G87)' | H88='=SUM(H77:H87)' | I88=27205.230290271626
+B90=22 | C90='Finished Goods Purchases' | D90='=+D88' | G90=0
+B92=23 | C92='Add :  Opening Stock Finished Goods #' | D92='=+D90' | E92='=Costing!G38' | F92='=+G92/E92' | G92='=Costing!H38'
+C93='Less : Closing Stock Finished Goods' | D93='=+D92' | E93='=Costing!I38' | F93='=+G93/E93' | G93='=Costing!J38' | H93='=+H95-H88' | I93=1132.3595966043795
+B95=24 | C95='Total Cost of Sales ' | D95='=+D93' | E95='=+E88+E90+E92-E93' | F95='=+G95/E95' | G95='=+G88+G90+G92-G93' | H95='=+F95' | I95=28337.589886876005
+C97='=D2'
+C99='Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2016-17' | H99='PROFORMA - C'
+C102='=C10' | D102='=+D10'
+B104='Sr.' | C104='Particulars' | D104='Unit' | E104='Qty' | F104='Rate' | G104='Amount' | H104='Cost per MT'
+B105='No.' | H105='This Year' | I105='Pre. Year'
+B107=1 | C107='Cost of Sales' | D107='=+D90' | E107='=+E95' | F107='=+F95' | G107='=+G95' | H107='=+H95' | I107=28337.589886876005
+B109=2 | C109='Adjustments for Branch Stocks' | G109=0 | H109=0 | I109=0
+B111=3 | C111='Bonus' | G111=0 | H111='=+G111/$E$121' | I111=0
+B113=4 | C113='Admn Overheads' | G113='=Costing!M38' | H113='=+G113/$E$121' | I113=96.49017175957434
+B115=5 | C115='Financial Overheads' | G115='=Costing!O38' | H115='=+G115/$E$121' | I115=537.3724017299198
+B117=6 | C117='Selling Overheads' | G117='=Costing!N38' | H117='=+G117/$E$121' | I117=21.996197381226914
+B119=7 | C119='Distribution Overheads' | G119=0 | H119='=+G119/$E$121' | I119=0
+B121=8 | C121='Total Cost of Sales' | D121='=+D107' | E121='=+E107' | F121='=+G121/E121' | G121='=SUM(G107:G120)' | H121='=SUM(H107:H120)' | I121=28993.44865774673
+B123=9 | C123='Sales Realisation' | D123='=+D121' | E123='=+E121' | F123='=+G123/E123' | G123='=Costing!R38' | H123='=+F123' | I123=27805.465838509317
+B125=10 | C125='Margin ( + / -)' | D125='=+D123' | E125='=+E123' | F125='=+G125/E125' | G125='=+G123-G121' | H125='=+H123-H121' | I125=-1187.9828192374116
+E126='=Qty.!G40-E125' | G126='=Costing!S38'
+E127='=Costing!K38-E125' | G127='=G125-G126'
+===== SHEET 'Billets-G' dims=B2:L127 state=visible
+C2='Name of the Company' | D2='KOTHI STEEL LIMITED'
+C4='Address of the Company :' | D4='Vejalpur Road, '
+D5='Village : Chikhodra,'
+D6='Tal. Godhra - 389 001'
+D8='PROFORMA - B' | F8='Page - 1'
+C10='Name of the Product :' | D10='Billets - Godhra Plant'
+C12='Statement Showing Cost of Production and  Cost of Sales for the year :-2016-17'
+B14='A' | C14='QUANTITATIVE DETAILS'
+B16='Sr.' | C16='Particulars' | D16='Unit' | E16='This' | F16='Previous'
+B17='No.' | E17='Year' | F17='Year '
+B19=1 | C19='Installed Capacity (Part of The Year)' | D19='MT' | E19=66000 | F19=66000
+B21=2 | C21='Capacity enhanced during the year' | D21='=+D19' | E21='N/A' | F21='N/A'
+C22='by leasing arrangements'
+B24=3 | C24='Actual Production' | D24='=+D21' | E24='=Costing!G10' | F24=42133.99
+B26=4 | C26='Production as % of Installed Capacity' | D26='%' | E26='=+E24/E19*100' | F26=63.839378787878786
+B28=5 | C28='Captive Consumption' | D28='=+D24' | E28=0 | F28=0
+B30=6 | C30='Quantity Sold / Transfer' | D30='=+D28' | E30='=Costing!K34' | F30=41993.345
+B32=7 | C32='Closing Stocks' | D32='=+D30' | E32='=Costing!I34' | F32=140.645
+B34=8 | C34='Opening Stocks' | D34='=+D32' | E34='=+E30+E32-E24' | F34=0
+C35='Check' | E35='=Costing!G34'
+B37='B' | C37='COST INFORMATION' | D37='=+D10' | G37='PROFORMA - B ' | I37='Page - 2'
+B39='Sr.' | C39='Particulars' | D39='Unit' | E39='Qty' | F39='Rate' | G39='Amount' | H39='Cost per MT'
+B40='No.' | H40='This Year' | I40='Pre. Year'
+B42=1 | C42='Cost of Materials'
+C43=' - Purchased Scrap' | D43='=+D34' | E43='=Costing!E10' | F43='=+G43/E43' | G43='=Costing!F10' | H43='=+G43/$E$88' | I43=17904.832977989645
+C44=' - Own Scrap' | D44='=+D43' | E44='=Qty.!G21' | G44='=-Qty.!H49' | H44='=+G44/$E$88' | I44=0
+B46=2 | C46='Process Chemical Consumed' | G46=0 | H46='=+G46/$E$88' | I46=0
+B48=3 | C48='Utilities'
+C49='- Power       ( In Lacs Units )' | D49='Kwhrs' | E49='=Costing!D56' | F49='=4.832901704' | G49='=Costing!I10' | H49='=+G49/$E$88' | I49=4872.9571511013155
+C50='- Fuel' | G50=0 | H50='=+G50/$E$88' | I50=0
+C51='- Gas' | G51=0 | H51='=+G51/$E$88' | I51=0
+B53=4 | C53='Salaries, Wages and Labour Charges' | G53='=Costing!H10+Costing!K10' | H53='=+G53/$E$88' | I53=76.57878075557271
+B55=5 | C55='Consumable Stores & Spares' | G55='=Costing!J10' | H55='=+G55/$E$88' | I55=697.2231787094229
+B57=6 | C57='Depreciation' | G57='=Costing!M10' | H57='=+G57/$E$88' | I57=358.86620591852864
+B59=7 | C59='Lease Rent' | G59=0 | H59='=+G59/$E$88' | I59=0
+B61=8 | C61='Repairs and Maintenance' | G61='=Costing!L10' | H61='=+G61/$E$88' | I61=14.906283975914198
+B63=9 | C63='Other Works Overheads' | G63='=Costing!N10' | H63='=+G63/$E$88' | I63=314.19084878589416
+B65=10 | C65='Sub Total ( 2 to 9)' | G65='=SUM(G46:G64)' | H65='=SUM(H46:H64)' | I65=6334.7224492466485
+B67=11 | C67='Royalty' | G67=0 | H67='=+G67/$E$88' | I67=0
+B69=12 | C69='Tech.Assistance / Foreign Knowhow Fee' | G69=0 | H69='=+G69/$E$88' | I69=0
+B71=13 | C71='Research & Development Charges' | G71=0 | H71='=+G71/$E$88' | I71=0
+B73=14 | C73='Quality Control Expenses' | G73=0 | H73='=+G73/$E$88' | I73=0
+B75=15 | C75='Administrative Overheads' | G75='=0' | H75='=+G75/$E$88' | I75=0
+B77=16 | C77='Sub Total ( 1 + 10 to 15)' | G77='=SUM(G65:G76)+G43+G44' | H77='=SUM(H65:H76)+H43+H44' | I77=24239.555427236293
+B79=17 | C79='Adjustment for variences' | G79=0 | H79='=+G79/$E$88' | I79=0
+B81=18 | C81='Add :  Opening Stock Work in Process' | G81=0 | H81='=+G81/$E$88' | I81=0
+C82='Less : Closing Stock Work in Process' | G82=0 | H82='=+G82/$E$88' | I82=0
+B84=19 | C84='Less : Credits for recoveries/ Deffectives' | D84='=+D88' | E84='=Qty.!R22' | F84='=IF(G84<>0,(G84/E84),0)' | G84='=Costing!O10' | H84='=+G84/$E$88' | I84=-72.32573028211885
+B86=20 | C86='Packing Cost' | G86=0 | H86='=+G86/$E$88' | I86=0
+B88=21 | C88='Cost of Production ' | D88='MT' | E88='=+E24' | F88='=+G88/E88' | G88='=SUM(G77:G87)' | H88='=SUM(H77:H87)' | I88=24167.229696954175
+B90=22 | C90='Finished Goods Purchases' | D90='=+D88' | G90=0
+B92=23 | C92='Add :  Opening Stock Finished Goods #' | D92='=+D90' | E92='=Costing!G34' | F92='=+G92/E92' | G92='=Costing!H34'
+C93='Less : Closing Stock Finished Goods' | D93='=+D92' | E93='=Costing!I34' | F93='=+G93/E93' | G93='=Costing!J34' | H93='=+H95-H88' | I93=0
+B95=24 | C95='Total Cost of Sales ' | D95='=+D93' | E95='=+E88+E90+E92-E93' | F95='=+G95/E95' | G95='=+G88+G90+G92-G93' | H95='=+F95' | I95=24167.229696954175
+C97='=D2'
+C99='Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2016-17' | H99='PROFORMA - C'
+C102='=C10' | D102='=+D10'
+B104='Sr.' | C104='Particulars' | D104='Unit' | E104='Qty' | F104='Rate' | G104='Amount' | H104='Cost per MT'
+B105='No.' | H105='This Year' | I105='Pre. Year'
+B107=1 | C107='Cost of Sales' | D107='=+D90' | E107='=+E95' | F107='=+F95' | G107='=+G95' | H107='=+H95' | I107=24167.229696954175
+B109=2 | C109='Adjustments for Branch Stocks' | G109=0 | H109=0 | I109=0
+B111=3 | C111='Bonus' | G111=0 | H111='=+G111/$E$121' | I111=0
+B113=4 | C113='Admn Overheads' | G113='=Costing!M34' | H113='=+G113/$E$121' | I113=82.2899955049518
+B115=5 | C115='Financial Overheads' | G115='=Costing!O34' | H115='=+G115/$E$121' | I115=458.288877679943
+B117=6 | C117='Selling Overheads' | G117='=Costing!N34' | H117='=+G117/$E$121' | I117=19.638068270297264
+B119=7 | C119='Distribution Overheads' | G119=0 | H119='=+G119/$E$121' | I119=0
+B121=8 | C121='Total Cost of Sales' | D121='=+D107' | E121='=+E107' | F121='=+G121/E121' | G121='=SUM(G107:G120)' | H121='=SUM(H107:H120)' | I121=24727.44663840937
+B123=9 | C123='Sales Realisation' | D123='=+D121' | E123='=+E121' | F123='=+G123/E123' | G123='=Costing!R34' | H123='=+F123' | I123=24824.54703239287
+B125=10 | C125='Margin ( + / -)' | D125='=+D123' | E125='=+E123' | F125='=+G125/E125' | G125='=+G123-G121' | H125='=+H123-H121' | I125=97.10039398350273
+E126='=Costing!P34' | G126='=Costing!S34' | H126='=Costing!V34' | I126=97.1003939835046
+E127='=E125-E126' | G127='=G125-G126'
+===== SHEET 'Billets-A' dims=B2:L127 state=visible
+C2='Name of the Company' | D2='KOTHI STEEL LIMITED'
+C4='Address of the Company :' | D4='Vejalpur Road, '
+D5='Village : Chikhodra,'
+D6='Tal. Godhra - 389 001'
+D8='PROFORMA - B' | F8='Page - 1'
+C10='Name of the Product :' | D10='Billets - Awakhal Plant'
+C12='Statement Showing Cost of Production and  Cost of Sales for the year :-2016-17'
+B14='A' | C14='QUANTITATIVE DETAILS'
+B16='Sr.' | C16='Particulars' | D16='Unit' | E16='This' | F16='Previous'
+B17='No.' | E17='Year' | F17='Year '
+B19=1 | C19='Installed Capacity (Part of The Year)' | D19='MT' | E19=10000 | F19=10000
+B21=2 | C21='Capacity enhanced during the year' | D21='=+D19' | E21='N/A' | F21='N/A'
+C22='by leasing arrangements'
+B24=3 | C24='Actual Production' | D24='=+D21' | E24='=Costing!G17' | F24=7903.065
+B26=4 | C26='Production as % of Installed Capacity' | D26='%' | E26='=+E24/E19*100' | F26=79.03065
+B28=5 | C28='Captive Consumption' | D28='=+D24' | E28=0 | F28=0
+B30=6 | C30='Quantity Sold / Transfer' | D30='=+D28' | E30='=Costing!K40' | F30=7878.0199999999995
+B32=7 | C32='Closing Stocks' | D32='=+D30' | E32='=Costing!I40' | F32=25.045
+B34=8 | C34='Opening Stocks' | D34='=+D32' | E34='=Costing!G40' | F34=0
+C35='Check' | E35='=Costing!G40'
+B37='B' | C37='COST INFORMATION' | D37='=+D10' | G37='PROFORMA - B ' | I37='Page - 2'
+B39='Sr.' | C39='Particulars' | D39='Unit' | E39='Qty' | F39='Rate' | G39='Amount' | H39='Cost per MT'
+B40='No.' | H40='This Year' | I40='Pre. Year'
+B42=1 | C42='Cost of Materials'
+C43=' - Purchased Scrap' | D43='=+D34' | E43='=Costing!E17' | F43='=+G43/E43' | G43='=Costing!F17' | H43='=+G43/$E$88' | I43=15559.831979111901
+C44=' - Own Scrap' | D44='=+D43' | E44='=Qty.!G21' | G44='=-Qty.!H49' | H44='=+G44/$E$88' | I44=0
+B46=2 | C46='Process Chemical Consumed' | G46=0 | H46='=+G46/$E$88' | I46=0
+B48=3 | C48='Utilities'
+C49='- Power       ( In Lacs Units )' | D49='Kwhrs' | E49='=Costing!D58' | F49='=4.832901704' | G49='=Costing!I17' | H49='=+G49/$E$88' | I49=3950.457955236355
+C50='- Fuel' | G50=0 | H50='=+G50/$E$88' | I50=0
+C51='- Gas' | G51=0 | H51='=+G51/$E$88' | I51=0
+B53=4 | C53='Salaries, Wages and Labour Charges' | G53='=Costing!H17' | H53='=+G53/$E$88' | I53=112.64653517520436
+B55=5 | C55='Consumable Stores & Spares' | G55='=Costing!J17' | H55='=+G55/$E$88' | I55=114.04976423703968
+B57=6 | C57='Depreciation' | G57='=Costing!M17' | H57='=+G57/$E$88' | I57=0
+B59=7 | C59='Lease Rent' | G59='=Costing!K17' | H59='=+G59/$E$88' | I59=511.61796087973465
+B61=8 | C61='Repairs and Maintenance' | G61='=Costing!L17' | H61='=+G61/$E$88' | I61=0
+B63=9 | C63='Other Works Overheads' | G63='=Costing!N17' | H63='=+G63/$E$88' | I63=41.977890856269056
+B65=10 | C65='Sub Total ( 2 to 9)' | G65='=SUM(G46:G64)' | H65='=SUM(H46:H64)' | I65=4730.750106384603
+B67=11 | C67='Royalty' | G67=0 | H67='=+G67/$E$88' | I67=0
+B69=12 | C69='Tech.Assistance / Foreign Knowhow Fee' | G69=0 | H69='=+G69/$E$88' | I69=0
+B71=13 | C71='Research & Development Charges' | G71=0 | H71='=+G71/$E$88' | I71=0
+B73=14 | C73='Quality Control Expenses' | G73=0 | H73='=+G73/$E$88' | I73=0
+B75=15 | C75='Administrative Overheads' | G75='=0' | H75='=+G75/$E$88' | I75=0
+B77=16 | C77='Sub Total ( 1 + 10 to 15)' | G77='=SUM(G65:G76)+G43+G44' | H77='=SUM(H65:H76)+H43+H44' | I77=20290.582085496506
+B79=17 | C79='Adjustment for variences' | G79=0 | H79='=+G79/$E$88' | I79=0
+B81=18 | C81='Add :  Opening Stock Work in Process' | G81=0 | H81='=+G81/$E$88' | I81=0
+C82='Less : Closing Stock Work in Process' | G82=0 | H82='=+G82/$E$88' | I82=0
+B84=19 | C84='Less : Credits for recoveries/ Deffectives' | D84='=+D88' | E84=0 | F84='=IF(G84<>0,(G84/E84),0)' | G84='=Costing!O17' | H84='=+G84/$E$88' | I84=0
+B86=20 | C86='Packing Cost' | G86=0 | H86='=+G86/$E$88' | I86=0
+B88=21 | C88='Cost of Production ' | D88='MT' | E88='=+E24' | F88='=+G88/E88' | G88='=SUM(G77:G87)' | H88='=SUM(H77:H87)' | I88=20290.582085496506
+B90=22 | C90='Finished Goods Purchases' | D90='=+D88' | G90=0
+B92=23 | C92='Add :  Opening Stock Finished Goods #' | D92='=+D90' | E92='=Costing!G40' | F92='=+G92/E92' | G92='=Costing!H40'
+C93='Less : Closing Stock Finished Goods' | D93='=+D92' | E93='=Costing!I40' | F93='=+G93/E93' | G93='=Costing!J40' | H93='=+H95-H88' | I93=0
+B95=24 | C95='Total Cost of Sales ' | D95='=+D93' | E95='=+E88+E90+E92-E93' | F95='=+G95/E95' | G95='=+G88+G90+G92-G93' | H95='=+F95' | I95=20290.582085496502
+C97='=D2'
+C99='Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2016-17' | H99='PROFORMA - C'
+C102='=C10' | D102='=+D10'
+B104='Sr.' | C104='Particulars' | D104='Unit' | E104='Qty' | F104='Rate' | G104='Amount' | H104='Cost per MT'
+B105='No.' | H105='This Year' | I105='Pre. Year'
+B107=1 | C107='Cost of Sales' | D107='=+D90' | E107='=+E95' | F107='=+F95' | G107='=+G95' | H107='=+H95' | I107=20290.582085496502
+B109=2 | C109='Adjustments for Branch Stocks' | G109=0 | H109=0 | I109=0
+B111=3 | C111='Bonus' | G111=0 | H111='=+G111/$E$121' | I111=0
+B113=4 | C113='Admn Overheads' | G113='=Costing!M40' | H113='=+G113/$E$121' | I113=69.08991760933189
+B115=5 | C115='Financial Overheads' | G115='=Costing!O40' | H115='=+G115/$E$121' | I115=384.7750945408074
+B117=6 | C117='Selling Overheads' | G117='=Costing!N40' | H117='=+G117/$E$121' | I117=16.57266464069783
+B119=7 | C119='Distribution Overheads' | G119=0 | H119='=+G119/$E$121' | I119=0
+B121=8 | C121='Total Cost of Sales' | D121='=+D107' | E121='=+E107' | F121='=+G121/E121' | G121='=SUM(G107:G120)' | H121='=SUM(H107:H120)' | I121=20761.019762287342
+B123=9 | C123='Sales Realisation' | D123='=+D121' | E123='=+E121' | F123='=+G123/E123' | G123='=Costing!R40' | H123='=+F123' | I123=20949.560168671826
+B125=10 | C125='Margin ( + / -)' | D125='=+D123' | E125='=+E123' | F125='=+G125/E125' | G125='=+G123-G121' | H125='=+H123-H121' | I125=188.5404063844835
+E126='=Costing!P40' | G126='=Costing!S40' | H126='=Costing!V40' | I126=188.54040638448419
+E127='=E125-E126' | G127='=G125-G126' | H127='=H125-H126'
+===== SHEET 'Billets-M' dims=B2:L127 state=visible
+C2='Name of the Company' | D2='KOTHI STEEL LIMITED'
+C4='Address of the Company :' | D4='Vejalpur Road, '
+D5='Village : Chikhodra,'
+D6='Tal. Godhra - 389 001'
+D8='PROFORMA - B' | F8='Page - 1'
+C10='Name of the Product :' | D10='Billets - Mamsa Plant'
+C12='Statement Showing Cost of Production and  Cost of Sales for the year :-2016-17'
+B14='A' | C14='QUANTITATIVE DETAILS'
+B16='Sr.' | C16='Particulars' | D16='Unit' | E16='This' | F16='Previous'
+B17='No.' | E17='Year' | F17='Year '
+B19=1 | C19='Installed Capacity (Part of The Year)' | D19='MT' | E19='=70*30*12' | F19=0
+B21=2 | C21='Capacity enhanced during the year' | D21='=+D19' | E21='N/A' | F21='N/A'
+C22='by leasing arrangements'
+B24=3 | C24='Actual Production' | D24='=+D21' | E24='=Costing!E42' | F24=0
+B26=4 | C26='Production as % of Installed Capacity' | D26='%' | E26='=+E24/E19*100' | F26=0
+B28=5 | C28='Captive Consumption' | D28='=+D24' | E28=0 | F28=0
+B30=6 | C30='Quantity Sold / Transfer' | D30='=+D28' | E30='=Costing!P42' | F30=0
+B32=7 | C32='Closing Stocks' | D32='=+D30' | E32='=Costing!I42' | F32=0
+B34=8 | C34='Opening Stocks' | D34='=+D32' | E34='=+E30+E32-E24' | F34=0
+C35='Check' | E35='=Costing!G42-E34'
+B37='B' | C37='COST INFORMATION' | D37='=+D10' | G37='PROFORMA - B ' | I37='Page - 2'
+B39='Sr.' | C39='Particulars' | D39='Unit' | E39='Qty' | F39='Rate' | G39='Amount' | H39='Cost per MT'
+B40='No.' | H40='This Year' | I40='Pre. Year'
+B42=1 | C42='Cost of Materials'
+C43=' - Purchased Scrap' | D43='=+D34' | E43='=Costing!E19' | F43='=+G43/E43' | G43='=Costing!F19' | H43='=+G43/$E$88' | I43=0
+C44=' - Own Scrap' | D44='=+D43' | E44='=Qty.!G21' | G44='=-Qty.!H49' | H44='=+G44/$E$88' | I44=0
+B46=2 | C46='Process Chemical Consumed' | G46=0 | H46='=+G46/$E$88' | I46=0
+B48=3 | C48='Utilities'
+C49='- Power       ( In Lacs Units )' | D49='Kwhrs' | E49='=Costing!D59' | F49='=4.832901704' | G49='=Costing!I19' | H49='=+G49/$E$88' | I49=0
+C50='- Fuel' | G50=0 | H50='=+G50/$E$88' | I50=0
+C51='- Gas' | G51=0 | H51='=+G51/$E$88' | I51=0
+B53=4 | C53='Salaries, Wages and Labour Charges' | G53='=Costing!H19' | H53='=+G53/$E$88' | I53=0
+B55=5 | C55='Consumable Stores & Spares' | G55='=Costing!J19' | H55='=+G55/$E$88' | I55=0
+B57=6 | C57='Depreciation' | G57='=Costing!M19' | H57='=+G57/$E$88' | I57=0
+B59=7 | C59='Lease Rent' | G59='=Costing!K19' | H59='=+G59/$E$88' | I59=0
+B61=8 | C61='Repairs and Maintenance' | G61='=Costing!L19' | H61='=+G61/$E$88' | I61=0
+B63=9 | C63='Other Works Overheads' | G63='=Costing!N19' | H63='=+G63/$E$88' | I63=0
+B65=10 | C65='Sub Total ( 2 to 9)' | G65='=SUM(G46:G64)' | H65='=SUM(H46:H64)' | I65=0
+B67=11 | C67='Royalty' | G67=0 | H67='=+G67/$E$88' | I67=0
+B69=12 | C69='Tech.Assistance / Foreign Knowhow Fee' | G69=0 | H69='=+G69/$E$88' | I69=0
+B71=13 | C71='Research & Development Charges' | G71=0 | H71='=+G71/$E$88' | I71=0
+B73=14 | C73='Quality Control Expenses' | G73=0 | H73='=+G73/$E$88' | I73=0
+B75=15 | C75='Administrative Overheads' | G75='=0' | H75='=+G75/$E$88' | I75=0
+B77=16 | C77='Sub Total ( 1 + 10 to 15)' | G77='=SUM(G65:G76)+G43+G44' | H77='=SUM(H65:H76)+H43+H44' | I77=0
+B79=17 | C79='Adjustment for variences' | G79=0 | H79='=+G79/$E$88' | I79=0
+B81=18 | C81='Add :  Opening Stock Work in Process' | G81=0 | H81='=+G81/$E$88' | I81=0
+C82='Less : Closing Stock Work in Process' | G82=0 | H82='=+G82/$E$88' | I82=0
+B84=19 | C84='Less : Credits for recoveries/ Deffectives' | D84='=+D88' | E84='=Qty.!R22' | F84='=IF(G84<>0,(G84/E84),0)' | G84='=Costing!O10' | H84='=+G84/$E$88' | I84=0
+B86=20 | C86='Packing Cost' | G86=0 | H86='=+G86/$E$88' | I86=0
+B88=21 | C88='Cost of Production ' | D88='MT' | E88='=+E24' | F88='=+G88/E88' | G88='=SUM(G77:G87)' | H88='=SUM(H77:H87)' | I88=0
+B90=22 | C90='Finished Goods Purchases' | D90='=+D88' | G90=0
+B92=23 | C92='Add :  Opening Stock Finished Goods #' | D92='=+D90' | E92='=Costing!G42' | F92='=+G92/E92' | G92='=Costing!H42'
+C93='Less : Closing Stock Finished Goods' | D93='=+D92' | E93='=Costing!I42' | F93='=+G93/E93' | G93='=Costing!J42' | H93='=+H95-H88' | I93=0
+B95=24 | C95='Total Cost of Sales ' | D95='=+D93' | E95='=+E88+E90+E92-E93' | F95='=+G95/E95' | G95='=+G88+G90+G92-G93' | H95='=+F95' | I95=0
+C97='=D2'
+C99='Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2016-17' | H99='PROFORMA - C'
+C102='=C10' | D102='=+D10'
+B104='Sr.' | C104='Particulars' | D104='Unit' | E104='Qty' | F104='Rate' | G104='Amount' | H104='Cost per MT'
+B105='No.' | H105='This Year' | I105='Pre. Year'
+B107=1 | C107='Cost of Sales' | D107='=+D90' | E107='=+E95' | F107='=+F95' | G107='=+G95' | H107='=+H95' | I107=0
+B109=2 | C109='Adjustments for Branch Stocks' | G109=0 | H109=0 | I109=0
+B111=3 | C111='Bonus' | G111=0 | H111='=+G111/$E$121' | I111=0
+B113=4 | C113='Admn Overheads' | G113='=Costing!M42' | H113='=+G113/$E$121' | I113=0
+B115=5 | C115='Financial Overheads' | G115='=Costing!O42' | H115='=+G115/$E$121' | I115=0
+B117=6 | C117='Selling Overheads' | G117='=Costing!N42' | H117='=+G117/$E$121' | I117=0
+B119=7 | C119='Distribution Overheads' | G119=0 | H119='=+G119/$E$121' | I119=0
+B121=8 | C121='Total Cost of Sales' | D121='=+D107' | E121='=+E107' | F121='=+G121/E121' | G121='=SUM(G107:G120)' | H121='=SUM(H107:H120)' | I121=0
+B123=9 | C123='Sales Realisation' | D123='=+D121' | E123='=+E121' | F123='=+G123/E123' | G123='=Costing!R42' | H123='=+F123' | I123=0
+B125=10 | C125='Margin ( + / -)' | D125='=+D123' | E125='=+E123' | F125='=+G125/E125' | G125='=+G123-G121' | H125='=+H123-H121' | I125=0
+E126='=Costing!P42' | G126='=Costing!S42' | H126='=Costing!V42' | I126=0
+E127='=E125-E126' | G127='=G125-G126'
+===== SHEET 'TMT Bars-M' dims=B2:L127 state=visible
+C2='Name of the Company' | D2='KOTHI STEEL LIMITED'
+C4='Address of the Company :' | D4='Vejalpur Road, '
+D5='Village : Chikhodra,'
+D6='Tal. Godhra - 389 001'
+D8='PROFORMA - B' | F8='Page - 1'
+C10='Name of the Product :' | D10='TMT Bars - Mamsa Plant'
+C12='Statement Showing Cost of Production and  Cost of Sales for the year :-2016-17'
+B14='A' | C14='QUANTITATIVE DETAILS'
+B16='Sr.' | C16='Particulars' | D16='Unit' | E16='This' | F16='Previous'
+B17='No.' | E17='Year' | F17='Year '
+B19=1 | C19='Installed Capacity (Part of The Year)' | D19='MT' | E19='=70*30*12' | F19=0
+B21=2 | C21='Capacity enhanced during the year' | D21='=+D19' | E21='N/A' | F21='N/A'
+C22='by leasing arrangements'
+B24=3 | C24='Actual Production' | D24='=+D21' | E24='=Costing!E44' | F24=0
+B26=4 | C26='Production as % of Installed Capacity' | D26='%' | E26='=+E24/E19*100' | F26=0
+B28=5 | C28='Captive Consumption' | D28='=+D24' | E28=0 | F28=0
+B30=6 | C30='Quantity Sold / Transfer' | D30='=+D28' | E30='=Costing!P44' | F30=0
+B32=7 | C32='Closing Stocks' | D32='=+D30' | E32='=Costing!I44' | F32=0
+B34=8 | C34='Opening Stocks' | D34='=+D32' | E34='=+E30+E32-E24' | F34=0
+C35='Check' | E35='=Costing!G44-E34'
+B37='B' | C37='COST INFORMATION' | D37='=+D10' | G37='PROFORMA - B ' | I37='Page - 2'
+B39='Sr.' | C39='Particulars' | D39='Unit' | E39='Qty' | F39='Rate' | G39='Amount' | H39='Cost per MT'
+B40='No.' | H40='This Year' | I40='Pre. Year'
+B42=1 | C42='Cost of Materials'
+C43=' - Purchased Scrap' | D43='=+D34' | E43='=Costing!E21' | F43='=+G43/E43' | G43='=Costing!F21' | H43='=+G43/$E$88' | I43=0
+C44=' - Own Scrap' | D44='=+D43' | E44='=Qty.!G21' | G44='=-Qty.!H49' | H44='=+G44/$E$88' | I44=0
+B46=2 | C46='Process Chemical Consumed' | G46=0 | H46='=+G46/$E$88' | I46=0
+B48=3 | C48='Utilities'
+C49='- Power       ( In Lacs Units )' | D49='Kwhrs' | E49='=Costing!D60' | F49='=4.832901704' | G49='=Costing!I21' | H49='=+G49/$E$88' | I49=0
+C50='- Fuel' | G50=0 | H50='=+G50/$E$88' | I50=0
+C51='- Gas' | G51=0 | H51='=+G51/$E$88' | I51=0
+B53=4 | C53='Salaries, Wages and Labour Charges' | G53='=Costing!H21' | H53='=+G53/$E$88' | I53=0
+B55=5 | C55='Consumable Stores & Spares' | G55='=Costing!J21' | H55='=+G55/$E$88' | I55=0
+B57=6 | C57='Depreciation' | G57='=Costing!M19' | H57='=+G57/$E$88' | I57=0
+B59=7 | C59='Lease Rent' | G59='=Costing!K21' | H59='=+G59/$E$88' | I59=0
+B61=8 | C61='Repairs and Maintenance' | G61='=Costing!L19' | H61='=+G61/$E$88' | I61=0
+B63=9 | C63='Other Works Overheads' | G63='=Costing!N21' | H63='=+G63/$E$88' | I63=0
+B65=10 | C65='Sub Total ( 2 to 9)' | G65='=SUM(G46:G64)' | H65='=SUM(H46:H64)' | I65=0
+B67=11 | C67='Royalty' | G67=0 | H67='=+G67/$E$88' | I67=0
+B69=12 | C69='Tech.Assistance / Foreign Knowhow Fee' | G69=0 | H69='=+G69/$E$88' | I69=0
+B71=13 | C71='Research & Development Charges' | G71=0 | H71='=+G71/$E$88' | I71=0
+B73=14 | C73='Quality Control Expenses' | G73=0 | H73='=+G73/$E$88' | I73=0
+B75=15 | C75='Administrative Overheads' | G75='=0' | H75='=+G75/$E$88' | I75=0
+B77=16 | C77='Sub Total ( 1 + 10 to 15)' | G77='=SUM(G65:G76)+G43+G44' | H77='=SUM(H65:H76)+H43+H44' | I77=0
+B79=17 | C79='Adjustment for variences' | G79=0 | H79='=+G79/$E$88' | I79=0
+B81=18 | C81='Add :  Opening Stock Work in Process' | G81=0 | H81='=+G81/$E$88' | I81=0
+C82='Less : Closing Stock Work in Process' | G82=0 | H82='=+G82/$E$88' | I82=0
+B84=19 | C84='Less : Credits for recoveries/ Deffectives' | D84='=+D88' | E84='=Qty.!R22' | F84='=IF(G84<>0,(G84/E84),0)' | G84='=Costing!O10' | H84='=+G84/$E$88' | I84=0
+B86=20 | C86='Packing Cost' | G86=0 | H86='=+G86/$E$88' | I86=0
+B88=21 | C88='Cost of Production ' | D88='MT' | E88='=+E24' | F88='=+G88/E88' | G88='=SUM(G77:G87)' | H88='=SUM(H77:H87)' | I88=0
+B90=22 | C90='Finished Goods Purchases' | D90='=+D88' | G90=0
+B92=23 | C92='Add :  Opening Stock Finished Goods #' | D92='=+D90' | E92='=Costing!G44' | F92='=+G92/E92' | G92='=Costing!H44'
+C93='Less : Closing Stock Finished Goods' | D93='=+D92' | E93='=Costing!I44' | F93='=+G93/E93' | G93='=Costing!J44' | H93='=+H95-H88' | I93=0
+B95=24 | C95='Total Cost of Sales ' | D95='=+D93' | E95='=+E88+E90+E92-E93' | F95='=+G95/E95' | G95='=+G88+G90+G92-G93' | H95='=+F95' | I95=0
+C97='=D2'
+C99='Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2016-17' | H99='PROFORMA - C'
+C102='=C10' | D102='=+D10'
+B104='Sr.' | C104='Particulars' | D104='Unit' | E104='Qty' | F104='Rate' | G104='Amount' | H104='Cost per MT'
+B105='No.' | H105='This Year' | I105='Pre. Year'
+B107=1 | C107='Cost of Sales' | D107='=+D90' | E107='=+E95' | F107='=+F95' | G107='=+G95' | H107='=+H95' | I107=0
+B109=2 | C109='Adjustments for Branch Stocks' | G109=0 | H109=0 | I109=0
+B111=3 | C111='Bonus' | G111=0 | H111='=+G111/$E$121' | I111=0
+B113=4 | C113='Admn Overheads' | G113='=Costing!M44' | H113='=+G113/$E$121' | I113=0
+B115=5 | C115='Financial Overheads' | G115='=Costing!O44' | H115='=+G115/$E$121' | I115=0
+B117=6 | C117='Selling Overheads' | G117='=Costing!N44' | H117='=+G117/$E$121' | I117=0
+B119=7 | C119='Distribution Overheads' | G119=0 | H119='=+G119/$E$121' | I119=0
+B121=8 | C121='Total Cost of Sales' | D121='=+D107' | E121='=+E107' | F121='=+G121/E121' | G121='=SUM(G107:G120)' | H121='=SUM(H107:H120)' | I121=0
+B123=9 | C123='Sales Realisation' | D123='=+D121' | E123='=+E121' | F123='=+G123/E123' | G123='=Costing!R44' | H123='=+F123' | I123=0
+B125=10 | C125='Margin ( + / -)' | D125='=+D123' | E125='=+E123' | F125='=+G125/E125' | G125='=+G123-G121' | H125='=+H123-H121' | I125=0
+E126='=Costing!P44' | G126='=Costing!S44' | H126='=Costing!V44' | I126=0
+E127='=E125-E126' | G127='=G125-G126'
+===== SHEET 'Proforma-D' dims=B1:M25 state=visible
+C2='=Control!B1' | L2='PROFORMA - D'
+C4='Statement Showing Movements of Finished Products for the year :-2016-17'
+B6='Sr.' | C6='Particulars' | D6='Opening Stock' | F6='Production' | H6='Total' | J6='Closing Stock' | L6='Net Issued for Sales'
+B7='No.' | D7='Qty' | E7='Amount' | F7='Qty' | G7='Amount' | H7='Qty' | I7='Amount' | J7='Qty' | K7='Amount' | L7='Qty' | M7='Amount'
+D8='(MT)' | E8='(Rs.)' | F8='(MT)' | G8='(Rs.)' | H8='(MT)' | I8='(Rs.)' | J8='(MT)' | K8='(Rs.)' | L8='(MT)' | M8='(Rs.)'
+B11=1 | C11='MS Ingots' | D11='=Costing!G31' | E11='=Costing!H31' | F11='=Costing!E31' | G11='=Costing!F31' | H11='=+F11+D11' | I11='=+G11+E11' | J11='=Costing!I31' | K11='=Costing!J31' | L11='=+H11-J11' | M11='=+I11-K11'
+B13=2 | C13='Castings' | D13='=Costing!G32' | E13='=Costing!H32' | F13='=Costing!E32' | G13='=Costing!F32' | H13='=+F13+D13' | I13='=+G13+E13' | J13='=Costing!I32' | K13='=Costing!J32' | L13='=+H13-J13' | M13='=+I13-K13'
+B15=3 | C15='C.I.Mould' | D15='=Costing!G33' | E15='=Costing!H33' | F15='=Costing!E33' | G15='=Costing!F33' | H15='=+F15+D15' | I15='=+G15+E15' | J15='=Costing!I33' | K15='=Costing!J33' | L15='=+H15-J15' | M15='=+I15-K15'
+B17=4 | C17='CTD Bars' | D17='=Costing!G38' | E17='=Costing!H38' | F17='=Costing!E38' | G17='=Costing!F38' | H17='=+F17+D17' | I17='=+G17+E17' | J17='=Costing!I38' | K17='=Costing!J38' | L17='=+H17-J17' | M17='=+I17-K17'
+B19=5 | C19='Billets' | D19='=Costing!G34+Costing!G40+Costing!G42' | E19='=Costing!H34+Costing!H40+Costing!H42' | F19='=Costing!E34+Costing!E40+Costing!E42' | G19='=Costing!F34+Costing!F40+Costing!F42' | H19='=+F19+D19' | I19='=+G19+E19' | J19='=Costing!I34+Costing!I40+Costing!I42' | K19='=Costing!J34+Costing!J40+Costing!J42' | L19='=+H19-J19' | M19='=+I19-K19'
+B21=6 | C21='TMT Bars' | D21='=Costing!G44' | E21='=Costing!H44' | F21='=Costing!E44' | G21='=Costing!F44' | H21='=+F21+D21' | I21='=+G21+E21' | J21='=Costing!I44' | K21='=Costing!J44' | L21='=+H21-J21' | M21='=+I21-K21'
+C23='Total' | D23='=SUM(D11:D22)' | E23='=SUM(E11:E22)' | F23='=SUM(F11:F22)' | G23='=SUM(G11:G22)' | H23='=SUM(H11:H22)' | I23='=SUM(I11:I22)' | J23='=SUM(J11:J22)' | K23='=SUM(K11:K22)' | L23='=SUM(L11:L22)' | M23='=SUM(M11:M22)'
+===== SHEET 'Proforma-E' dims=B1:K25 state=visible
+C2='=+Control!B1' | J2='PROFORMA - E'
+C4='Statement showing Cost of Sales, Sales Realisation and Margin for the products for the year :- 2016-17'
+B6='Sr.' | C6='Particulars' | D6='Issued for Sales' | F6='Admn' | G6='Financial' | H6='S & D' | I6='Total Cost' | J6='Sales' | K6='Margin'
+G7='Overheads' | H7='Overheads' | I7='of Sales' | J7='Realisation' | K7='( + / -)'
+B8='No.' | D8='Qty'
+D9='(MT)' | E9='(Rs)' | F9='(Rs)' | G9='(Rs)' | H9='(Rs)' | I9='(Rs)' | J9='(Rs)' | K9='(Rs)'
+B11=1 | C11="='Proforma-D'!C11" | D11="=+'Proforma-D'!L11" | E11="=+'Proforma-D'!M11" | F11='=Costing!M31' | G11='=Costing!O31' | H11='=Costing!N31' | I11='=SUM(E11:H11)' | J11='=Costing!R31' | K11='=+J11-I11'
+B13=2 | C13="='Proforma-D'!C13" | D13="=+'Proforma-D'!L13" | E13="=+'Proforma-D'!M13" | F13='=Costing!M32' | G13='=Costing!O32' | H13='=Costing!N32' | I13='=SUM(E13:H13)' | J13='=Costing!R32' | K13='=+J13-I13'
+B15=3 | C15="='Proforma-D'!C15" | D15="=+'Proforma-D'!L15" | E15="=+'Proforma-D'!M15" | F15='=Costing!M33' | G15='=Costing!O33' | H15='=Costing!N33' | I15='=SUM(E15:H15)' | J15='=Costing!R33' | K15='=+J15-I15'
+B17=4 | C17="='Proforma-D'!C17" | D17="=+'Proforma-D'!L17" | E17="=+'Proforma-D'!M17" | F17='=Costing!M38' | G17='=Costing!O38' | H17='=Costing!N38' | I17='=SUM(E17:H17)' | J17='=Costing!R38' | K17='=+J17-I17'
+B19=5 | C19="='Proforma-D'!C19" | D19="=+'Proforma-D'!L19" | E19="=+'Proforma-D'!M19" | F19='=Costing!M34+Costing!M40+Costing!M42' | G19='=Costing!O34+Costing!O40+Costing!O42' | H19='=Costing!N34+Costing!N40+Costing!N42' | I19='=SUM(E19:H19)' | J19='=Costing!R34+Costing!R40+Costing!R42' | K19='=+J19-I19'
+B21=6 | C21="='Proforma-D'!C21" | D21="=+'Proforma-D'!L21" | E21="=+'Proforma-D'!M21" | F21='=Costing!M44' | G21='=Costing!O44' | H21='=Costing!N44' | I21='=SUM(E21:H21)' | J21='=Costing!R44' | K21='=+J21-I21'
+C23='Total' | D23='=SUM(D11:D22)' | E23='=SUM(E11:E22)' | F23='=SUM(F11:F22)' | G23='=SUM(G11:G22)' | H23='=SUM(H11:H22)' | I23='=SUM(I11:I22)' | J23='=SUM(J11:J22)' | K23='=SUM(K11:K22)'
+K24='=Costing!S46'
+K25='=K24-K23'
+===== SHEET 'List' dims=A2:D45 state=visible
+B2='=+Control!B1'
+B4='COST ACCOUNTS FOR THE YEAR  :- 2016-17'
+B6='FOR THE PRODUCT : STEEL'
+B8='LIST OF CONTENTS'
+B10='PROFORMA /' | C10='PARTICULARS' | D10='PAGE'
+B11='STATEMENT' | D11='No.'
+B13='Proforma - A' | C13='Statement Showing Cost of Production of'
+C14='Manufactured Materials' | D14=1
+B16='Proforma - B & C' | C16='Statement Showing Cost of Production,'
+C17='Cost of Sales, Sales Realisation and Margin' | D17='2 to 7'
+B19='Proforma - D' | C19='Statement Showing Movement of Finished Goods' | D19=8
+B21='Proforma - E' | C21='Statement Showing Cost of Sales and Margin' | D21=9
+B23='Proforma - F' | C23='Statement showing Allocation of Expenses / Incomes' | D23='10 & 11'
+B25='Proforma - G' | C25='Statement showing Allocation of Expenses / Incomes'
+C26='For the Product under reference and Other Activity.' | D26='12 & 13'
+B28='Proforma - H' | C28='Statement Showing Reasons for Losses' | D28=14
+B30='-' | C30='Statement Showing Reconciliation of Profit '
+C31='between Cost and Financial Profit' | D31=15
+C33='Total Pages' | D33=15
+B35='Signature to the contents : 1 to 15 Pages'
+B37='For, KOTHI STEELS LIMITED.' | C37='                                For, Kiran J. Mehta & Co.'
+B41='( M.D. Firdos A. H. Kothi ) ' | C41='                                      ( Kiran J. Mehta - 4733 )'
+B42='(Managing Director)' | C42='                                                           (Cost Accountant)'

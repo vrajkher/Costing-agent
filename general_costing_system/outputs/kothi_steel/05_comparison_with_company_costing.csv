@@ -1,0 +1,185 @@
+product,field,cell,company,rebuilt,diff,match
+M.S. Ingots (Godhra),rm_cost,Costing!F7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),production_qty,Costing!G7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),salaries,Costing!H7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),power,Costing!I7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),stores,Costing!J7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),direct_expenses,Costing!K7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),repairs,Costing!L7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),depreciation,Costing!M7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),factory_oh,Costing!N7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),recoveries,Costing!O7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),cost_of_production,Costing!P7,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),opening_qty,Costing!G31,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),opening_value,Costing!H31,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),closing_qty,Costing!I31,0.0,-0.0,-0.0,True
+M.S. Ingots (Godhra),closing_value,Costing!J31,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),sold_qty,Costing!K31,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),cogs,Costing!L31,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),admin,Costing!M31,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),selling,Costing!N31,0.0,-0.0,-0.0,True
+M.S. Ingots (Godhra),finance,Costing!O31,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),cost_of_sales,Costing!Q31,0.0,0.0,0.0,True
+M.S. Ingots (Godhra),net_sales,Costing!R31,0.0,-0.0,-0.0,True
+M.S. Ingots (Godhra),margin,Costing!S31,0.0,-0.0,-0.0,True
+Casting (Godhra),rm_cost,Costing!F8,4769242.170187942,4769242.170187942,0.0,True
+Casting (Godhra),production_qty,Costing!G8,173.48,173.48,0.0,True
+Casting (Godhra),salaries,Costing!H8,8895.241017471175,8895.241017471171,-3.637978807091713e-12,True
+Casting (Godhra),power,Costing!I8,883219.2734437239,883219.2734437239,0.0,True
+Casting (Godhra),stores,Costing!J8,228565.44628474483,228565.4462847448,-2.9103830456733704e-11,True
+Casting (Godhra),direct_expenses,Costing!K8,0.0,0.0,0.0,True
+Casting (Godhra),repairs,Costing!L8,1990.0003077904444,1990.0003077904444,0.0,True
+Casting (Godhra),depreciation,Costing!M8,49586.014200685124,49586.014200685124,0.0,True
+Casting (Godhra),factory_oh,Costing!N8,87160.37425968025,87160.37425968025,0.0,True
+Casting (Godhra),recoveries,Costing!O8,0.0,0.0,0.0,True
+Casting (Godhra),cost_of_production,Costing!P8,6028658.519702038,6028658.519702038,0.0,True
+Casting (Godhra),opening_qty,Costing!G32,0.0,0.0,0.0,True
+Casting (Godhra),opening_value,Costing!H32,0.0,0.0,0.0,True
+Casting (Godhra),closing_qty,Costing!I32,0.0,-0.0,-0.0,True
+Casting (Godhra),closing_value,Costing!J32,0.0,0.0,0.0,True
+Casting (Godhra),sold_qty,Costing!K32,173.48,173.48,0.0,True
+Casting (Godhra),cogs,Costing!L32,6028658.519702038,6028658.519702038,0.0,True
+Casting (Godhra),admin,Costing!M32,22731.613704265004,22731.613704265004,0.0,True
+Casting (Godhra),selling,Costing!N32,20048.759668848095,20048.759668848095,0.0,True
+Casting (Godhra),finance,Costing!O32,66497.05735540447,66497.05735540445,-1.4551915228366852e-11,True
+Casting (Godhra),cost_of_sales,Costing!Q32,6137935.950430556,6137935.950430556,0.0,True
+Casting (Godhra),net_sales,Costing!R32,6156951.0,6156951.0,0.0,True
+Casting (Godhra),margin,Costing!S32,19015.0495694438,19015.0495694438,0.0,True
+C.I. Mould (Godhra),rm_cost,Costing!F9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),production_qty,Costing!G9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),salaries,Costing!H9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),power,Costing!I9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),stores,Costing!J9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),direct_expenses,Costing!K9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),repairs,Costing!L9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),depreciation,Costing!M9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),factory_oh,Costing!N9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),recoveries,Costing!O9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),cost_of_production,Costing!P9,0.0,0.0,0.0,True
+C.I. Mould (Godhra),opening_qty,Costing!G33,0.6,0.6,0.0,True
+C.I. Mould (Godhra),opening_value,Costing!H33,18903.953460589393,18903.953460589393,0.0,True
+C.I. Mould (Godhra),closing_qty,Costing!I33,0.6,0.6,0.0,True
+C.I. Mould (Godhra),closing_value,Costing!J33,18903.953460589393,18903.953460589393,0.0,True
+C.I. Mould (Godhra),sold_qty,Costing!K33,0.0,0.0,0.0,True
+C.I. Mould (Godhra),cogs,Costing!L33,0.0,0.0,0.0,True
+C.I. Mould (Godhra),admin,Costing!M33,0.0,0.0,0.0,True
+C.I. Mould (Godhra),selling,Costing!N33,0.0,-0.0,-0.0,True
+C.I. Mould (Godhra),finance,Costing!O33,0.0,0.0,0.0,True
+C.I. Mould (Godhra),cost_of_sales,Costing!Q33,0.0,0.0,0.0,True
+C.I. Mould (Godhra),net_sales,Costing!R33,0.0,-0.0,-0.0,True
+C.I. Mould (Godhra),margin,Costing!S33,0.0,-0.0,-0.0,True
+Billets (Godhra),rm_cost,Costing!F10,1567823318.179812,1567823318.179812,0.0,True
+Billets (Godhra),production_qty,Costing!G10,71368.702,71368.702,0.0,True
+Billets (Godhra),salaries,Costing!H10,3659452.417535607,3659452.4175356054,-1.3969838619232178e-09,True
+Billets (Godhra),power,Costing!I10,363351470.64250433,363351470.64250433,0.0,True
+Billets (Godhra),stores,Costing!J10,94030546.5955324,94030546.5955324,0.0,True
+Billets (Godhra),direct_expenses,Costing!K10,0.0,0.0,0.0,True
+Billets (Godhra),repairs,Costing!L10,818674.9996922096,818674.9996922095,-1.1641532182693481e-10,True
+Billets (Godhra),depreciation,Costing!M10,20399408.985799316,20399408.985799316,0.0,True
+Billets (Godhra),factory_oh,Costing!N10,30074231.447557587,30074231.44755759,3.725290298461914e-09,True
+Billets (Godhra),recoveries,Costing!O10,0.0,0.0,0.0,True
+Billets (Godhra),cost_of_production,Costing!P10,2080157103.2684333,2080157103.2684333,0.0,True
+Billets (Godhra),opening_qty,Costing!G34,174.51,174.51,0.0,True
+Billets (Godhra),opening_value,Costing!H34,4169246.239191284,4169246.239191284,0.0,True
+Billets (Godhra),closing_qty,Costing!I34,325.887,325.887,0.0,True
+Billets (Godhra),closing_value,Costing!J34,11384329.959102077,11384329.959102077,0.0,True
+Billets (Godhra),sold_qty,Costing!K34,71217.325,71217.325,0.0,True
+Billets (Godhra),cogs,Costing!L34,2072942019.5485225,2072942019.5485225,0.0,True
+Billets (Godhra),admin,Costing!M34,7816219.324037101,7816219.324037101,0.0,True
+Billets (Godhra),selling,Costing!N34,6922917.885237428,6922917.885237428,0.0,True
+Billets (Godhra),finance,Costing!O34,22865198.195284218,22865198.195284214,-3.725290298461914e-09,True
+Billets (Godhra),cost_of_sales,Costing!Q34,2110546354.9530811,2110546354.9530811,0.0,True
+Billets (Godhra),net_sales,Costing!R34,2126020108.0,2126020108.0,0.0,True
+Billets (Godhra),margin,Costing!S34,15473753.046918869,15473753.046918869,0.0,True
+CTD Bars (Godhra),rm_cost,Costing!F15,0.0,0.0,0.0,True
+CTD Bars (Godhra),production_qty,Costing!G15,0.0,0.0,0.0,True
+CTD Bars (Godhra),salaries,Costing!H15,0.0,0.0,0.0,True
+CTD Bars (Godhra),power,Costing!I15,0.0,0.0,0.0,True
+CTD Bars (Godhra),stores,Costing!J15,0.0,0.0,0.0,True
+CTD Bars (Godhra),direct_expenses,Costing!K15,0.0,0.0,0.0,True
+CTD Bars (Godhra),repairs,Costing!L15,0.0,0.0,0.0,True
+CTD Bars (Godhra),depreciation,Costing!M15,0.0,0.0,0.0,True
+CTD Bars (Godhra),factory_oh,Costing!N15,0.0,0.0,0.0,True
+CTD Bars (Godhra),recoveries,Costing!O15,0.0,0.0,0.0,True
+CTD Bars (Godhra),cost_of_production,Costing!P15,0.0,0.0,0.0,True
+CTD Bars (Godhra),opening_qty,Costing!G38,10.28,10.28,0.0,True
+CTD Bars (Godhra),opening_value,Costing!H38,323815.76565199206,323815.76565199206,0.0,True
+CTD Bars (Godhra),closing_qty,Costing!I38,10.28,10.28,0.0,True
+CTD Bars (Godhra),closing_value,Costing!J38,323815.76565199206,323815.76565199206,0.0,True
+CTD Bars (Godhra),sold_qty,Costing!K38,0.0,0.0,0.0,True
+CTD Bars (Godhra),cogs,Costing!L38,0.0,0.0,0.0,True
+CTD Bars (Godhra),admin,Costing!M38,0.0,0.0,0.0,True
+CTD Bars (Godhra),selling,Costing!N38,0.0,-0.0,-0.0,True
+CTD Bars (Godhra),finance,Costing!O38,0.0,0.0,0.0,True
+CTD Bars (Godhra),cost_of_sales,Costing!Q38,0.0,0.0,0.0,True
+CTD Bars (Godhra),net_sales,Costing!R38,0.0,-0.0,-0.0,True
+CTD Bars (Godhra),margin,Costing!S38,0.0,-0.0,-0.0,True
+Billets (Awakhal),rm_cost,Costing!F17,276213237.15,276213237.15,0.0,True
+Billets (Awakhal),production_qty,Costing!G17,11666.813,11666.813,0.0,True
+Billets (Awakhal),salaries,Costing!H17,425973.1020960108,425973.1020960108,0.0,True
+Billets (Awakhal),power,Costing!I17,47529764.0,47529764.0,0.0,True
+Billets (Awakhal),stores,Costing!J17,7553065.637219497,7553065.637219497,0.0,True
+Billets (Awakhal),direct_expenses,Costing!K17,6015000.0,6015000.0,0.0,True
+Billets (Awakhal),repairs,Costing!L17,0.0,0.0,0.0,True
+Billets (Awakhal),depreciation,Costing!M17,0.0,0.0,0.0,True
+Billets (Awakhal),factory_oh,Costing!N17,342000.0,342000.0,0.0,True
+Billets (Awakhal),recoveries,Costing!O17,0.0,0.0,0.0,True
+Billets (Awakhal),cost_of_production,Costing!P17,338079039.8893155,338079039.8893155,0.0,True
+Billets (Awakhal),opening_qty,Costing!G40,37.39,37.39,0.0,True
+Billets (Awakhal),opening_value,Costing!H40,845399.1920344731,845399.1920344731,0.0,True
+Billets (Awakhal),closing_qty,Costing!I40,126.633,126.633,0.0,True
+Billets (Awakhal),closing_value,Costing!J40,4516974.888780432,4516974.888780432,0.0,True
+Billets (Awakhal),sold_qty,Costing!K40,11577.57,11577.57,0.0,True
+Billets (Awakhal),cogs,Costing!L40,334407464.19256955,334407464.19256955,0.0,True
+Billets (Awakhal),admin,Costing!M40,1260914.2267729617,1260914.2267729617,0.0,True
+Billets (Awakhal),selling,Costing!N40,1118825.2028081918,1118825.2028081918,0.0,True
+Billets (Awakhal),finance,Costing!O40,3688640.9284908916,3688640.928490891,-4.656612873077393e-10,True
+Billets (Awakhal),cost_of_sales,Costing!Q40,340475844.5506416,340475844.5506416,0.0,True
+Billets (Awakhal),net_sales,Costing!R40,343589931.0,343589931.0,0.0,True
+Billets (Awakhal),margin,Costing!S40,3114086.4493584037,3114086.4493584037,0.0,True
+Billets (Mamsa),rm_cost,Costing!F19,54364675.77228387,54364675.77228387,0.0,True
+Billets (Mamsa),production_qty,Costing!G19,2673.775,2673.775,0.0,True
+Billets (Mamsa),salaries,Costing!H19,47012.36480532969,47012.36480532969,0.0,True
+Billets (Mamsa),power,Costing!I19,15890191.065105688,15890191.065105688,0.0,True
+Billets (Mamsa),stores,Costing!J19,597950.896829657,597950.896829657,0.0,True
+Billets (Mamsa),direct_expenses,Costing!K19,5335911.315084537,5335911.315084537,0.0,True
+Billets (Mamsa),repairs,Costing!L19,0.0,0.0,0.0,True
+Billets (Mamsa),depreciation,Costing!M19,0.0,0.0,0.0,True
+Billets (Mamsa),factory_oh,Costing!N19,20306.24549070761,20306.24549070761,0.0,True
+Billets (Mamsa),recoveries,Costing!O19,0.0,0.0,0.0,True
+Billets (Mamsa),cost_of_production,Costing!P19,76256047.65959978,76256047.65959978,0.0,True
+Billets (Mamsa),opening_qty,Costing!G42,67.165,67.165,0.0,True
+Billets (Mamsa),opening_value,Costing!H42,1771649.0074212737,1771649.0074212737,0.0,True
+Billets (Mamsa),closing_qty,Costing!I42,27.555,27.555,0.0,True
+Billets (Mamsa),closing_value,Costing!J42,984421.8339911727,984421.8339911727,0.0,True
+Billets (Mamsa),sold_qty,Costing!K42,2713.385,2713.385,0.0,True
+Billets (Mamsa),cogs,Costing!L42,77043274.83302988,77043274.83302988,0.0,True
+Billets (Mamsa),admin,Costing!M42,290498.7828208447,290498.7828208447,0.0,True
+Billets (Mamsa),selling,Costing!N42,256558.45825933266,256558.45825933266,0.0,True
+Billets (Mamsa),finance,Costing!O42,849803.2926003315,849803.2926003312,-2.3283064365386963e-10,True
+Billets (Mamsa),cost_of_sales,Costing!Q42,78440135.3667104,78440135.3667104,0.0,True
+Billets (Mamsa),net_sales,Costing!R42,78788807.0,78788807.0,0.0,True
+Billets (Mamsa),margin,Costing!S42,348671.6332896054,348671.6332896054,0.0,True
+TMT Bars (Mamsa),rm_cost,Costing!F21,478032826.7277162,478032826.7277162,0.0,True
+TMT Bars (Mamsa),production_qty,Costing!G21,19842.23,19842.23,0.0,True
+TMT Bars (Mamsa),salaries,Costing!H21,348881.32146918005,348881.32146918005,0.0,True
+TMT Bars (Mamsa),power,Costing!I21,117921973.93489431,117921973.9348943,-1.4901161193847656e-08,True
+TMT Bars (Mamsa),stores,Costing!J21,4437426.194650007,4437426.194650007,0.0,True
+TMT Bars (Mamsa),direct_expenses,Costing!K21,39598088.68491546,39598088.68491546,0.0,True
+TMT Bars (Mamsa),repairs,Costing!L21,0.0,0.0,0.0,True
+TMT Bars (Mamsa),depreciation,Costing!M21,0.0,0.0,0.0,True
+TMT Bars (Mamsa),factory_oh,Costing!N21,150693.75450929237,150693.75450929237,0.0,True
+TMT Bars (Mamsa),recoveries,Costing!O21,0.0,0.0,0.0,True
+TMT Bars (Mamsa),cost_of_production,Costing!P21,640489890.6181545,640489890.6181544,-1.1920928955078125e-07,True
+TMT Bars (Mamsa),opening_qty,Costing!G44,177.755,177.755,0.0,True
+TMT Bars (Mamsa),opening_value,Costing!H44,4787494.076617977,4787494.076617977,0.0,True
+TMT Bars (Mamsa),closing_qty,Costing!I44,1402.045,1402.045,0.0,True
+TMT Bars (Mamsa),closing_value,Costing!J44,50209579.19370555,50209579.193705544,-7.450580596923828e-09,True
+TMT Bars (Mamsa),sold_qty,Costing!K44,18617.940000000002,18617.940000000002,0.0,True
+TMT Bars (Mamsa),cogs,Costing!L44,595067805.5010669,595067805.5010668,-1.1920928955078125e-07,True
+TMT Bars (Mamsa),admin,Costing!M44,2243758.1160532394,2243758.116053239,-4.656612873077393e-10,True
+TMT Bars (Mamsa),selling,Costing!N44,1977525.6754325542,1977525.6754325542,0.0,True
+TMT Bars (Mamsa),finance,Costing!O44,6563676.52626916,6563676.526269157,-2.7939677238464355e-09,True
+TMT Bars (Mamsa),cost_of_sales,Costing!Q44,605852765.8188219,605852765.8188218,-1.1920928955078125e-07,True
+TMT Bars (Mamsa),net_sales,Costing!R44,607295857.0,607295857.0,0.0,True
+TMT Bars (Mamsa),margin,Costing!S44,1443091.181178093,1443091.1811782122,1.1920928955078125e-07,True

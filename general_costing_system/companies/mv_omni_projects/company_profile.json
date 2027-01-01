@@ -1,0 +1,47 @@
+{
+  "company_id": "mv_omni_projects",
+  "company_name": "M V OMNI PROJECTS (INDIA) LIMITED, Ahmedabad",
+  "company_name_gu": "એમ. વી. ઓમની પ્રોજેક્ટ્સ (ઇન્ડિયા) લિમિટેડ, અમદાવાદ",
+  "period_en": "Year not settled - the financial statements, WIP files, previous-year annexure page and both workings say 2016-17, but the cost audit annexure, policy and CRA-3 report say 2017-18, and the annexure repeats the same figures in both year columns (see REVIEW M-YR-01). No year was chosen.",
+  "period_gu": "વર્ષ નક્કી થયું નથી - નાણાકીય પત્રકો, WIP ફાઇલો, ગયા વર્ષના જોડાણનું પાનું અને બંને કાર્યપત્રકો 2016-17 કહે છે, પણ પડતર ઓડિટ જોડાણ, નીતિ અને CRA-3 રિપોર્ટ 2017-18 કહે છે, અને જોડાણ બંને વર્ષનાં ખાનામાં એક જ આંકડા ફરી લખે છે (REVIEW M-YR-01 જુઓ). કોઈ વર્ષ પસંદ કર્યું નથી.",
+  "financial_year": "NOT SETTLED (REVIEW)",
+  "industry": "construction_infrastructure",
+  "method": "construction_project_activity_costing",
+  "mapping": "mapping.json",
+  "data_dir": "data/company_source",
+  "knowledge_base": "knowledge_base",
+  "rules": "rules/company_rules.py",
+  "rule_catalogue": "rules/rules.json",
+  "missing_inputs": [
+    [
+      "Project-wise cost records (project ledgers)",
+      "પ્રોજેક્ટ પ્રમાણે પડતરના રેકોર્ડ (પ્રોજેક્ટ ખાતાવહી)",
+      "The policy says costs are collected project-wise and then clubbed by activity group. Only activity-group totals are in the workings, so project-wise costs cannot be checked.",
+      "નીતિ કહે છે કે પડતર પ્રોજેક્ટ પ્રમાણે ભેગી થાય છે અને પછી પ્રવૃત્તિ જૂથમાં ભેગી થાય છે. કાર્યપત્રકમાં ફક્ત પ્રવૃત્તિ જૂથના કુલ આંકડા છે, તેથી પ્રોજેક્ટ પ્રમાણે પડતર તપાસી શકાતી નથી."
+    ],
+    [
+      "Material-wise quantity and rate (cement, steel, sand, aggregates, pipes)",
+      "માલ પ્રમાણે જથ્થો અને દર (સિમેન્ટ, સ્ટીલ, રેતી, કપચી, પાઇપ)",
+      "The RM & Utilities sheet lists the materials but quantity and amount are blank. Only the total material consumed of each activity group is available.",
+      "RM & Utilities પત્રકમાં માલની યાદી છે પણ જથ્થો અને રકમ ખાલી છે. ફક્ત દરેક પ્રવૃત્તિ જૂથનો કુલ માલ વપરાશ મળે છે."
+    ],
+    [
+      "Service tax returns and VAT returns",
+      "સર્વિસ ટેક્સ રિટર્ન અને VAT રિટર્ન",
+      "Part D6 and Details Req. give service tax and VAT figures, but the returns were not supplied.",
+      "Part D6 અને Details Req.માં સર્વિસ ટેક્સ અને VATના આંકડા છે, પણ રિટર્ન મળ્યાં નથી."
+    ],
+    [
+      "Decision on the reporting year and on which workings workbook is final",
+      "રિપોર્ટના વર્ષ અને કયું કાર્યપત્રક અંતિમ છે તેનો નિર્ણય",
+      "Year labels conflict, and the two workings workbooks differ in 369 cells. No year and no final workbook was chosen by the agent.",
+      "વર્ષનાં લખાણ અલગ છે, અને બે કાર્યપત્રકોમાં 369 ખાનાં અલગ છે. Agentએ કોઈ વર્ષ કે અંતિમ કાર્યપત્રક પસંદ કર્યું નથી."
+    ],
+    [
+      "Previous year cost statements for the 2015-16 column",
+      "2015-16ના ખાના માટે ગયા વર્ષનાં પડતર પત્રકો",
+      "The previous-year annexure page gives 2015-16 revenue by service, but no 2015-16 cost statements were supplied.",
+      "ગયા વર્ષના જોડાણના પાનામાં સેવા પ્રમાણે 2015-16નું વેચાણ છે, પણ 2015-16નાં પડતર પત્રકો મળ્યાં નથી."
+    ]
+  ]
+}

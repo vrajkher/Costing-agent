@@ -1,0 +1,562 @@
+[
+ {
+  "id": "M-SRC-01",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "All source files match SHA256SUMS",
+  "check_gu": "બધી સ્ત્રોત ફાઇલ SHA256SUMS સાથે મળે છે",
+  "source": "data/company_source/SHA256SUMS"
+ },
+ {
+  "id": "M-SRC-02",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "No Excel error cells (#REF!, #VALUE! ...) in the workbooks",
+  "check_gu": "વર્કબુકમાં Excelની ભૂલવાળા ખાનાં (#REF!, #VALUE! ...) નથી",
+  "source": "01, 03, 06, 07, 08, 10"
+ },
+ {
+  "id": "M-FS-01",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Revenue from operations: financial statements = Control column C (output workings)",
+  "check_gu": "કામગીરીમાંથી આવક: નાણાકીય પત્રક = Controlનું C ખાનું (output કાર્યપત્રક)",
+  "source": "FS Profit and loss C7; Control C21"
+ },
+ {
+  "id": "M-FS-02",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Other income: financial statements = Control column C (output workings)",
+  "check_gu": "અન્ય આવક: નાણાકીય પત્રક = Controlનું C ખાનું (output કાર્યપત્રક)",
+  "source": "FS Profit and loss C8; Control C32"
+ },
+ {
+  "id": "M-FS-03",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Construction and project expenses: financial statements = Control column C (output workings)",
+  "check_gu": "બાંધકામ અને પ્રોજેક્ટ ખર્ચ: નાણાકીય પત્રક = Controlનું C ખાનું (output કાર્યપત્રક)",
+  "source": "FS Profit and loss C12; Control C58"
+ },
+ {
+  "id": "M-FS-04",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Changes in inventories of WIP: financial statements = Control column C (output workings)",
+  "check_gu": "WIP સ્ટોકમાં ફેરફાર: નાણાકીય પત્રક = Controlનું C ખાનું (output કાર્યપત્રક)",
+  "source": "FS Profit and loss C13; Control C65"
+ },
+ {
+  "id": "M-FS-05",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Employees benefit expenses: financial statements = Control column C (output workings)",
+  "check_gu": "કર્મચારી લાભ ખર્ચ: નાણાકીય પત્રક = Controlનું C ખાનું (output કાર્યપત્રક)",
+  "source": "FS Profit and loss C14; Control C72"
+ },
+ {
+  "id": "M-FS-06",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Finance costs: financial statements = Control column C (output workings)",
+  "check_gu": "નાણાકીય ખર્ચ: નાણાકીય પત્રક = Controlનું C ખાનું (output કાર્યપત્રક)",
+  "source": "FS Profit and loss C15; Control C84"
+ },
+ {
+  "id": "M-FS-07",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Depreciation: financial statements = Control column C (output workings)",
+  "check_gu": "ઘસારો: નાણાકીય પત્રક = Controlનું C ખાનું (output કાર્યપત્રક)",
+  "source": "FS Profit and loss C16; Control C99"
+ },
+ {
+  "id": "M-FS-08",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Other cost: financial statements = Control column C (output workings)",
+  "check_gu": "અન્ય ખર્ચ: નાણાકીય પત્રક = Controlનું C ખાનું (output કાર્યપત્રક)",
+  "source": "FS Profit and loss C17; Control C172"
+ },
+ {
+  "id": "M-FS-09",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Total expenses: financial statements = Control column C (output workings)",
+  "check_gu": "કુલ ખર્ચ: નાણાકીય પત્રક = Controlનું C ખાનું (output કાર્યપત્રક)",
+  "source": "FS Profit and loss C19; Control C174"
+ },
+ {
+  "id": "M-FS-10",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Profit before tax: financial statements = Control column C (output workings)",
+  "check_gu": "કર પહેલાંનો નફો: નાણાકીય પત્રક = Controlનું C ખાનું (output કાર્યપત્રક)",
+  "source": "FS Profit and loss C21; Control C176"
+ },
+ {
+  "id": "M-FS-11",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Material stock closing: notes = Control C56 (sign ignored)",
+  "check_gu": "માલ સ્ટોક અંતિમ: નોંધ = Control C56 (ચિહ્ન વગર)",
+  "source": "FS NOTES E212; Control C56"
+ },
+ {
+  "id": "M-FS-12",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "WIP closing: notes = Control C64 (sign ignored)",
+  "check_gu": "WIP અંતિમ: નોંધ = Control C64 (ચિહ્ન વગર)",
+  "source": "FS NOTES E213; Control C64"
+ },
+ {
+  "id": "M-FS-13",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "WIP opening: notes = Control C62",
+  "check_gu": "WIP શરૂઆત: નોંધ = Control C62",
+  "source": "FS NOTES F213; Control C62"
+ },
+ {
+  "id": "M-FS-14",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Paid-up capital: balance sheet = annexure D4",
+  "check_gu": "ભરપાઈ થયેલી મૂડી: પાકું સરવૈયું = જોડાણ D4",
+  "source": "FS BALANCE SHEET C7; annexure Part D4 D9"
+ },
+ {
+  "id": "M-FS-15",
+  "scope": "company",
+  "group": "Financial statements",
+  "check_en": "Reserves and surplus: balance sheet = annexure D4",
+  "check_gu": "અનામત અને સરપ્લસ: પાકું સરવૈયું = જોડાણ D4",
+  "source": "FS BALANCE SHEET C8; annexure Part D4 D10"
+ },
+ {
+  "id": "M-SCAN-01",
+  "scope": "company",
+  "group": "Scanned statements",
+  "check_en": "Scanned P&L revenue (page 10, rounded) = financial statements workbook",
+  "check_gu": "સ્કેન કરેલા નફા-નુકસાનની આવક (પાનું 10, રાઉન્ડ) = નાણાકીય પત્રકની વર્કબુક",
+  "source": "02 scan page 10; 01 Profit and loss C7"
+ },
+ {
+  "id": "M-SCAN-02",
+  "scope": "company",
+  "group": "Scanned statements",
+  "check_en": "Scanned P&L profit before tax (page 10, rounded) = financial statements workbook",
+  "check_gu": "સ્કેન કરેલા નફા-નુકસાનનો કર પહેલાંનો નફો (પાનું 10, રાઉન્ડ) = વર્કબુક",
+  "source": "02 scan page 10; 01 Profit and loss C21"
+ },
+ {
+  "id": "M-SCAN-03",
+  "scope": "company",
+  "group": "Scanned statements",
+  "check_en": "Scanned balance sheet inventories (page 9) = notes inventories",
+  "check_gu": "સ્કેન કરેલા પાકા સરવૈયાનો સ્ટોક (પાનું 9) = નોંધનો સ્ટોક",
+  "source": "02 scan page 9; 01 NOTES E212+E213"
+ },
+ {
+  "id": "M-SCAN-04",
+  "scope": "company",
+  "group": "Scanned statements",
+  "check_en": "Scanned note 22 WIP closing (page 25) = WIP workbook total",
+  "check_gu": "સ્કેન કરેલી નોંધ 22નો અંતિમ WIP (પાનું 25) = WIP વર્કબુકનો કુલ",
+  "source": "02 scan page 25; 03 WIP16-17 D59"
+ },
+ {
+  "id": "M-SCAN-05",
+  "scope": "company",
+  "group": "Scanned statements",
+  "check_en": "Scanned PDFs: page counts and text layer",
+  "check_gu": "સ્કેન કરેલી PDF: પાનાંની સંખ્યા અને ટેક્સ્ટ",
+  "source": "02, 04, 05"
+ },
+ {
+  "id": "M-WIP-01",
+  "scope": "company",
+  "group": "WIP",
+  "check_en": "WIP workbook opening total = sum of projects",
+  "check_gu": "WIP વર્કબુકનો શરૂઆતનો કુલ = પ્રોજેક્ટનો સરવાળો",
+  "source": "03 WIP16-17 C59"
+ },
+ {
+  "id": "M-WIP-02",
+  "scope": "company",
+  "group": "WIP",
+  "check_en": "WIP workbook closing total = sum of projects",
+  "check_gu": "WIP વર્કબુકનો અંતિમ કુલ = પ્રોજેક્ટનો સરવાળો",
+  "source": "03 WIP16-17 D59"
+ },
+ {
+  "id": "M-WIP-03",
+  "scope": "company",
+  "group": "WIP",
+  "check_en": "WIP opening total = Control C62",
+  "check_gu": "WIP શરૂઆતનો કુલ = Control C62",
+  "source": "03 C59; 07 Control C62"
+ },
+ {
+  "id": "M-WIP-04",
+  "scope": "company",
+  "group": "WIP",
+  "check_en": "WIP closing total = Control C64 (sign ignored)",
+  "check_gu": "WIP અંતિમ કુલ = Control C64 (ચિહ્ન વગર)",
+  "source": "03 D59; 07 Control C64"
+ },
+ {
+  "id": "M-WIP-05",
+  "scope": "company",
+  "group": "WIP",
+  "check_en": "WIP scan total (A+B+C+D) = CPWD bill amount in WIP workbook F50",
+  "check_gu": "WIP સ્કેનનો કુલ (A+B+C+D) = WIP વર્કબુક F50માં CPWD બિલની રકમ",
+  "source": "04 scan page 3; 03 F50"
+ },
+ {
+  "id": "M-WIP-06",
+  "scope": "company",
+  "group": "WIP",
+  "check_en": "WIP scan parts A + B + C + D = total",
+  "check_gu": "WIP સ્કેનના ભાગ A + B + C + D = કુલ",
+  "source": "04 scan page 3"
+ },
+ {
+  "id": "M-WIP-07",
+  "scope": "company",
+  "group": "WIP",
+  "check_en": "CPWD closing WIP differs from the scanned bill total",
+  "check_gu": "CPWDનો અંતિમ WIP સ્કેન કરેલા બિલના કુલથી અલગ છે",
+  "source": "03 D50, F50, G50, F51"
+ },
+ {
+  "id": "M-WIP-08",
+  "scope": "company",
+  "group": "WIP",
+  "check_en": "Some closing WIP cells are typed as formulas that subtract amounts",
+  "check_gu": "કેટલાક અંતિમ WIP ખાનાં રકમ બાદ કરતા સૂત્ર તરીકે લખેલાં છે",
+  "source": "03 D10, D38, D39, D42"
+ },
+ {
+  "id": "M-CTL-01",
+  "scope": "company",
+  "group": "Control allocation",
+  "check_en": "Output workings: every Control row C = D to M (check column N is zero, tolerance Rs. 1)",
+  "check_gu": "Output કાર્યપત્રક: Controlની દરેક લીટીમાં C = Dથી M (તપાસનું N ખાનું શૂન્ય, મર્યાદા ₹1)",
+  "source": "07 Control Sheet N"
+ },
+ {
+  "id": "M-CTL-02",
+  "scope": "company",
+  "group": "Control allocation",
+  "check_en": "Output workings: Control subtotals, materials consumed, WIP change, total expenses and profit before tax rebuild",
+  "check_gu": "Output કાર્યપત્રક: Controlના પેટા સરવાળા, માલ વપરાશ, WIP ફેરફાર, કુલ ખર્ચ અને કર પહેલાંનો નફો ફરી ગણ્યા",
+  "source": "07 Control Sheet"
+ },
+ {
+  "id": "M-CTL-03",
+  "scope": "company",
+  "group": "Control allocation",
+  "check_en": "Input workings: every Control row C = D to M (check column N is zero, tolerance Rs. 1)",
+  "check_gu": "Input કાર્યપત્રક: Controlની દરેક લીટીમાં C = Dથી M (તપાસનું N ખાનું શૂન્ય, મર્યાદા ₹1)",
+  "source": "06 Control Sheet N"
+ },
+ {
+  "id": "M-CTL-04",
+  "scope": "company",
+  "group": "Control allocation",
+  "check_en": "Input workings: Control subtotals, materials consumed, WIP change, total expenses and profit before tax rebuild",
+  "check_gu": "Input કાર્યપત્રક: Controlના પેટા સરવાળા, માલ વપરાશ, WIP ફેરફાર, કુલ ખર્ચ અને કર પહેલાંનો નફો ફરી ગણ્યા",
+  "source": "06 Control Sheet"
+ },
+ {
+  "id": "M-CST-01",
+  "scope": "company",
+  "group": "Costing",
+  "check_en": "Output workings Costing rebuilt from its Control sheet",
+  "check_gu": "Output કાર્યપત્રકનું Costing તેના Control પત્રકથી ફરી ગણ્યું",
+  "source": "07 Control Sheet; 07 Costing"
+ },
+ {
+  "id": "M-CST-02",
+  "scope": "company",
+  "group": "Costing",
+  "check_en": "Input workings Costing rebuilt from its Control sheet (its own layout)",
+  "check_gu": "Input કાર્યપત્રકનું Costing તેના Control પત્રકથી ફરી ગણ્યું (તેની પોતાની રચના)",
+  "source": "06 Control Sheet; 06 Costing"
+ },
+ {
+  "id": "M-CST-03",
+  "scope": "company",
+  "group": "Annexure",
+  "check_en": "Annexure Part C2 and D1 = rebuilt activity group costing",
+  "check_gu": "જોડાણ Part C2 અને D1 = ફરી ગણેલી પ્રવૃત્તિ જૂથ પડતર",
+  "source": "08 Para C2 sheets, Part D1"
+ },
+ {
+  "id": "M-CST-civil",
+  "scope": "company",
+  "group": "Costing",
+  "check_en": "Margin of Civil Work",
+  "check_gu": "સિવિલ કામનો નફો",
+  "source": "07 Costing row 19; annexure Para C2-Civil"
+ },
+ {
+  "id": "M-CST-roads",
+  "scope": "company",
+  "group": "Costing",
+  "check_en": "Margin of Construction of highways, roads, rails, bridges, etc.",
+  "check_gu": "હાઇવે, રસ્તા, રેલ, પુલ વગેરેનું બાંધકામનો નફો",
+  "source": "07 Costing row 20; annexure Para C2-Roads,Rails"
+ },
+ {
+  "id": "M-CST-pipelines",
+  "scope": "company",
+  "group": "Costing",
+  "check_en": "Margin of Laying of pipelines - Gas, Water",
+  "check_gu": "ગેસ અને પાણીની પાઇપલાઇન નાખવીનો નફો",
+  "source": "07 Costing row 21; annexure Para C2-Gas,Water Pipelines"
+ },
+ {
+  "id": "M-CST-tele",
+  "scope": "company",
+  "group": "Costing",
+  "check_en": "Margin of Tele-Communication",
+  "check_gu": "ટેલિકોમ્યુનિકેશનનો નફો",
+  "source": "07 Costing row 22; annexure Para C2-Tele"
+ },
+ {
+  "id": "M-CST-canals",
+  "scope": "company",
+  "group": "Costing",
+  "check_en": "Margin of Canals",
+  "check_gu": "નહેરોનો નફો",
+  "source": "07 Costing row 23; annexure Para C2-Canals"
+ },
+ {
+  "id": "M-REC-01",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Cost profit + items not relating to costing = profit before tax of financial statements",
+  "check_gu": "પડતરનો નફો + પડતરમાં ન ગણેલી બાબતો = નાણાકીય પત્રકનો કર પહેલાંનો નફો",
+  "source": "07 Costing L24, L27; 01 Profit and loss C21"
+ },
+ {
+  "id": "M-REC-02",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Reconciliation items listed = Control D231 total",
+  "check_gu": "પડતરમાં ન ગણેલી બાબતોની યાદી = Control D231 કુલ",
+  "source": "07 Control D216:D229, D231"
+ },
+ {
+  "id": "M-REC-03",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Company reconciliation check in the output workings (Costing L31)",
+  "check_gu": "Output કાર્યપત્રકમાં કંપનીની મેળવણી તપાસ (Costing L31)",
+  "source": "07 Costing L28, L30, L31"
+ },
+ {
+  "id": "M-REC-04",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Company reconciliation check in the input workings (Costing J31)",
+  "check_gu": "Input કાર્યપત્રકમાં કંપનીની મેળવણી તપાસ (Costing J31)",
+  "source": "06 Costing J28, J30, J31"
+ },
+ {
+  "id": "M-REC-05",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Annexure D2 check (D35): D2 financial profit - Control C178",
+  "check_gu": "જોડાણ D2ની તપાસ (D35): D2નો નાણાકીય નફો - Control C178",
+  "source": "08 Part D2 D32, D34, D35"
+ },
+ {
+  "id": "M-REC-06",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Annexure D2 lines add up to D2 financial profit",
+  "check_gu": "જોડાણ D2ની લીટીઓનો સરવાળો D2ના નાણાકીય નફા જેટલો",
+  "source": "08 Part D2 D9:D32"
+ },
+ {
+  "id": "M-REC-07",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Annexure D1 total margin = D2 cost profit",
+  "check_gu": "જોડાણ D1નો કુલ નફો = D2નો પડતર નફો",
+  "source": "08 Part D1 E19; Part D2 D9"
+ },
+ {
+  "id": "M-REC-08",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Annexure D1 total margin = rebuilt cost profit",
+  "check_gu": "જોડાણ D1નો કુલ નફો = ફરી ગણેલો પડતર નફો",
+  "source": "08 Part D1 E19"
+ },
+ {
+  "id": "M-WRK-01",
+  "scope": "company",
+  "group": "Workings versions",
+  "check_en": "Input workings (06) and output workings (07) differ",
+  "check_gu": "Input કાર્યપત્રક (06) અને output કાર્યપત્રક (07) અલગ છે",
+  "source": "06 and 07, all sheets"
+ },
+ {
+  "id": "M-WRK-02",
+  "scope": "company",
+  "group": "Workings versions",
+  "check_en": "Annexure external link names the workings file",
+  "check_gu": "જોડાણની બહારની લિંક કાર્યપત્રકની ફાઇલનું નામ આપે છે",
+  "source": "08 externalLinks"
+ },
+ {
+  "id": "M-WRK-03",
+  "scope": "company",
+  "group": "Workings versions",
+  "check_en": "Workings workbooks keep old external links, some to another company",
+  "check_gu": "કાર્યપત્રકોમાં જૂની બહારની લિંક છે, કેટલીક બીજી કંપનીની",
+  "source": "06, 07 externalLinks"
+ },
+ {
+  "id": "M-YR-01",
+  "scope": "company",
+  "group": "Year",
+  "check_en": "Year labels conflict between the financial statements / workings (2016-17) and the annexure / policy / CRA-3 (2017-18)",
+  "check_gu": "નાણાકીય પત્રકો / કાર્યપત્રકો (2016-17) અને જોડાણ / નીતિ / CRA-3 (2017-18)નાં વર્ષનાં લખાણ અલગ છે",
+  "source": "07c_year_labels.csv"
+ },
+ {
+  "id": "M-YR-02",
+  "scope": "company",
+  "group": "Year",
+  "check_en": "Annexure Part A4 shows the same revenue in the 2017-18 and 2016-17 columns",
+  "check_gu": "જોડાણ Part A4માં 2017-18 અને 2016-17 બંને ખાનામાં એક જ આવક છે",
+  "source": "08 Part A 4 G10:H14"
+ },
+ {
+  "id": "M-YR-03",
+  "scope": "company",
+  "group": "Year",
+  "check_en": "Annexure Part A4 previous-year column (H) = previous-year annexure page 2016-17 column",
+  "check_gu": "જોડાણ Part A4નું ગયા વર્ષનું ખાનું (H) = ગયા વર્ષના જોડાણના પાનાનું 2016-17 ખાનું",
+  "source": "08 Part A 4 H10:H14; 05 page 1"
+ },
+ {
+  "id": "M-YR-04",
+  "scope": "company",
+  "group": "Year",
+  "check_en": "Annexure Part A4 current column (G, headed 2017-18) = previous-year annexure page 2016-17 column",
+  "check_gu": "જોડાણ Part A4નું ચાલુ ખાનું (G, 2017-18 લખેલું) = ગયા વર્ષના જોડાણના પાનાનું 2016-17 ખાનું",
+  "source": "08 Part A 4 G10:G14; 05 page 1"
+ },
+ {
+  "id": "M-YR-05",
+  "scope": "company",
+  "group": "Year",
+  "check_en": "Service tax turnover is the same in both annexure columns, and the heading says Apr to June 17 for 2017-18",
+  "check_gu": "સર્વિસ ટેક્સ ટર્નઓવર જોડાણનાં બંને ખાનામાં સરખો છે, અને મથાળું 2017-18 માટે એપ્રિલથી જૂન 17 કહે છે",
+  "source": "08 Part A 4 C26, G26, H26, A28; 05 page 1"
+ },
+ {
+  "id": "M-YR-06",
+  "scope": "company",
+  "group": "Year",
+  "check_en": "Hidden Stock-in-hand sheet is headed 1-Apr-2014 to 31-Mar-2015",
+  "check_gu": "છુપાયેલા Stock-in-hand પત્રકનું મથાળું 1-Apr-2014 થી 31-Mar-2015 છે",
+  "source": "06 and 07 Stock-in-hand B3, C38, D38"
+ },
+ {
+  "id": "M-YR-07",
+  "scope": "company",
+  "group": "Year",
+  "check_en": "Details Req. sheet is headed 1st April 2015 to 31st March 2017 and has 2015-16 and 2016-17 columns",
+  "check_gu": "Details Req. પત્રકનું મથાળું 1 એપ્રિલ 2015 થી 31 માર્ચ 2017 છે અને તેમાં 2015-16 અને 2016-17નાં ખાનાં છે",
+  "source": "07 ' Details Req.' A3, C8, D8"
+ },
+ {
+  "id": "M-QTY-civil",
+  "scope": "company",
+  "group": "Project counts",
+  "check_en": "Number of projects, Civil Work: Details Req. 2016-17 = annexure C1 both columns",
+  "check_gu": "પ્રોજેક્ટની સંખ્યા, સિવિલ કામ: Details Req. 2016-17 = જોડાણ C1નાં બંને ખાનાં",
+  "source": "07 ' Details Req.' D9; 08 Part C1"
+ },
+ {
+  "id": "M-QTY-roads",
+  "scope": "company",
+  "group": "Project counts",
+  "check_en": "Number of projects, Construction of highways, roads, rails, bridges, etc.: Details Req. 2016-17 = annexure C1 both columns",
+  "check_gu": "પ્રોજેક્ટની સંખ્યા, હાઇવે, રસ્તા, રેલ, પુલ વગેરેનું બાંધકામ: Details Req. 2016-17 = જોડાણ C1નાં બંને ખાનાં",
+  "source": "07 ' Details Req.' D10; 08 Part C1"
+ },
+ {
+  "id": "M-QTY-pipelines",
+  "scope": "company",
+  "group": "Project counts",
+  "check_en": "Number of projects, Laying of pipelines - Gas, Water: Details Req. 2016-17 = annexure C1 both columns",
+  "check_gu": "પ્રોજેક્ટની સંખ્યા, ગેસ અને પાણીની પાઇપલાઇન નાખવી: Details Req. 2016-17 = જોડાણ C1નાં બંને ખાનાં",
+  "source": "07 ' Details Req.' D11; 08 Part C1"
+ },
+ {
+  "id": "M-QTY-tele",
+  "scope": "company",
+  "group": "Project counts",
+  "check_en": "Number of projects, Tele-Communication: Details Req. 2016-17 = annexure C1 both columns",
+  "check_gu": "પ્રોજેક્ટની સંખ્યા, ટેલિકોમ્યુનિકેશન: Details Req. 2016-17 = જોડાણ C1નાં બંને ખાનાં",
+  "source": "07 ' Details Req.' D12; 08 Part C1"
+ },
+ {
+  "id": "M-QTY-canals",
+  "scope": "company",
+  "group": "Project counts",
+  "check_en": "Number of projects, Canals: Details Req. 2016-17 = annexure C1 both columns",
+  "check_gu": "પ્રોજેક્ટની સંખ્યા, નહેરો: Details Req. 2016-17 = જોડાણ C1નાં બંને ખાનાં",
+  "source": "07 ' Details Req.' D13; 08 Part C1"
+ },
+ {
+  "id": "M-POL-01",
+  "scope": "company",
+  "group": "Policy",
+  "check_en": "Gas and water pipelines get no allocated administrative or finance overhead, and no direct administrative overhead",
+  "check_gu": "ગેસ અને પાણીની પાઇપલાઇનને વહીવટી કે નાણાકીય ઉપરી ખર્ચની વહેંચણી મળતી નથી, અને સીધો વહીવટી ખર્ચ પણ નથી",
+  "source": "07 Costing D21, E21, H21, I21; policy A3 C29"
+ },
+ {
+  "id": "M-POL-02",
+  "scope": "company",
+  "group": "Policy",
+  "check_en": "Typed numbers beside the margin rows of the output workings",
+  "check_gu": "Output કાર્યપત્રકની નફાની લીટીઓ બાજુમાં લખેલા આંકડા",
+  "source": "07 Costing M21, M22"
+ },
+ {
+  "id": "M-POL-03",
+  "scope": "company",
+  "group": "Materials",
+  "check_en": "Material-wise quantities are blank in RM & Utilities",
+  "check_gu": "RM & Utilitiesમાં માલ પ્રમાણે જથ્થો ખાલી છે",
+  "source": "07 RM & Utilities E10:G14"
+ },
+ {
+  "id": "M-TAX-01",
+  "scope": "company",
+  "group": "Indirect taxes",
+  "check_en": "Part D6 indirect tax figures and Details Req. D6 figures",
+  "check_gu": "Part D6ના પરોક્ષ કરના આંકડા અને Details Req.ના D6 આંકડા",
+  "source": "08 Part D6; 07 ' Details Req.' E31:G45"
+ },
+ {
+  "id": "M-CRA-01",
+  "scope": "company",
+  "group": "Report",
+  "check_en": "CRA-3 report names the company and the activities",
+  "check_gu": "CRA-3 રિપોર્ટ કંપની અને પ્રવૃત્તિઓનું નામ આપે છે",
+  "source": "09 CRA-3"
+ }
+]

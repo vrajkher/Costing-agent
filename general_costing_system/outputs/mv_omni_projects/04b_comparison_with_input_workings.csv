@@ -1,0 +1,56 @@
+source,service,field,cell,company,rebuilt,diff,match
+06 input workings,Civil Work,cost_of_operations,Costing row 7,1347369421.29,1347369421.29,0.0,True
+06 input workings,Civil Work,admin,Costing row 19,37246908.2602,37246908.2602,0.0,True
+06 input workings,Civil Work,selling_direct,Costing row 19,36454810.0,36454810.0,0.0,True
+06 input workings,Civil Work,selling_alloc,Costing row 19,1266610.892,1266610.892,0.0,True
+06 input workings,Civil Work,finance,Costing row 19,48286295.0352,48286295.0352,0.0,True
+06 input workings,Civil Work,sales,Costing row 19,1821720105.0,1821720105.0,0.0,True
+06 input workings,Civil Work,cost_of_sales,Costing row 19,1470624045.4774,1470624045.4775,0.0,True
+06 input workings,Civil Work,margin,Costing row 19,351096059.5226,351096059.5225,-0.0,True
+06 input workings,Civil Work,employees,Costing row 7,23152900.6,23152900.6,0.0,True
+06 input workings,Civil Work,repairs,Costing row 7,4239778.0,4239778.0,0.0,True
+06 input workings,Civil Work,depreciation,Costing row 7,23927957.9836,23927957.9836,0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",cost_of_operations,Costing row 8,188127078.51,188127078.51,0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",admin,Costing row 20,5200616.7899,5200616.7899,0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",selling_direct,Costing row 20,5608430.0,5608430.0,0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",selling_alloc,Costing row 20,191095.0633,191095.0633,0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",finance,Costing row 20,6741996.2733,6741996.2733,0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",sales,Costing row 20,274845038.0,274845038.0,0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",cost_of_sales,Costing row 20,205869216.6364,205869216.6364,0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",margin,Costing row 20,68975821.3636,68975821.3636,-0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",employees,Costing row 8,3735510.0,3735510.0,0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",repairs,Costing row 8,6117383.55,6117383.55,0.0,True
+06 input workings,"Construction of highways, roads, rails, bridges, etc.",depreciation,Costing row 8,3132111.0,3132111.0,0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",cost_of_operations,Costing row 9,1636020806.1164,1636020806.1164,0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",admin,Costing row 21,45226435.9829,45226435.9829,0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",selling_direct,Costing row 21,0.0,0.0,0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",selling_alloc,Costing row 21,1175158.4829,1175158.483,0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",finance,Costing row 21,58630826.9132,58630826.9132,0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",sales,Costing row 21,1690187451.0,1690187451.0,0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",cost_of_sales,Costing row 21,1741053227.4955,1741053227.4955,0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",margin,Costing row 21,-50865776.4955,-50865776.4955,-0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",employees,Costing row 9,0.0,0.0,0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",repairs,Costing row 9,0.0,0.0,0.0,True
+06 input workings,"Laying of pipelines - Gas, Water",depreciation,Costing row 9,12223.1164,12223.1164,0.0,True
+06 input workings,Tele-Communication,cost_of_operations,Costing row 10,135930036.203,135930036.203,0.0,True
+06 input workings,Tele-Communication,admin,Costing row 22,3757672.9205,3757672.9205,0.0,True
+06 input workings,Tele-Communication,selling_direct,Costing row 22,2336840.0,2336840.0,0.0,True
+06 input workings,Tele-Communication,selling_alloc,Costing row 22,80422.222,80422.222,0.0,True
+06 input workings,Tele-Communication,finance,Costing row 22,4871386.9623,4871386.9623,0.0,True
+06 input workings,Tele-Communication,sales,Costing row 22,115668339.5,115668339.5,0.0,True
+06 input workings,Tele-Communication,cost_of_sales,Costing row 22,146976358.3077,146976358.3077,0.0,True
+06 input workings,Tele-Communication,margin,Costing row 22,-31308018.8077,-31308018.8077,-0.0,True
+06 input workings,Tele-Communication,employees,Costing row 10,2338655.0,2338655.0,0.0,True
+06 input workings,Tele-Communication,repairs,Costing row 10,222738.59,222738.59,0.0,True
+06 input workings,Tele-Communication,depreciation,Costing row 10,1308541.0,1308541.0,0.0,True
+06 input workings,Canals,cost_of_operations,Costing row 11,101167194.864,101167194.864,0.0,True
+06 input workings,Canals,admin,Costing row 23,2796683.0525,2796683.0525,0.0,True
+06 input workings,Canals,selling_direct,Costing row 23,2336840.0,2336840.0,0.0,True
+06 input workings,Canals,selling_alloc,Costing row 23,69812.3397,69812.3397,0.0,True
+06 input workings,Canals,finance,Costing row 23,3625575.0961,3625575.0961,0.0,True
+06 input workings,Canals,sales,Costing row 23,100408534.0,100408534.0,0.0,True
+06 input workings,Canals,cost_of_sales,Costing row 23,109996105.3524,109996105.3524,0.0,True
+06 input workings,Canals,margin,Costing row 23,-9587571.3524,-9587571.3524,-0.0,True
+06 input workings,Canals,employees,Costing row 11,1838858.0,1838858.0,0.0,True
+06 input workings,Canals,repairs,Costing row 11,201012.0,201012.0,0.0,True
+06 input workings,Canals,depreciation,Costing row 11,1245631.0,1245631.0,0.0,True

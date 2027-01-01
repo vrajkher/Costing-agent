@@ -1,0 +1,25 @@
+where,file,label
+Financial statements workbook: Profit and loss!A2,01_input_financial_statements_fy2016_17.xlsx,"STATEMENT OF PROFIT & LOSS FOR THE YEAR ENDED 31ST MARCH, 2017."
+Financial statements workbook: BALANCE SHEET!A2,01_input_financial_statements_fy2016_17.xlsx,"BALANCE SHEET AS AT 31ST MARCH, 2017."
+Input workings: Control Sheet!B3,06_input_costing_workings.xlsx,For the year ending 31st March 2017
+Input workings: Costing!A3,06_input_costing_workings.xlsx,For the year ending 31st March 2017
+"Input workings, hidden sheet: Stock-in-hand!B3",06_input_costing_workings.xlsx,1-Apr-2014 to 31-Mar-2015
+Input workings:  Details Req.!A3,06_input_costing_workings.xlsx,"For the Year : 1st April, 2015  to  31st March, 2017"
+Output workings: Control Sheet!B3,07_output_costing_workings.xlsx,For the year ending 31st March 2017
+Output workings: Costing!A3,07_output_costing_workings.xlsx,For the year ending 31st March 2017
+"Output workings, hidden sheet: Stock-in-hand!B3",07_output_costing_workings.xlsx,1-Apr-2014 to 31-Mar-2015
+Output workings:  Details Req.!A3,07_output_costing_workings.xlsx,"For the Year : 1st April, 2015  to  31st March, 2017"
+Annexure: Part A 4!A3,08_output_cost_audit_annexure.xlsx,"For the Year : 1st April, 2017  to  31st March, 2018"
+Annexure current-year column: Part A 4!G8,08_output_cost_audit_annexure.xlsx,2017-18  (Rs.)
+Annexure previous-year column: Part A 4!H8,08_output_cost_audit_annexure.xlsx,2016-17  (Rs.)
+Annexure D2 current-year column: Part D2!D7,08_output_cost_audit_annexure.xlsx,2017-18 (Rs.)
+Policy: Part A1!B2,10_output_annexure_a1_a2_a3_policy.xlsx,For the Year 2017-18
+Policy reporting year start: Part A1!C29,10_output_annexure_a1_a2_a3_policy.xlsx,01-04-2017
+Policy reporting year end: Part A1!C33,10_output_annexure_a1_a2_a3_policy.xlsx,31-03-2018
+Form CRA-3 report text,09_output_cost_audit_report_cra3.doc,year 2017-18
+Form CRA-3 date,09_output_cost_audit_report_cra3.doc,"1st  day of September, 2018"
+"Previous year annexure PDF, page 1 (text layer)",05_input_previous_year_annexure_part_a4_2016_17.pdf,"1st April, 2016 to 31st March, 2017"
+"Previous year annexure PDF, title",05_input_previous_year_annexure_part_a4_2016_17.pdf,not read
+"Audited financial statements scan, page 10 heading (read visually)",02_input_audited_financial_statements_scan_fy2016_17.pdf,"STATEMENT OF PROFIT & LOSS FOR THE YEAR ENDED 31ST MARCH, 2017"
+"WIP scan, page 1 heading (read visually)",04_input_wip_scan_31_03_2017_iiidem_dwarka.pdf,WIP AS ON 31.03.2017
+"WIP workbook, sheet name",03_input_wip_projectwise_16_17.xlsx,WIP16-17

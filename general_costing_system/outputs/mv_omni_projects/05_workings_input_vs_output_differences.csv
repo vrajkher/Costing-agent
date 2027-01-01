@@ -1,0 +1,370 @@
+sheet,cell,row_label,input_workings,output_workings,input_formula,output_formula
+Control Sheet,E70,- Contribution to PF & Other Funds,,1932638.3267995142,,=$C$70/$C$69*E69
+Control Sheet,F70,- Contribution to PF & Other Funds,,323993.7078937666,,=$C$70/$C$69*F69
+Control Sheet,G70,- Contribution to PF & Other Funds,,0,,=$C$70/$C$69*G69
+Control Sheet,H70,- Contribution to PF & Other Funds,,0,,=$C$70/$C$69*H69
+Control Sheet,I70,- Contribution to PF & Other Funds,,202839.64035280232,,=$C$70/$C$69*I69
+Control Sheet,J70,- Contribution to PF & Other Funds,,150249.50063112518,,=$C$70/$C$69*J69
+Control Sheet,K70,- Contribution to PF & Other Funds,5366101,2756379.824322792,,=$C$70/$C$69*K69
+Control Sheet,E72,Sub Total,23152900.6,25085538.926799517,=SUM(E69:E71),=SUM(E69:E71)
+Control Sheet,F72,Sub Total,3735510,4059503.7078937665,=SUM(F69:F71),=SUM(F69:F71)
+Control Sheet,I72,Sub Total,2338655,2541494.6403528024,=SUM(I69:I71),=SUM(I69:I71)
+Control Sheet,J72,Sub Total,1838858,1989107.5006311252,=SUM(J69:J71),=SUM(J69:J71)
+Control Sheet,K72,Sub Total,37916134,35306412.82432279,=SUM(K69:K71),=SUM(K69:K71)
+Control Sheet,E82,- Other Borrowing Cost,19514356,,=4282854+6758365+8473137,
+Control Sheet,F82,- Other Borrowing Cost,6399930,,=746439+1802065+3851426,
+Control Sheet,I82,- Other Borrowing Cost,2664187,,=38566+167980+146786+2310855,
+Control Sheet,J82,- Other Borrowing Cost,770284,,,
+Control Sheet,M82,- Other Borrowing Cost,0,29348759,,=+C82
+Control Sheet,N82,- Other Borrowing Cost,2,0,=C82-SUM(D82:M82),=C82-SUM(D82:M82)
+Control Sheet,E84,Sub Total,19514356,0,=SUM(E76:E83),=SUM(E76:E83)
+Control Sheet,F84,Sub Total,6399930,0,=SUM(F76:F83),=SUM(F76:F83)
+Control Sheet,I84,Sub Total,2664187,0,=SUM(I76:I83),=SUM(I76:I83)
+Control Sheet,J84,Sub Total,770284,0,=SUM(J76:J83),=SUM(J76:J83)
+Control Sheet,M84,Sub Total,141717436.76,171066195.76,=SUM(M76:M83),=SUM(M76:M83)
+Control Sheet,N84,Sub Total,2,0,=SUM(N76:N83),=SUM(N76:N83)
+Control Sheet,E93,- Vehicle,7637326,,,
+Control Sheet,F93,- Vehicle,1149164,,,
+Control Sheet,I93,- Vehicle,482313,,,
+Control Sheet,J93,- Vehicle,419403,,,
+Control Sheet,K93,- Vehicle,0,9688205.763431858,,=C93
+Control Sheet,N93,- Vehicle,-0.2365681417286396,0,=C93-SUM(D93:M93),=C93-SUM(D93:M93)
+Control Sheet,E99,Sub Total,23927957.983649213,16290631.983649213,=SUM(E87:E98),=SUM(E87:E98)
+Control Sheet,F99,Sub Total,3132111,1982947,=SUM(F87:F98),=SUM(F87:F98)
+Control Sheet,I99,Sub Total,1308541,826228,=SUM(I87:I98),=SUM(I87:I98)
+Control Sheet,J99,Sub Total,1245631,826228,=SUM(J87:J98),=SUM(J87:J98)
+Control Sheet,K99,Sub Total,6930426.995989086,16618632.759420944,=SUM(K87:K98),=SUM(K87:K98)
+Control Sheet,N99,Sub Total,-0.3455566484481096,-0.10898850671947002,=SUM(N87:N98),=SUM(N87:N98)
+Control Sheet,E115,- Vehicles & Others ,2316578,,=2068037+248541,
+Control Sheet,F115,- Vehicles & Others ,2049021,,=1297283+751738,
+Control Sheet,I115,- Vehicles & Others ,33399,,=18160+15239,
+Control Sheet,K115,- Vehicles & Others ,0,4398998.390000001,,=+C115
+Control Sheet,N115,- Vehicles & Others ,0.39000000059604645,0,=C115-SUM(D115:M115),=C115-SUM(D115:M115)
+Control Sheet,E116,Sub Total,4239778,1923200,=SUM(E113:E115),=SUM(E113:E115)
+Control Sheet,F116,Sub Total,6117383.55,4068362.55,=SUM(F113:F115),=SUM(F113:F115)
+Control Sheet,I116,Sub Total,222738.59,189339.59,=SUM(I113:I115),=SUM(I113:I115)
+Control Sheet,K116,Sub Total,0,4398998.390000001,=SUM(K113:K115),=SUM(K113:K115)
+Control Sheet,N116,Sub Total,0.2500000009313226,-0.13999999966472387,=SUM(N113:N115),=SUM(N113:N115)
+Control Sheet,E128,Electricity exps.,2230642,,,
+Control Sheet,F128,Electricity exps.,154011,,,
+Control Sheet,I128,Electricity exps.,35705,,,
+Control Sheet,K128,Electricity exps.,0,2420358.46,,=C128
+Control Sheet,N128,Electricity exps.,0.4599999999627471,0,=C128-SUM(D128:M128),=C128-SUM(D128:M128)
+Control Sheet,E129,Fuel - Admin Vehicles,2525481,,=596929+650723+1277829,
+Control Sheet,F129,Fuel - Admin Vehicles,843396,,,
+Control Sheet,K129,Fuel - Admin Vehicles,0,3368877.16,,=C129
+Control Sheet,N129,Fuel - Admin Vehicles,0.1600000001490116,0,=C129-SUM(D129:M129),=C129-SUM(D129:M129)
+Control Sheet,E132,Legal & Professional Fees,4465945,,=849945+132639+228361+255000+3000000,
+Control Sheet,F132,Legal & Professional Fees,910446,,=286800+121946+417288+84412,
+Control Sheet,I132,Legal & Professional Fees,273840,,=35040+2000+800+236000,
+Control Sheet,K132,Legal & Professional Fees,3903021,9553252,,=+C132
+Control Sheet,E140,Rent,2663803,,=1751303+671000+241500,
+Control Sheet,F140,Rent,1166376,,=7500+1158876,
+Control Sheet,I140,Rent,85800,,,
+Control Sheet,K140,Rent,4285800,8201779,,
+Control Sheet,E141,Rates & Taxes,3544095,,=507084+26038+3010973,
+Control Sheet,F141,Rates & Taxes,867960,,=359590+508370,
+Control Sheet,I141,Rates & Taxes,76912,,=314+76598,
+Control Sheet,J141,Rates & Taxes,158472,,,
+Control Sheet,K141,Rates & Taxes,443461,5090900,,=+C141
+Control Sheet,E172,Sub Total,60545414,42798870,=E103+E110+E116+E118+SUM(E121:E171),=E103+E110+E116+E118+SUM(E121:E171)
+Control Sheet,F172,Sub Total,16794653.55,10803443.55,=F103+F110+F116+F118+SUM(F121:F171),=F103+F110+F116+F118+SUM(F121:F171)
+Control Sheet,I172,Sub Total,5325829.59,4820173.59,=I103+I110+I116+I118+SUM(I121:I171),=I103+I110+I116+I118+SUM(I121:I171)
+Control Sheet,J172,Sub Total,2738253,2579781,=J103+J110+J116+J118+SUM(J121:J171),=J103+J110+J116+J118+SUM(J121:J171)
+Control Sheet,K172,Sub Total,49668779.01,74070662.02000001,=K103+K110+K116+K118+SUM(K121:K171),=K103+K110+K116+K118+SUM(K121:K171)
+Control Sheet,N172,Sub Total,0.74000000115484,-0.26999999955296516,=N103+N110+N116+N118+SUM(N121:N171),=N103+N110+N116+N118+SUM(N121:N171)
+Control Sheet,E174,Total Expenses,1423257968.290049,1380292380.6168487,=+E58+E65+E72+E84+E99+E172,=+E58+E65+E72+E84+E99+E172
+Control Sheet,F174,Total Expenses,204102627.51,190886317.21789375,=+F58+F65+F72+F84+F99+F172,=+F58+F65+F72+F84+F99+F172
+Control Sheet,I174,Total Expenses,141403320.203,137954003.8433528,=+I58+I65+I72+I84+I99+I172,=+I58+I65+I72+I84+I99+I172
+Control Sheet,J174,Total Expenses,104501120.864,103303211.36463112,=+J58+J65+J72+J84+J99+J172,=+J58+J65+J72+J84+J99+J172
+Control Sheet,K174,Total Expenses,94515340.00598907,125995707.60374375,=+K58+K65+K72+K84+K99+K172,=+K58+K65+K72+K84+K99+K172
+Control Sheet,M174,Total Expenses,141929894.76,171278653.76,=+M58+M65+M72+M84+M99+M172,=+M58+M65+M72+M84+M99+M172
+Control Sheet,N174,Total Expenses,2.2110432283952832,-0.5623886305838823,=+N58+N65+N72+N84+N99+N172,=+N58+N65+N72+N84+N99+N172
+Control Sheet,E176,Profit Before Tax,402951551.7099509,445917139.3831513,=E21+E32-E174,=E21+E32-E174
+Control Sheet,F176,Profit Before Tax,70767410.49000001,83983720.78210625,=F21+F32-F174,=F21+F32-F174
+Control Sheet,I176,Profit Before Tax,-25734980.70300001,-22285664.343352795,=I21+I32-I174,=I21+I32-I174
+Control Sheet,J176,Profit Before Tax,-4024256.8639999926,-2826347.3646311164,=J21+J32-J174,=J21+J32-J174
+Control Sheet,K176,Profit Before Tax,-94228317.00598907,-125708684.60374375,=K21+K32-K174,=K21+K32-K174
+Control Sheet,M176,Profit Before Tax,-122156080.27999999,-151504839.28,=M21+M32-M174,=M21+M32-M174
+Control Sheet,N176,Profit Before Tax,-2.071043242700398,0.7023886162787676,=N21+N32-N174,=N21+N32-N174
+Control Sheet,K177,,,-91618596.60374375,,=K176+K205
+Control Sheet,M177,,,-122156082.28,,=M176+K208
+Control Sheet,C178,Profit/(Loss) as per P&L,262019645.15948033,262019645.1594802,=SUM(D176:N176),=SUM(D176:N176)
+Control Sheet,C179,control to be zero,-1.1920928955078125e-06,-1.0728836059570312e-06,=+C176-C178,=+C176-C178
+Control Sheet,E185,Direct Employees Cost,23152900.6,25085538.926799517,=E72,=E72
+Control Sheet,F185,Direct Employees Cost,3735510,4059503.7078937665,=F72,=F72
+Control Sheet,I185,Direct Employees Cost,2338655,2541494.6403528024,=I72,=I72
+Control Sheet,J185,Direct Employees Cost,1838858,1989107.5006311252,=J72,=J72
+Control Sheet,K185,Direct Employees Cost,31065923.6,33675644.77567721,=SUM(E185:J185),=SUM(E185:J185)
+Control Sheet,E188,Repairs and Maintenance,4239778,1923200,=E116,=E116
+Control Sheet,F188,Repairs and Maintenance,6117383.55,4068362.55,=F116,=F116
+Control Sheet,I188,Repairs and Maintenance,222738.59,189339.59,=I116,=I116
+Control Sheet,K188,Repairs and Maintenance,10780912.14,6381914.14,=SUM(E188:J188),=SUM(E188:J188)
+Control Sheet,E192,Depreciation/Amortisation,23927957.983649213,16290631.983649213,=E99,=E99
+Control Sheet,F192,Depreciation/Amortisation,3132111,1982947,=F99,=F99
+Control Sheet,I192,Depreciation/Amortisation,1308541,826228,=I99,=I99
+Control Sheet,J192,Depreciation/Amortisation,1245631,826228,=J99,=J99
+Control Sheet,K192,Depreciation/Amortisation,29626464.10008757,19938258.10008757,=SUM(E192:J192),=SUM(E192:J192)
+Control Sheet,E195,Total Cost,1347369421.290049,1339348155.616849,=SUM(E183:E194),=SUM(E183:E194)
+Control Sheet,F195,Total Cost,188127078.51,185252887.21789375,=SUM(F183:F194),=SUM(F183:F194)
+Control Sheet,I195,Total Cost,135930036.203,135617163.8433528,=SUM(I183:I194),=SUM(I183:I194)
+Control Sheet,J195,Total Cost,101167194.864,100898041.36463112,=SUM(J183:J194),=SUM(J183:J194)
+Control Sheet,K195,Total Cost,3408614536.9834876,3397137054.159165,=SUM(K183:K194),=SUM(K183:K194)
+Control Sheet,B197,Selling Overheads (Direct):,Selling Overheads (Direct):,Administrative Overheads - Direct,,
+Control Sheet,B198,VAT,VAT,- Depreciation on Vehicle,,
+Control Sheet,E198,VAT,36454810,7637326,=+E139,
+Control Sheet,F198,VAT,5608430,1149164,=+F139,
+Control Sheet,G198,VAT,0,,=+G139,
+Control Sheet,H198,VAT,0,,=+H139,
+Control Sheet,I198,VAT,2336840,482313,=+I139,
+Control Sheet,J198,VAT,2336840,419403,=+J139,
+Control Sheet,K198,VAT,,9688206,,=SUM(E198:J198)
+Control Sheet,B199,Tender Fees,Tender Fees,- Electricity exps.,,
+Control Sheet,E199,Tender Fees,0,2230642,=+E142,
+Control Sheet,F199,Tender Fees,0,154011,=+F142,
+Control Sheet,G199,Tender Fees,0,,=+G142,
+Control Sheet,H199,Tender Fees,0,,=+H142,
+Control Sheet,I199,Tender Fees,0,35705,=+I142,
+Control Sheet,J199,Tender Fees,0,,=+J142,
+Control Sheet,K199,Tender Fees,,2420358,,=SUM(E199:J199)
+Control Sheet,B200,- Fuel - Admin Vehicles,,- Fuel - Admin Vehicles,,
+Control Sheet,E200,- Fuel - Admin Vehicles,36454810,2525481,=+E198+E199,=596929+650723+1277829
+Control Sheet,F200,- Fuel - Admin Vehicles,5608430,843396,=+F198+F199,
+Control Sheet,G200,- Fuel - Admin Vehicles,0,,=+G198+G199,
+Control Sheet,H200,- Fuel - Admin Vehicles,0,,=+H198+H199,
+Control Sheet,I200,- Fuel - Admin Vehicles,2336840,,=+I198+I199,
+Control Sheet,J200,- Fuel - Admin Vehicles,2336840,,=+J198+J199,
+Control Sheet,K200,- Fuel - Admin Vehicles,,3368877,,=SUM(E200:J200)
+Control Sheet,B201,- Legal & Professional Fees,,- Legal & Professional Fees,,
+Control Sheet,E201,- Legal & Professional Fees,-39433737,4465945,=+E195-E174+E200,=849945+132639+228361+255000+3000000
+Control Sheet,F201,- Legal & Professional Fees,-10367119,910446,=+F195-F174+F200,=286800+121946+417288+84412
+Control Sheet,G201,- Legal & Professional Fees,0,,=+G195-G174+G200,
+Control Sheet,H201,- Legal & Professional Fees,0,,=+H195-H174+H200,
+Control Sheet,I201,- Legal & Professional Fees,-3136444,273840,=+I195-I174+I200,=35040+2000+800+236000
+Control Sheet,J201,- Legal & Professional Fees,-997086,,=+J195-J174+J200,
+Control Sheet,K201,- Legal & Professional Fees,,5650231,,=SUM(E201:J201)
+Control Sheet,B202,Not relating to Costing,Not relating to Costing,- Rent,,
+Control Sheet,E202,Not relating to Costing,,2663803,,=1751303+671000+241500
+Control Sheet,F202,Not relating to Costing,,1166376,,=7500+1158876
+Control Sheet,I202,Not relating to Costing,,85800,,
+Control Sheet,K202,Not relating to Costing,,3915979,,=SUM(E202:J202)
+Control Sheet,B203,Divdend Income,Divdend Income,- Rates & Taxes,,
+Control Sheet,D203,Divdend Income,1800,,=D26,
+Control Sheet,E203,Divdend Income,,3544095,,=507084+26038+3010973
+Control Sheet,F203,Divdend Income,,867960,,=359590+508370
+Control Sheet,I203,Divdend Income,,76912,,=314+76598
+Control Sheet,J203,Divdend Income,,158472,,
+Control Sheet,K203,Divdend Income,,4647439,,=SUM(E203:J203)
+Control Sheet,B204,Mics. Income,Mics. Income,- Repaire to Vehicles & Others,,
+Control Sheet,D204,Mics. Income,0,,=D29,
+Control Sheet,E204,Mics. Income,,2316578,,
+Control Sheet,F204,Mics. Income,,2049021,,
+Control Sheet,I204,Mics. Income,,33399,,
+Control Sheet,K204,Mics. Income,,4398998,,=SUM(E204:J204)
+Control Sheet,B205,Sundry Balance Written off,Sundry Balance Written off,sub total,,
+Control Sheet,D205,Sundry Balance Written off,8847011,,=D31,
+Control Sheet,E205,Sundry Balance Written off,,25383870,,=SUM(E198:E204)
+Control Sheet,F205,Sundry Balance Written off,,7140374,,=SUM(F198:F204)
+Control Sheet,G205,Sundry Balance Written off,,0,,=SUM(G198:G204)
+Control Sheet,H205,Sundry Balance Written off,,0,,=SUM(H198:H204)
+Control Sheet,I205,Sundry Balance Written off,,987969,,=SUM(I198:I204)
+Control Sheet,J205,Sundry Balance Written off,,577875,,=SUM(J198:J204)
+Control Sheet,K205,Sundry Balance Written off,,34090088,,=SUM(K198:K204)
+Control Sheet,B206,Cliam Received - Others,Cliam Received - Others,,,
+Control Sheet,D206,Cliam Received - Others,1055435,,=D27,
+Control Sheet,B207,Donation,Donation,Finance Overheads - Direct,,
+Control Sheet,D207,Donation,-1137800,,=-D145,
+Control Sheet,B208,Profit on Sale of Assets,Profit on Sale of Assets,- Other Borrowing Cost,,
+Control Sheet,D208,Profit on Sale of Assets,9026,,=+D30,
+Control Sheet,E208,Profit on Sale of Assets,,19514356,,=4282854+6758365+8473137
+Control Sheet,F208,Profit on Sale of Assets,,6399930,,=746439+1802065+3851426
+Control Sheet,I208,Profit on Sale of Assets,,2664187,,=38566+167980+146786+2310855
+Control Sheet,J208,Profit on Sale of Assets,,770284,,
+Control Sheet,K208,Profit on Sale of Assets,,29348757,,=SUM(E208:J208)
+Control Sheet,B209,Penalty,Penalty,,,
+Control Sheet,D209,Penalty,-97977,,=-D153,
+Control Sheet,B210,Appeal Fees ,Appeal Fees ,Selling Overheads (Direct):,,
+Control Sheet,D210,Appeal Fees ,0,,=-D167,
+Control Sheet,B211,Round Off,Round Off,VAT,,
+Control Sheet,D211,Round Off,0,,=-D171,
+Control Sheet,E211,Round Off,,36454810,,=+E139
+Control Sheet,F211,Round Off,,5608430,,=+F139
+Control Sheet,G211,Round Off,,0,,=+G139
+Control Sheet,H211,Round Off,,0,,=+H139
+Control Sheet,I211,Round Off,,2336840,,=+I139
+Control Sheet,J211,Round Off,,2336840,,=+J139
+Control Sheet,B212,- Forward Cover Premium,- Forward Cover Premium,Tender Fees,,
+Control Sheet,D212,- Forward Cover Premium,-23296721,,=-D83,
+Control Sheet,E212,- Forward Cover Premium,,0,,=+E142
+Control Sheet,F212,- Forward Cover Premium,,0,,=+F142
+Control Sheet,G212,- Forward Cover Premium,,0,,=+G142
+Control Sheet,H212,- Forward Cover Premium,,0,,=+H142
+Control Sheet,I212,- Forward Cover Premium,,0,,=+I142
+Control Sheet,J212,- Forward Cover Premium,,0,,=+J142
+Control Sheet,B213,Loss on Forward Contract,Loss on Forward Contract,,,
+Control Sheet,D213,Loss on Forward Contract,-2320000,,=-D148,
+Control Sheet,E213,Loss on Forward Contract,,36454810,,=+E211+E212
+Control Sheet,F213,Loss on Forward Contract,,5608430,,=+F211+F212
+Control Sheet,G213,Loss on Forward Contract,,0,,=+G211+G212
+Control Sheet,H213,Loss on Forward Contract,,0,,=+H211+H212
+Control Sheet,I213,Loss on Forward Contract,,2336840,,=+I211+I212
+Control Sheet,J213,Loss on Forward Contract,,2336840,,=+J211+J212
+Control Sheet,B214,Interest on Service Tax,Interest on Service Tax,,,
+Control Sheet,D214,Interest on Service Tax,0,,=-D79,
+Control Sheet,E214,Interest on Service Tax,,-4489414.999999762,,=+E195-E174+E213
+Control Sheet,F214,Interest on Service Tax,,-25000,,=+F195-F174+F213
+Control Sheet,G214,Interest on Service Tax,,0,,=+G195-G174+G213
+Control Sheet,H214,Interest on Service Tax,,0,,=+H195-H174+H213
+Control Sheet,I214,Interest on Service Tax,,0,,=+I195-I174+I213
+Control Sheet,J214,Interest on Service Tax,,-68330,,=+J195-J174+J213
+Control Sheet,B215,Interest on TDS,Interest on TDS,Not relating to Costing,,
+Control Sheet,D215,Interest on TDS,0,,=-D80,
+Control Sheet,B216,Interest on VAT,Interest on VAT,Divdend Income,,
+Control Sheet,D216,Interest on VAT,0,1800,=-D81,=D26
+Control Sheet,B217,Mics. Income,,Mics. Income,,
+Control Sheet,D217,Mics. Income,,0,,=D29
+Control Sheet,B218,Sundry Balance Written off,,Sundry Balance Written off,,
+Control Sheet,D218,Sundry Balance Written off,-16939226,8847011,=SUM(D202:D217),=D31
+Control Sheet,B219,Cliam Received - Others,,Cliam Received - Others,,
+Control Sheet,D219,Cliam Received - Others,0,1055435,=+D176-D218,=D27
+Control Sheet,B220,Donation,,Donation,,
+Control Sheet,D220,Donation,,-1137800,,=-D145
+Control Sheet,B221,Profit on Sale of Assets,,Profit on Sale of Assets,,
+Control Sheet,D221,Profit on Sale of Assets,,9026,,=+D30
+Control Sheet,B222,Penalty,,Penalty,,
+Control Sheet,D222,Penalty,,-97977,,=-D153
+Control Sheet,B223,Appeal Fees ,,Appeal Fees ,,
+Control Sheet,D223,Appeal Fees ,,0,,=-D167
+Control Sheet,B224,Round Off,,Round Off,,
+Control Sheet,D224,Round Off,,0,,=-D171
+Control Sheet,B225,- Forward Cover Premium,,- Forward Cover Premium,,
+Control Sheet,D225,- Forward Cover Premium,,-23296721,,=-D83
+Control Sheet,B226,Loss on Forward Contract,,Loss on Forward Contract,,
+Control Sheet,D226,Loss on Forward Contract,,-2320000,,=-D148
+Control Sheet,B227,Interest on Service Tax,,Interest on Service Tax,,
+Control Sheet,D227,Interest on Service Tax,,0,,=-D79
+Control Sheet,B228,Interest on TDS,,Interest on TDS,,
+Control Sheet,D228,Interest on TDS,,0,,=-D80
+Control Sheet,B229,Interest on VAT,,Interest on VAT,,
+Control Sheet,D229,Interest on VAT,,0,,=-D81
+Control Sheet,D231,,,-16939226,,=SUM(D215:D230)
+Control Sheet,D232,,,0,,=+D176-D231
+Costing,K7,Civil Work,23152900.6,25085538.926799517,='Control Sheet'!E185,='Control Sheet'!E185
+Costing,M7,Civil Work,4239778,1923200,='Control Sheet'!E188,='Control Sheet'!E188
+Costing,N7,Civil Work,23927957.983649213,16290631.983649213,='Control Sheet'!E192,='Control Sheet'!E192
+Costing,P7,Civil Work,1347369421.2900493,1339348155.616849,=+E7+I7+SUM(J7:O7),=+E7+I7+SUM(J7:O7)
+Costing,K8,"Construction of highways, roads, rails, bridges, etc.",3735510,4059503.7078937665,='Control Sheet'!F185,='Control Sheet'!F185
+Costing,M8,"Construction of highways, roads, rails, bridges, etc.",6117383.55,4068362.55,='Control Sheet'!F188,='Control Sheet'!F188
+Costing,N8,"Construction of highways, roads, rails, bridges, etc.",3132111,1982947,='Control Sheet'!F192,='Control Sheet'!F192
+Costing,P8,"Construction of highways, roads, rails, bridges, etc.",188127078.51,185252887.21789375,=+E8+I8+SUM(J8:O8),=+E8+I8+SUM(J8:O8)
+Costing,K10,Tele-Communication,2338655,2541494.6403528024,='Control Sheet'!I185,='Control Sheet'!I185
+Costing,M10,Tele-Communication,222738.59,189339.59,='Control Sheet'!I188,='Control Sheet'!I188
+Costing,N10,Tele-Communication,1308541,826228,='Control Sheet'!I192,='Control Sheet'!I192
+Costing,P10,Tele-Communication,135930036.203,135617163.8433528,=+E10+I10+SUM(J10:O10),=+E10+I10+SUM(J10:O10)
+Costing,K11,Canals,1838858,1989107.5006311252,='Control Sheet'!J185,='Control Sheet'!J185
+Costing,N11,Canals,1245631,826228,='Control Sheet'!J192,='Control Sheet'!J192
+Costing,P11,Canals,101167194.864,100898041.36463112,=+E11+I11+SUM(J11:O11),=+E11+I11+SUM(J11:O11)
+Costing,K12,Total,31065923.6,33675644.77567721,=SUM(K7:K11),=SUM(K7:K11)
+Costing,M12,Total,10780912.14,6381914.14,=SUM(M7:M11),=SUM(M7:M11)
+Costing,N12,Total,29626464.10008757,19938258.10008757,=SUM(N7:N11),=SUM(N7:N11)
+Costing,P12,Total,3408614536.9834876,3397137054.1591654,=SUM(P7:P11),=SUM(P7:P11)
+Costing,D16,Project Name,Admn. Overheads,Admn. Overheads (Direct),,
+Costing,E16,Project Name,S&D Overheads (Direct),Admn. Overheads (Allocated),,
+Costing,F16,Project Name,S&D Overheads (Allocated),S&D Overheads (Direct),,
+Costing,G16,Project Name,Fianancial Overheads,S&D Overheads (Allocated),,
+Costing,H16,Project Name,Cost of Sales,Fianancial Overheads (Direct),,
+Costing,I16,Project Name,Sales,Fianancial Overheads (Allocated),,
+Costing,J16,Project Name,Margin,Cost of Sales,,
+Costing,K16,Project Name,,Sales,,
+Costing,L16,Project Name,,Margin,,
+Costing,K18,,,Rs.,,
+Costing,L18,,,Rs.,,
+Costing,C19,Civil Work,1347369421.2900493,1339348155.616849,=P7,=P7
+Costing,D19,Civil Work,37246908.26022545,25383870,=$D$25/$C$25*C19,='Control Sheet'!E205
+Costing,E19,Civil Work,36454810,69676944.10735527,=+'Control Sheet'!E200,=$E$25/($C$25-$C$21)*C19
+Costing,F19,Civil Work,1266610.8919935068,36454810,=$F$25/$I$25*I19,=+'Control Sheet'!E213
+Costing,G19,Civil Work,48286295.035161294,1266610.8919935068,=$G$25/$C$25*C19,=$G$25/($K$25)*K19
+Costing,H19,Civil Work,1470624045.4774296,19514356,=SUM(C19:G19),='Control Sheet'!E208
+Costing,I19,Civil Work,1821720105,92901035.73851569,='Control Sheet'!E21,=($I$25/($C$25-$C$21)*C19)
+Costing,J19,Civil Work,351096059.5225704,1584545782.3547134,=I19-H19,=SUM(C19:I19)
+Costing,K19,Civil Work,,1821720105,,='Control Sheet'!E21
+Costing,L19,Civil Work,,237174322.64528656,,=K19-J19
+Costing,C20,"Construction of highways, roads, rails, bridges, etc.",188127078.51,185252887.21789375,=P8,=P8
+Costing,D20,"Construction of highways, roads, rails, bridges, etc.",5200616.789875748,7140374,=$D$25/$C$25*C20,='Control Sheet'!F205
+Costing,E20,"Construction of highways, roads, rails, bridges, etc.",5608430,9637415.793851256,=+'Control Sheet'!F200,=$E$25/($C$25-$C$21)*C20
+Costing,F20,"Construction of highways, roads, rails, bridges, etc.",191095.06327876274,5608430,=$F$25/$I$25*I20,=+'Control Sheet'!F213
+Costing,G20,"Construction of highways, roads, rails, bridges, etc.",6741996.273256153,191095.06327876274,=$G$25/$C$25*C20,=$G$25/($K$25)*K20
+Costing,H20,"Construction of highways, roads, rails, bridges, etc.",205869216.63641065,6399930,=SUM(C20:G20),='Control Sheet'!F208
+Costing,I20,"Construction of highways, roads, rails, bridges, etc.",274845038,12849672.449928792,='Control Sheet'!F21,=($I$25/($C$25-$C$21)*C20)
+Costing,J20,"Construction of highways, roads, rails, bridges, etc.",68975821.36358935,227079804.52495256,=I20-H20,=SUM(C20:I20)
+Costing,K20,"Construction of highways, roads, rails, bridges, etc.",,274845038,,='Control Sheet'!F21
+Costing,L20,"Construction of highways, roads, rails, bridges, etc.",,47765233.47504744,,=K20-J20
+Costing,D21,"Laying of pipelines - Gas, Water",45226435.98286113,0,=$D$25/$C$25*C21,='Control Sheet'!G205+'Control Sheet'!H205
+Costing,F21,"Laying of pipelines - Gas, Water",1175158.4829478192,0,=$F$25/$I$25*I21,=+'Control Sheet'!G213+'Control Sheet'!H213
+Costing,G21,"Laying of pipelines - Gas, Water",58630826.91320403,1175158.4829478192,=$G$25/$C$25*C21,=$G$25/($K$25)*K21
+Costing,H21,"Laying of pipelines - Gas, Water",1741053227.4954512,0,=SUM(C21:G21),='Control Sheet'!G208+'Control Sheet'!H208
+Costing,I21,"Laying of pipelines - Gas, Water",1690187451,,='Control Sheet'!G21+'Control Sheet'!H21,
+Costing,J21,"Laying of pipelines - Gas, Water",-50865776.49545121,1637195964.5993862,=I21-H21,=SUM(C21:I21)
+Costing,K21,"Laying of pipelines - Gas, Water",,1690187451,,='Control Sheet'!G21+'Control Sheet'!H21
+Costing,L21,"Laying of pipelines - Gas, Water",54166644.88356161,52991486.400613785,=+I21-C21,=K21-J21
+Costing,M21,"Laying of pipelines - Gas, Water",,2.5,,
+Costing,C22,Tele-Communication,135930036.203,135617163.8433528,=P10,=P10
+Costing,D22,Tele-Communication,3757672.9204783957,987969,=$D$25/$C$25*C22,='Control Sheet'!I205
+Costing,E22,Tele-Communication,2336840,7055215.259365726,=+'Control Sheet'!I200,=$E$25/($C$25-$C$21)*C22
+Costing,F22,Tele-Communication,80422.22197987039,2336840,=$F$25/$I$25*I22,=+'Control Sheet'!I213
+Costing,G22,Tele-Communication,4871386.962273409,80422.22197987039,=$G$25/$C$25*C22,=$G$25/($K$25)*K22
+Costing,H22,Tele-Communication,146976358.3077317,2664187,=SUM(C22:G22),='Control Sheet'!I208
+Costing,I22,Tele-Communication,115668339.5,9406796.083700048,='Control Sheet'!I21,=($I$25/($C$25-$C$21)*C22)
+Costing,J22,Tele-Communication,-31308018.807731688,158148593.40839845,=I22-H22,=SUM(C22:I22)
+Costing,K22,Tele-Communication,,115668339.5,,='Control Sheet'!I21
+Costing,L22,Tele-Communication,,-42480253.90839845,,=K22-J22
+Costing,M22,Tele-Communication,,-1,,
+Costing,C23,Canals,101167194.864,100898041.36463112,=P11,=P11
+Costing,D23,Canals,2796683.0525483503,577875,=$D$25/$C$25*C23,='Control Sheet'!J205
+Costing,E23,Canals,2336840,5249021.443171486,=+'Control Sheet'!J200,=$E$25/($C$25-$C$21)*C23
+Costing,F23,Canals,69812.33970270112,2336840,=$F$25/$I$25*I23,=+'Control Sheet'!J213
+Costing,G23,Canals,3625575.096105111,69812.33970270112,=$G$25/$C$25*C23,=$G$25/($K$25)*K23
+Costing,H23,Canals,109996105.35235615,770284,=SUM(C23:G23),='Control Sheet'!J208
+Costing,I23,Canals,100408534,6998578.007855444,='Control Sheet'!J21,=($I$25/($C$25-$C$21)*C23)
+Costing,J23,Canals,-9587571.35235615,116900452.15536074,=I23-H23,=SUM(C23:I23)
+Costing,K23,Canals,,100408534,,='Control Sheet'!J21
+Costing,L23,Canals,,-16491918.155360743,,=K23-J23
+Costing,C24,Total,3408614536.9834876,3397137054.1591654,=SUM(C19:C23),=SUM(C19:C23)
+Costing,D24,Total,94228317.00598906,34090088,=SUM(D19:D23),=SUM(D19:D23)
+Costing,E24,Total,46736920,91618596.60374373,=SUM(E19:E23),=SUM(E19:E23)
+Costing,F24,Total,2783098.99990266,46736920,=SUM(F19:F23),=SUM(F19:F23)
+Costing,G24,Total,122156080.28,2783098.99990266,=SUM(G19:G23),=SUM(G19:G23)
+Costing,H24,Total,3674518953.269379,29348757,=SUM(H19:H23),=SUM(H19:H23)
+Costing,I24,Total,4002829467.5,122156082.27999997,=SUM(I19:I23),=SUM(I19:I23)
+Costing,J24,Total,328310514.2306207,3723870597.042812,=SUM(J19:J23),=SUM(J19:J23)
+Costing,K24,Total,,4002829467.5,,=SUM(K19:K23)
+Costing,L24,Total,,278958870.4571886,,=SUM(L19:L23)
+Costing,C25,As per P&L,3408614536.9834876,3397137054.1591654,=P12,=P12
+Costing,D25,As per P&L,94228317.00598907,34090088,=-'Control Sheet'!K176,='Control Sheet'!K205
+Costing,E25,As per P&L,46736920,91618596.60374375,=+'Control Sheet'!C139+'Control Sheet'!C142*0,=-'Control Sheet'!K177
+Costing,F25,As per P&L,2783099,46736920,=-'Control Sheet'!L176,=+'Control Sheet'!C139+'Control Sheet'!C142*0
+Costing,G25,As per P&L,122156080.27999999,2783099,=-'Control Sheet'!M176,=-'Control Sheet'!L176
+Costing,H25,As per P&L,3674518953.269477,29348757,=SUM(C25:G25),='Control Sheet'!K208
+Costing,I25,As per P&L,4002829467.64,122156082.28,='Control Sheet'!C21,=-'Control Sheet'!M177
+Costing,J25,As per P&L,278958873.2305236,3723870597.042909,=SUM('Control Sheet'!E176:M176),=SUM(C25:I25)
+Costing,K25,As per P&L,,4002829467.64,,='Control Sheet'!C21
+Costing,L25,As per P&L,,278958870.45709157,,=SUM('Control Sheet'!E176:M176)
+Costing,E26,,,0,,=E24-E25
+Costing,H26,,-9.775161743164062e-05,-9.72747802734375e-05,=H24-H25,=J24-J25
+Costing,I26,,-0.1399998664855957,-9.72747802734375e-05,=I24-I25,=J24-J25
+Costing,J26,,49351641.000097096,-0.1399998664855957,=J24-J25,=K24-K25
+Costing,L26,,,9.703636169433594e-05,,=L24-L25
+Costing,I27,,Reco. Items,,,
+Costing,J27,,-16939226,,=+'Control Sheet'!D218,
+Costing,K27,,,Reco. Items,,
+Costing,L27,,,-16939226,,=+'Control Sheet'!D231
+Costing,J28,,262019647.2305236,,=+J25+J27,
+Costing,L28,,,262019644.45709157,,=+L25+L27
+Costing,I30,,P/L as per Finance,,,
+Costing,J30,,262019645.17475653,,,
+Costing,K30,,,P/L as per Finance,,
+Costing,L30,,,262019645.17475653,,
+Costing,I31,,Check to be Zero,,,
+Costing,J31,,2.055767059326172,,=+J28-J30,
+Costing,K31,,,Check to be Zero,,
+Costing,L31,,,-0.7176649570465088,,=+L28-L30

@@ -1,0 +1,207 @@
+row,label,C,D,E,F,G,H,I,J,K,L,M,N
+1,M V OMNI PROJECTS (INDIA) LIMITED,,,,,,,,,,,,
+2,Statement Showing Expenses & Revenue Analysis,,,"NR,NBCC,VMSS,AMC,SMC,SI,Sama,HVAC,Electrical Work","PWD,ROADWORK",GAS,,"DFC,HFCL,RELIAN,NFR,Railtel","Saryu Nahar,SSNL",,,,
+3,For the year ending 31st March 2017,,,,,,,,,,,,
+5,Particulars,Total as per Financial,Not relating to Costing,Civil Work,"Construction of highways, roads, rails, bridges, etc.",Laying of pipelines - Gas,Laying of pipelines - Water,Tele-Communication,Canals,Administrative Overheads,Selling Overheads,Finance Ohs,Check to be zero
+8,,Rs.,Rs.,Rs.,Rs.,Rs.,Rs.,Rs.,Rs.,Rs.,Rs.,Rs.,Rs.
+9,INCOME,,,,,,,,,,,,
+10,Revenue from operations,,,,,,,,,,,,
+11,Contracts Revenue,,,,,,,,,,,,
+12,- Civil Work,1812281152,,1812281152,,,,,,,,,0
+13,- Gas Distribution Work,10322712,,,,10322712,,,,,,,0
+14,- S & T Work,115668339.5,,,,,,115668339.5,,,,,0
+15,- Railway Engineering & Metro Work,193443960.14,,0,193443960,,,,,,,,0.14
+16,- Irrigation Projects,100408534,,,,,,,100408534,,,,0
+17,- Road Work,81401078,,0,81401078,,,0,,,,,0
+18,- Social Infrastructure,9438953,,9438953,,,,,,,,,0
+19,- Waterpipeline-Michigan,1679864739,,0,,,1679864739,,,,,,0
+20,- Electrical Work,0,,0,,,,,,,,,0
+21,Sub Total,4002829467.64,0,1821720105,274845038,10322712,1679864739,115668339.5,100408534,0,0,0,0.14
+23,Other Income,,,,,,,,,,,,
+24,Interest Income,19773814.48,,,,,,,,,,19773814.48,0
+25,Dividend Income,0,,0,,,,,,,,,0
+26,Divdend Income,1800,1800,,,,,,,,,,0
+27,Claim Received - Others,1055435,1055435,,,,,0,,,,,
+28,Other Recovery - Contractor,3774768,0,3419415,,,,,68330,287023,,,0
+29,Mics. Income,1095000,,1070000,25000,,,,,,,,0
+30,Profit on Sale of Assets,9026,9026,,,,,,,,,,
+31,Sundry Balance Written off,8847011,8847011,0,0,,,0,,,,,0
+32,Sub Total,34556854.48,9913272,4489415,25000,0,0,0,68330,287023,0,19773814.48,0
+34,Expenses,,,,,,,,,,,,
+35,Construction and Project  Exp.,,,,,,,,,,,,
+36,- Work Execution Expenses,2676946945.96,,806663077,106392261.75,5035239,1626024953,81058805,51772610.3,,,,-0.09
+37,- Labour Welfare cess,18542407,,15708893,2311720,0,0,521794,0,,,,0
+38,- Tranportation Charges,36849810.8,,29727249,799020,3000.0,0,1689601,4630941,,,,-0.2
+39,- Machinery & Other Hire Charges,24236428,,10463662,10125792,0,0,916917,2730057,,,,0
+40,- Power & Fuel Expenses,40051495,,14370486,23288413,0,0,67290,2325306,,,,0
+41,- Other direct  expenses,26470895.59,,9869585,13891749,0,0,1842462,867100,,,,-0.41
+42,,,,,,,,,,,,,0
+43,Sub Total,2823097982.35,0,886802952,156808955.75,5038239,1626024953,86096869,62326014.3,0,0,0,-0.7
+44,Contruction and Project Materials,,,,,,,,,,,,
+45,- Inventory at the Beginning of the year,179182787,,171477228,2582864,,,,5122695,,,,0
+46,- Purchase,,,,,,,,,,,,0
+47,Civil Work,448351447.47,,448351447,,,,,,,,,0.47
+48,Gas Distribution Work,1630884,,,,1630884,,,,,,,0
+49,S & T Work,27187688.91,,,,,,27187689,,,,,-0.09
+50,Railway Engineering & Metro Work,63517687,,,63517687,,,,,,,,0
+51,Irrigation Projects,10234176,,,,,,,10234176,,,,0
+52,Social Infrastructure,908215,,908215,,,,,,,,,0
+53,Water and Waste Waste,0,,,,,,,,,,,0
+54,Road work,44463765.23,,,44463765,,,,,,,,0.23
+55,Sub Total,775476650.61,0,620736890,110564316,1630884,0,27187689,15356871,0,0,0,0.61
+56,- Inventory at the End of the year,-208230638,,-187382434,-18925963,,,,-1922241,,,,0
+57,Cost of Construction Materials consumed,567246012.61,0,433354456,91638353,1630884,0,27187689,13434630,0,0,0,0.61
+58,Sub Total,3390343994.96,0,1320157408,248447308.75,6669123,1626024953,113284558,75760644.3,0,0,0,-0.09
+60,Changes in Inventories of WIP,,,,,,,,,,,,
+61,Inventory at the Beginning of the year,,,,,,,,,,,,
+62,- Work In Progress,719085509,,480094249,65357582,27345529,,95088168,51199981,,,,0
+63,Inventory at the End of the year,,,,,,,,,,,,
+64,- Work In Progress,-775715057,,-504134317.2936,-139764467.79,-24157123,,-78606618.387,-29052530.436,,,,-0.0934
+65,Decretion / (Accretion) to Stock,-56629548,0,-24040068.2936,-74406885.79,3188406,0,16481549.613,22147450.564,0,0,0,-0.0934
+68,Employees Benefits Exp.,,,,,,,,,,,,
+69,"- Salary, allowances, wages & Bonus",61868868,,22282500,3735510,0,,2338655,1732313,31779890,,,0
+70,- Contribution to PF & Other Funds,5366101,,1932638.3268,323993.7079,0,0,202839.6404,150249.5006,2756379.8243,,,0
+71,- Welfare Exp.,1747088.6,,870400.6,0,,,,106545,770143,,,0
+72,Sub Total,68982057.6,0,25085538.9268,4059503.7079,0,0,2541494.6404,1989107.5006,35306412.8243,0,0,0
+74,Finance Cost,,,,,,,,,,,,
+75,Interest Expenses,,,,,,,,,,,,
+76,- Interest on Working Capital,113259774.76,,,,,,,,,,113259774.76,0
+77,- Interest on Term Loan,9401089,,,,,,,,,,9401089,0
+78,- Other Interest,17478653,,,,,,,,,,17478653,0
+79,- Interest on Service Tax,346633,,,,,,,,,,346633,0
+80,- Interest on TDS,1231287,,,,,,,,,,1231287,0
+81,- Interest on VAT,0,,,,,,,,,,0,0
+82,- Other Borrowing Cost,29348759,,,,,,,,,,29348759,0
+83,- Forward Cover Premium,23296721,23296721,,,,,,,,,,0
+84,Sub Total,194362916.76,23296721,0,0,0,,0,0,0,0,171066195.76,0
+86,Depreciation,,,,,,,,,,,,
+87,- Building,1500141.6214,,,,,,,,1500141.6214,,,0
+88,- P & M - OTDR,0,,,,0,,,,,,,0
+89,- P & M - Excavator,3362751.0982,,3362751.0982,,,,,,,,,0
+90,- P & M (Const.),16524557.891,,12889155,1982947,,,826228,826228,,,,-0.109
+91,- P & M - GAS,12223.1164,,,,12223.1164,,,,,,,0
+92,- Loose Tools & Tackles,38725.8854,,38725.8854,,,,,,,,,0
+93,- Vehicle,9688205.7634,,,,,,,,9688205.7634,,,0
+94,- Furniture & Fixtures,2081922.4537,,,,,,,,2081922.4537,,,0
+95,- Office Equipment,2122992.3764,,,,,,,,2122992.3764,,,0
+96,- Computer,809751.7751,,,,,,,,809751.7751,,,0
+97,- Intangible Assets,415618.7694,,,,,,,,415618.7694,,,0
+98,- Excess Depreciation charged in earlier year is written back,,0,,,,,,,,,,0
+99,Sub Total,36556890.7505,0,16290631.9836,1982947,12223.1164,,826228,826228,16618632.7594,0,0,-0.109
+101,Other Exps.,,,,,,,,,,,,
+103,Stores & Spares,0,,,,,,,,,,,0
+105,Insurance,,,,,,,,,,,,
+106,- General,3022296.7,,,,,,,,3022296.7,,,0
+107,- Plant & Machinery,316665,,75838,217508,,,23319,,,,,0
+108,- Project,4862889,,3652497,445531,58325,,697342,9194,,,,0
+109,- Vehicles,788315,,279362,463612,,,12606,32735,0,,,0
+110,Sub Total,8990165.7,0,4007697,1126651,58325,0,733267,41929,3022296.7,0,0,0
+111,,,,1316.21,517.57,,,,,,,,
+112,Repairs to,,,,,,,,,,,,
+113,- Plant &  Machinery,6381914,,1923200,4068362.55,0,,189339.59,201012,,,,-0.14
+114,- Building,0,,0,,,,,,,,,0
+115,- Vehicles & Others,4398998.39,,,,,,,,4398998.39,,,0
+116,Sub Total,10780912.39,0,1923200,4068362.55,0,0,189339.59,201012,4398998.39,0,0,-0.14
+118,Communication Expenses,2204775.4,,,,,,,,2204775.4,,,0
+120,Travelling & Conveyance Expenses:,,,,,,,,,,0,,0
+121,Travelling Exp.,4590303,,,,,,,,4590303,,,0
+122,Foreign Travelling Exp.,0,,,,,,,,0,0,,0
+123,Loadging and Boarding Exp.,1950356.81,,,,,,,,1950356.81,,,0
+124,Conveyance Exp.,847689,,,,,,,,847689,,,0
+125,Guest House Exp.,2005792.91,,,,,,,,2005792.91,,,0
+127,,,,,,,,,,,,,0
+128,Electricity exps.,2420358.46,,,,,,,,2420358.46,,,0
+129,Fuel - Admin Vehicles,3368877.16,,,,,,,,3368877.16,,,0
+131,Stationery & Printing,1503911.19,,,,,,,,1503911.19,,,0
+132,Legal & Professional Fees,9553252,,,,,,,,9553252,,,0
+133,Auditors Remuneration,,,,,,,,,,,,0
+134,- Audit fees,431250,,,,,,,,431250,,,0
+135,- For Tax Audit,86250,,,,,,,,86250,,,0
+136,- For Certification,22808,,,,,,,,22808,,,0
+137,Director's Remuneration,16929324,,,,,,,,16929324,,,0
+138,Director's Sitting Fees,85554,,,,,,,,85554,,,0
+139,VAT,46736920,,36454810,5608430,,,2336840,2336840,0,0,,0
+140,Rent,8201778.87,,,,,,,,8201779,,,-0.13
+141,Rates & Taxes,5090900,,,,,,,,5090900,,,0
+142,Tender fees,2065909,,0,0,0,,,,,2065909,,0
+143,Brokerage / Commission Expenses,9400,,,,,,,,,9400,,0
+144,Bank Guarantee Commission,0,,,,,,,,,,0,0
+145,Donation,1137800,1137800,,,,,,,,,,0
+146,Loss on Sale of Assets,0,0,,,,,,,,,,0
+147,Forward Contract Premium,0,0,,,,,,,,,,0
+148,Loss on Forward Contract,2320000,2320000,,,,,,,,,,0
+149,Bank Charges,212458,,,,,,,,,,212458,0
+151,General Charges:,,,,,,,,,,,,
+152,Advertisement Expenses,214618,,,,,,,,,214618,,0
+153,Penalty,97977,97977,,,,,,,,,,0
+154,Office Expenses,5118034,,,,,,,,5118034,,,0
+155,Annual Maintenance Exps.,30116,,,,,,,,30116,,,0
+156,R & B Registration Exps.,98000,,,,,,,,98000,,,0
+157,Mess Expense,136461,,,,,,,,136461,,,0
+158,Misc Exp.,91394,,,,,,,,91394,,,0
+159,Labour Welfare Exp.,146474,,,,,,,,146474,,,0
+160,Other Recovery  - Recovery by client,1873666,,245163,,67776,,1560727,,0,,,0
+161,Vehicle Deduction-AMC EWS PKG-IV,168000,,168000,,,,,,0,,,0
+162,Software Exp.,285556,,,,,,,,285556,,,0
+163,Festival Exp.,1061183,,,,,,,,1061183,,,0
+164,Labour Licence & Registration Fees,32578,,,,,,,,32578,,,0
+165,Computer Exp.,99748,,,,,,,,99748,,,0
+166,Business Promotion Expense (Guest),493172,,,,,,,,,493172,,0
+167,Appeal Fees,10000,0,,,,,,,10000,,,0
+168,Venue Charges,15000,,,,,,,,15000,,,0
+169,Membership Fees,235182,,,,,,,,235182,,,0
+170,Sundry Balance Written Off,0,0,,,,,,,,,,0
+171,Round Off,-3540,,,,,,,,-3540,,,0
+172,Sub Total,141750364.89,3555777,42798870,10803443.55,126101,0,4820173.59,2579781,74070662.02,2783099,212458,-0.27
+174,Total Expenses,3775366676.9605,26852498,1380292380.6168,190886317.2179,9995853.1164,1626024953,137954003.8434,103303211.3646,125995707.6037,2783099,171278653.76,-0.5624
+176,Profit Before Tax,262019645.1595,-16939226,445917139.3832,83983720.7821,326858.8836,53839786,-22285664.3434,-2826347.3646,-125708684.6037,-2783099,-151504839.28,0.7024
+177,,0.1595,,,,,,,,-91618596.6037,,-122156082.28,
+178,Profit/(Loss) as per P&L,262019645.1595,,,,,,,,,,,
+179,control to be zero,-0.0,,,,,,,,,,,
+182,Summary,,,,,,,,,Total,,,
+183,Materials Consumed,,,433354456,91638353,1630884,0,27187689,13434630,567246012,,,
+184,Utilities,,,14370486,23288413,0,0,67290,2325306,40051495,,,
+185,Direct Employees Cost,,,25085538.9268,4059503.7079,0,0,2541494.6404,1989107.5006,33675644.7757,,,
+186,Direct Expenses,,,867943051,133495542.75,5038239,1626024953,86029579,59932378.3,2778463743.05,,,
+187,Consumable Stores and Spares,,,0,0,0,0,0,0,0,,,
+188,Repairs and Maintenance,,,1923200,4068362.55,0,0,189339.59,201012,6381914.14,,,
+189,Quality Control Expenses,,,0,0,0,0,0,0,0,,,
+190,Research and Development Expenses,,,0,0,0,0,0,0,0,,,
+191,Technical know-how Fee / Royalty,,,0,0,0,0,0,0,0,,,
+192,Depreciation/Amortisation,,,16290631.9836,1982947,12223.1164,0,826228,826228,19938258.1001,,,
+193,Other Overheads,,,4420860,1126651,126101,0,2293994,41929,8009535,,,
+194,(Increase)/Decrease in Work-in-Progress,,,-24040068.2936,-74406885.79,3188406,0,16481549.613,22147450.564,-56629547.9066,,,
+195,Total Cost,,,1339348155.6168,185252887.2179,9995853.1164,1626024953,135617163.8434,100898041.3646,3397137054.1592,,,
+197,Administrative Overheads - Direct,,,,,,,,,,,,
+198,- Depreciation on Vehicle,,,7637326,1149164,,,482313,419403,9688206,,,
+199,- Electricity exps.,,,2230642,154011,,,35705,,2420358,,,
+200,- Fuel - Admin Vehicles,,,2525481,843396,,,,,3368877,,,
+201,- Legal & Professional Fees,,,4465945,910446,,,273840,,5650231,,,
+202,- Rent,,,2663803,1166376,,,85800,,3915979,,,
+203,- Rates & Taxes,,,3544095,867960,,,76912,158472,4647439,,,
+204,- Repaire to Vehicles & Others,,,2316578,2049021,,,33399,,4398998,,,
+205,sub total,,,25383870,7140374,0,0,987969,577875,34090088,,,
+207,Finance Overheads - Direct,,,,,,,,,,,,
+208,- Other Borrowing Cost,,,19514356,6399930,,,2664187,770284,29348757,,,
+210,Selling Overheads (Direct):,,,,,,,,,,,,
+211,VAT,,,36454810,5608430,0,0,2336840,2336840,,,,
+212,Tender Fees,,,0,0,0,0,0,0,,,,
+213,,,,36454810,5608430,0,0,2336840,2336840,,,,
+214,,,,-4489415.0,-25000,0,0,0,-68330,,,,
+215,Not relating to Costing,,,,,,,,,,,,
+216,Divdend Income,,1800,,,,,,,,,,
+217,Mics. Income,,0,,,,,,,,,,
+218,Sundry Balance Written off,,8847011,,,,,,,,,,
+219,Cliam Received - Others,,1055435,,,,,,,,,,
+220,Donation,,-1137800,,,,,,,,,,
+221,Profit on Sale of Assets,,9026,,,,,,,,,,
+222,Penalty,,-97977,,,,,,,,,,
+223,Appeal Fees,,0,,,,,,,,,,
+224,Round Off,,0,,,,,,,,,,
+225,- Forward Cover Premium,,-23296721,,,,,,,,,,
+226,Loss on Forward Contract,,-2320000,,,,,,,,,,
+227,Interest on Service Tax,,0,,,,,,,,,,
+228,Interest on TDS,,0,,,,,,,,,,
+229,Interest on VAT,,0,,,,,,,,,,
+231,,,-16939226,,,,,,,,,,
+232,,,0,,,,,,,,,,

@@ -1,0 +1,5 @@
+kind,row,label,group,column,total_row,total_C,sum_D_to_M,check_N,rebuilt,company,difference,diff
+input row check,82,- Other Borrowing Cost,,,,29348759,29348757.0,2,,,2.0,
+input row check,84,Sub Total,,,,194362916.76,194362914.76,2,,,2.0,
+input row check,174,Total Expenses,,,,3775366676.9605207,3775366674.7494764,2.2110432283952832,,,2.2110443115234375,
+input row check,176,Profit Before Tax,,,,262019645.15947914,262019647.23052353,-2.071043242700398,,,-2.071044385433197,

@@ -1,0 +1,25 @@
+item,amount
+"Cost profit (sum of activity group margins, output workings layout)",278958870.4571
+Not relating to costing: Divdend Income (Control D216),1800.0
+Not relating to costing: Mics. Income (Control D217),0.0
+Not relating to costing: Sundry Balance Written off (Control D218),8847011.0
+Not relating to costing: Cliam Received - Others (Control D219),1055435.0
+Not relating to costing: Donation (Control D220),-1137800.0
+Not relating to costing: Profit on Sale of Assets (Control D221),9026.0
+Not relating to costing: Penalty (Control D222),-97977.0
+Not relating to costing: Appeal Fees (Control D223),0.0
+Not relating to costing: Round Off (Control D224),0.0
+Not relating to costing: - Forward Cover Premium (Control D225),-23296721.0
+Not relating to costing: Loss on Forward Contract (Control D226),-2320000.0
+Not relating to costing: Interest on Service Tax (Control D227),0.0
+Not relating to costing: Interest on TDS (Control D228),0.0
+Not relating to costing: Interest on VAT (Control D229),0.0
+Reconciliation items total (Control D231),-16939226.0
+Financial profit rebuilt (cost profit + reconciliation items),262019644.4571
+Profit before tax as per financial statements (Profit and loss C21),262019645.1748
+Check (rebuilt - financial statements),-0.7177
+Company check in output workings (Costing L31),-0.7177
+Annexure D2 financial profit (D32),262019645.4572
+Annexure D2 check (D35),0.2977
+Input workings cost profit (Costing J24),328310514.2306
+Input workings check (Costing J31),2.0558

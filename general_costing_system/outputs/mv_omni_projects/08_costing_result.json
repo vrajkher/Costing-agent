@@ -1,0 +1,1002 @@
+{
+ "status": "DRAFT FOR CMA REVIEW - not signed, not filed, not sent",
+ "company": "M V OMNI PROJECTS (INDIA) LIMITED, Ahmedabad",
+ "financial_year": "NOT SETTLED (REVIEW)",
+ "period": "Year not settled - the financial statements, WIP files, previous-year annexure page and both workings say 2016-17, but the cost audit annexure, policy and CRA-3 report say 2017-18, and the annexure repeats the same figures in both year columns (see REVIEW M-YR-01). No year was chosen.",
+ "industry": "construction_infrastructure",
+ "method": "construction_project_activity_costing",
+ "knowledge_used": {
+  "general_costing": 4,
+  "industry": 10,
+  "company": 12
+ },
+ "rule_counts": {
+  "PASS": 44,
+  "REVIEW": 16,
+  "INFO": 10,
+  "FAIL": 0
+ },
+ "rule_scope": {
+  "company": 70
+ },
+ "source_sha256": {
+  "01_input_financial_statements_fy2016_17.xlsx": "1f2c5145556cc20382ff5dfe25945f4efda758b4189421c56edea0ab37e77858",
+  "02_input_audited_financial_statements_scan_fy2016_17.pdf": "f11d46009e70d0da1aaa97528eaf39817acc2ea04d17406799bf69047504e7f9",
+  "03_input_wip_projectwise_16_17.xlsx": "bb3a89362e73ecaac062963347c84f87785f1465331769463f732462dc1d76b1",
+  "04_input_wip_scan_31_03_2017_iiidem_dwarka.pdf": "3d32f493d274d37bb0ab4748e71916def5ce0ad00b53b3c82002e5bf854bff07",
+  "05_input_previous_year_annexure_part_a4_2016_17.pdf": "5e9fdc251f9c075f12a28a3931c9f812d9f26863e8dc3f5f8bb98a183a0dc769",
+  "06_input_costing_workings.xlsx": "f22da90a7212e1509dcd16c0adab98b81b3b5f4d69ec1acb6b5c23456b39d34f",
+  "07_output_costing_workings.xlsx": "113370cf75d4016f7302b9d1ad4470ccd710956ff8f998d64dee27018389d76b",
+  "08_output_cost_audit_annexure.xlsx": "0a7fdd0bbf8cf344fdee95870458b4288d0c63aa856055cf2f70e6a35fe8ac04",
+  "09_output_cost_audit_report_cra3.doc": "6573fc3a42734e7a8b422741e8d662bacfc1d6d85c4bdc9df78d2cdb2c60320d",
+  "10_output_annexure_a1_a2_a3_policy.xlsx": "de5b8907184f78baaebce89b001c448b1d69ba8ee8ccde62b554fd6a5253d476"
+ },
+ "hash_check": {
+  "01_input_financial_statements_fy2016_17.xlsx": "OK",
+  "03_input_wip_projectwise_16_17.xlsx": "OK",
+  "06_input_costing_workings.xlsx": "OK",
+  "07_output_costing_workings.xlsx": "OK",
+  "08_output_cost_audit_annexure.xlsx": "OK",
+  "10_output_annexure_a1_a2_a3_policy.xlsx": "OK",
+  "02_input_audited_financial_statements_scan_fy2016_17.pdf": "OK",
+  "04_input_wip_scan_31_03_2017_iiidem_dwarka.pdf": "OK",
+  "05_input_previous_year_annexure_part_a4_2016_17.pdf": "OK",
+  "09_output_cost_audit_report_cra3.doc": "OK"
+ },
+ "control_differences": 0,
+ "control_row_checks_output": [],
+ "control_subtotal_diffs_output": [],
+ "control_row_checks_input": [
+  {
+   "row": 82,
+   "label": "- Other Borrowing Cost",
+   "total_C": 29348759,
+   "sum_D_to_M": 29348757.0,
+   "difference": 2.0,
+   "check_N": 2
+  },
+  {
+   "row": 84,
+   "label": "Sub Total",
+   "total_C": 194362916.76,
+   "sum_D_to_M": 194362914.76,
+   "difference": 2.0,
+   "check_N": 2
+  },
+  {
+   "row": 174,
+   "label": "Total Expenses",
+   "total_C": 3775366676.9605207,
+   "sum_D_to_M": 3775366674.7494764,
+   "difference": 2.2110443115234375,
+   "check_N": 2.2110432283952832
+  },
+  {
+   "row": 176,
+   "label": "Profit Before Tax",
+   "total_C": 262019645.15947914,
+   "sum_D_to_M": 262019647.23052353,
+   "difference": -2.071044385433197,
+   "check_N": -2.071043242700398
+  }
+ ],
+ "product_values_compared": 115,
+ "product_mismatches": 0,
+ "input_workings_values_compared": 55,
+ "input_workings_mismatches": 0,
+ "annexure_values_compared": 90,
+ "annexure_mismatches": [],
+ "totals": {
+  "cost_of_operations": 3397137054.159165,
+  "admin_direct": 34090088.0,
+  "admin_alloc": 91618596.60374376,
+  "selling_direct": 46736920.0,
+  "selling_alloc": 2783099.0,
+  "finance_direct": 29348757.0,
+  "finance_alloc": 122156082.28000002,
+  "cost_of_sales": 3723870597.0429087,
+  "sales": 4002829467.5,
+  "margin": 278958870.4570913,
+  "materials": 567246012.0,
+  "utilities": 40051495.0,
+  "employees": 33675644.77567721,
+  "direct_expenses": 2778463743.05,
+  "repairs": 6381914.14,
+  "depreciation": 19938258.10008757,
+  "other_overheads": 8009535.0,
+  "wip_net": -56629547.90659998,
+  "wip_opening": 719085509.0,
+  "wip_closing": -775715056.9066,
+  "material_opening": 179182787.0,
+  "purchases": 596293863.0,
+  "material_closing": -208230638.0
+ },
+ "totals_input_workings_layout": {
+  "cost_of_operations": 3408614536.9834876,
+  "margin": 328310514.23052335,
+  "cost_of_sales": 3674518953.2694764
+ },
+ "services": {
+  "civil": {
+   "service": "Civil Work",
+   "key": "civil",
+   "wip_opening": 480094249.0,
+   "wip_closing": -504134317.29359996,
+   "wip_net": -24040068.293599963,
+   "material_opening": 171477228.0,
+   "material_closing": -187382434.0,
+   "material_subtotal": 620736890.0,
+   "purchases": 449259662.0,
+   "materials": 433354456.0,
+   "utilities": 14370486.0,
+   "employees": 25085538.926799517,
+   "direct_expenses": 867943051.0,
+   "repairs": 1923200.0,
+   "depreciation": 16290631.983649213,
+   "other_overheads": 4420860.0,
+   "cost_of_operations": 1339348155.616849,
+   "sales": 1821720105.0,
+   "admin_direct": 25383870.0,
+   "selling_direct": 36454810.0,
+   "finance_direct": 19514356.0,
+   "admin_alloc": 69676944.10735528,
+   "finance_alloc": 92901035.73851572,
+   "selling_alloc": 1266610.892037807,
+   "cost_of_sales": 1584545782.3547578,
+   "margin": 237174322.6452422,
+   "company_cost_of_sales": 1584545782.3547134,
+   "company_margin": 237174322.64528656
+  },
+  "roads": {
+   "service": "Construction of highways, roads, rails, bridges, etc.",
+   "key": "roads",
+   "wip_opening": 65357582.0,
+   "wip_closing": -139764467.79000002,
+   "wip_net": -74406885.79000002,
+   "material_opening": 2582864.0,
+   "material_closing": -18925963.0,
+   "material_subtotal": 110564316.0,
+   "purchases": 107981452.0,
+   "materials": 91638353.0,
+   "utilities": 23288413.0,
+   "employees": 4059503.7078937665,
+   "direct_expenses": 133495542.75,
+   "repairs": 4068362.55,
+   "depreciation": 1982947.0,
+   "other_overheads": 1126651.0,
+   "cost_of_operations": 185252887.21789375,
+   "sales": 274845038.0,
+   "admin_direct": 7140374.0,
+   "selling_direct": 5608430.0,
+   "finance_direct": 6399930.0,
+   "admin_alloc": 9637415.793851258,
+   "finance_alloc": 12849672.449928794,
+   "selling_alloc": 191095.06328544635,
+   "cost_of_sales": 227079804.52495927,
+   "margin": 47765233.475040734,
+   "company_cost_of_sales": 227079804.52495256,
+   "company_margin": 47765233.47504744
+  },
+  "pipelines": {
+   "service": "Laying of pipelines - Gas, Water",
+   "key": "pipelines",
+   "wip_opening": 27345529.0,
+   "wip_closing": -24157123.0,
+   "wip_net": 3188406.0,
+   "material_opening": 0.0,
+   "material_closing": 0.0,
+   "material_subtotal": 1630884.0,
+   "purchases": 1630884.0,
+   "materials": 1630884.0,
+   "utilities": 0.0,
+   "employees": 0.0,
+   "direct_expenses": 1631063192.0,
+   "repairs": 0.0,
+   "depreciation": 12223.116438356166,
+   "other_overheads": 126101.0,
+   "cost_of_operations": 1636020806.1164384,
+   "sales": 1690187451.0,
+   "admin_direct": 0.0,
+   "selling_direct": 0.0,
+   "finance_direct": 0.0,
+   "admin_alloc": 0.0,
+   "finance_alloc": 0.0,
+   "selling_alloc": 1175158.4829889205,
+   "cost_of_sales": 1637195964.5994272,
+   "margin": 52991486.40057278,
+   "company_cost_of_sales": 1637195964.5993862,
+   "company_margin": 52991486.400613785
+  },
+  "tele": {
+   "service": "Tele-Communication",
+   "key": "tele",
+   "wip_opening": 95088168.0,
+   "wip_closing": -78606618.387,
+   "wip_net": 16481549.613000005,
+   "material_opening": 0.0,
+   "material_closing": 0.0,
+   "material_subtotal": 27187689.0,
+   "purchases": 27187689.0,
+   "materials": 27187689.0,
+   "utilities": 67290.0,
+   "employees": 2541494.6403528024,
+   "direct_expenses": 86029579.0,
+   "repairs": 189339.59,
+   "depreciation": 826228.0,
+   "other_overheads": 2293994.0,
+   "cost_of_operations": 135617163.8433528,
+   "sales": 115668339.5,
+   "admin_direct": 987969.0,
+   "selling_direct": 2336840.0,
+   "finance_direct": 2664187.0,
+   "admin_alloc": 7055215.259365728,
+   "finance_alloc": 9406796.08370005,
+   "selling_alloc": 80422.22198268317,
+   "cost_of_sales": 158148593.40840125,
+   "margin": -42480253.90840125,
+   "company_cost_of_sales": 158148593.40839845,
+   "company_margin": -42480253.90839845
+  },
+  "canals": {
+   "service": "Canals",
+   "key": "canals",
+   "wip_opening": 51199981.0,
+   "wip_closing": -29052530.436,
+   "wip_net": 22147450.564,
+   "material_opening": 5122695.0,
+   "material_closing": -1922241.0,
+   "material_subtotal": 15356871.0,
+   "purchases": 10234176.0,
+   "materials": 13434630.0,
+   "utilities": 2325306.0,
+   "employees": 1989107.5006311252,
+   "direct_expenses": 59932378.3,
+   "repairs": 201012.0,
+   "depreciation": 826228.0,
+   "other_overheads": 41929.0,
+   "cost_of_operations": 100898041.36463112,
+   "sales": 100408534.0,
+   "admin_direct": 577875.0,
+   "selling_direct": 2336840.0,
+   "finance_direct": 770284.0,
+   "admin_alloc": 5249021.443171488,
+   "finance_alloc": 6998578.007855446,
+   "selling_alloc": 69812.33970514283,
+   "cost_of_sales": 116900452.15536319,
+   "margin": -16491918.155363187,
+   "company_cost_of_sales": 116900452.15536074,
+   "company_margin": -16491918.155360743
+  }
+ },
+ "services_input_layout": {
+  "civil": {
+   "service": "Civil Work",
+   "key": "civil",
+   "wip_opening": 480094249.0,
+   "wip_closing": -504134317.29359996,
+   "wip_net": -24040068.293599963,
+   "material_opening": 171477228.0,
+   "material_closing": -187382434.0,
+   "material_subtotal": 620736890.0,
+   "purchases": 449259662.0,
+   "materials": 433354456.0,
+   "utilities": 14370486.0,
+   "employees": 23152900.6,
+   "direct_expenses": 867943051.0,
+   "repairs": 4239778.0,
+   "depreciation": 23927957.983649213,
+   "other_overheads": 4420860.0,
+   "cost_of_operations": 1347369421.2900493,
+   "sales": 1821720105.0,
+   "admin": 37246908.26022545,
+   "finance": 48286295.035161294,
+   "selling_alloc": 1266610.892037807,
+   "selling_direct": 36454810.0,
+   "cost_of_sales": 1470624045.477474,
+   "margin": 351096059.522526,
+   "company_margin": 351096059.5225704
+  },
+  "roads": {
+   "service": "Construction of highways, roads, rails, bridges, etc.",
+   "key": "roads",
+   "wip_opening": 65357582.0,
+   "wip_closing": -139764467.79000002,
+   "wip_net": -74406885.79000002,
+   "material_opening": 2582864.0,
+   "material_closing": -18925963.0,
+   "material_subtotal": 110564316.0,
+   "purchases": 107981452.0,
+   "materials": 91638353.0,
+   "utilities": 23288413.0,
+   "employees": 3735510.0,
+   "direct_expenses": 133495542.75,
+   "repairs": 6117383.55,
+   "depreciation": 3132111.0,
+   "other_overheads": 1126651.0,
+   "cost_of_operations": 188127078.51,
+   "sales": 274845038.0,
+   "admin": 5200616.789875748,
+   "finance": 6741996.273256153,
+   "selling_alloc": 191095.06328544635,
+   "selling_direct": 5608430.0,
+   "cost_of_sales": 205869216.63641733,
+   "margin": 68975821.36358267,
+   "company_margin": 68975821.36358935
+  },
+  "pipelines": {
+   "service": "Laying of pipelines - Gas, Water",
+   "key": "pipelines",
+   "wip_opening": 27345529.0,
+   "wip_closing": -24157123.0,
+   "wip_net": 3188406.0,
+   "material_opening": 0.0,
+   "material_closing": 0.0,
+   "material_subtotal": 1630884.0,
+   "purchases": 1630884.0,
+   "materials": 1630884.0,
+   "utilities": 0.0,
+   "employees": 0.0,
+   "direct_expenses": 1631063192.0,
+   "repairs": 0.0,
+   "depreciation": 12223.116438356166,
+   "other_overheads": 126101.0,
+   "cost_of_operations": 1636020806.1164384,
+   "sales": 1690187451.0,
+   "admin": 45226435.98286113,
+   "finance": 58630826.91320403,
+   "selling_alloc": 1175158.4829889205,
+   "selling_direct": 0.0,
+   "cost_of_sales": 1741053227.4954922,
+   "margin": -50865776.49549222,
+   "company_margin": -50865776.49545121
+  },
+  "tele": {
+   "service": "Tele-Communication",
+   "key": "tele",
+   "wip_opening": 95088168.0,
+   "wip_closing": -78606618.387,
+   "wip_net": 16481549.613000005,
+   "material_opening": 0.0,
+   "material_closing": 0.0,
+   "material_subtotal": 27187689.0,
+   "purchases": 27187689.0,
+   "materials": 27187689.0,
+   "utilities": 67290.0,
+   "employees": 2338655.0,
+   "direct_expenses": 86029579.0,
+   "repairs": 222738.59,
+   "depreciation": 1308541.0,
+   "other_overheads": 2293994.0,
+   "cost_of_operations": 135930036.203,
+   "sales": 115668339.5,
+   "admin": 3757672.9204783957,
+   "finance": 4871386.962273409,
+   "selling_alloc": 80422.22198268317,
+   "selling_direct": 2336840.0,
+   "cost_of_sales": 146976358.30773452,
+   "margin": -31308018.80773452,
+   "company_margin": -31308018.807731688
+  },
+  "canals": {
+   "service": "Canals",
+   "key": "canals",
+   "wip_opening": 51199981.0,
+   "wip_closing": -29052530.436,
+   "wip_net": 22147450.564,
+   "material_opening": 5122695.0,
+   "material_closing": -1922241.0,
+   "material_subtotal": 15356871.0,
+   "purchases": 10234176.0,
+   "materials": 13434630.0,
+   "utilities": 2325306.0,
+   "employees": 1838858.0,
+   "direct_expenses": 59932378.3,
+   "repairs": 201012.0,
+   "depreciation": 1245631.0,
+   "other_overheads": 41929.0,
+   "cost_of_operations": 101167194.864,
+   "sales": 100408534.0,
+   "admin": 2796683.0525483503,
+   "finance": 3625575.096105111,
+   "selling_alloc": 69812.33970514283,
+   "selling_direct": 2336840.0,
+   "cost_of_sales": 109996105.3523586,
+   "margin": -9587571.352358595,
+   "company_margin": -9587571.35235615
+  }
+ },
+ "reconciliation": {
+  "cost_profit": 278958870.4570913,
+  "reco_items": [
+   {
+    "row": 216,
+    "label": "Divdend Income",
+    "amount": 1800.0
+   },
+   {
+    "row": 217,
+    "label": "Mics. Income",
+    "amount": 0.0
+   },
+   {
+    "row": 218,
+    "label": "Sundry Balance Written off",
+    "amount": 8847011.0
+   },
+   {
+    "row": 219,
+    "label": "Cliam Received - Others",
+    "amount": 1055435.0
+   },
+   {
+    "row": 220,
+    "label": "Donation",
+    "amount": -1137800.0
+   },
+   {
+    "row": 221,
+    "label": "Profit on Sale of Assets",
+    "amount": 9026.0
+   },
+   {
+    "row": 222,
+    "label": "Penalty",
+    "amount": -97977.0
+   },
+   {
+    "row": 223,
+    "label": "Appeal Fees",
+    "amount": 0.0
+   },
+   {
+    "row": 224,
+    "label": "Round Off",
+    "amount": 0.0
+   },
+   {
+    "row": 225,
+    "label": "- Forward Cover Premium",
+    "amount": -23296721.0
+   },
+   {
+    "row": 226,
+    "label": "Loss on Forward Contract",
+    "amount": -2320000.0
+   },
+   {
+    "row": 227,
+    "label": "Interest on Service Tax",
+    "amount": 0.0
+   },
+   {
+    "row": 228,
+    "label": "Interest on TDS",
+    "amount": 0.0
+   },
+   {
+    "row": 229,
+    "label": "Interest on VAT",
+    "amount": 0.0
+   }
+  ],
+  "reco_items_total": -16939226.0,
+  "reco_items_sum": -16939226.0,
+  "financial_profit_rebuilt": 262019644.45709127,
+  "financial_profit_financial_statements": 262019645.17475653,
+  "check": -0.7176652550697327,
+  "company_check_output_workings": -0.7176649570465088,
+  "company_reco_total_output_workings": 262019644.45709157,
+  "company_finance_pl_output_workings": 262019645.17475653,
+  "input_workings_cost_profit": 328310514.23052335,
+  "input_workings_check": 2.055767059326172,
+  "control_pbt_C176": 262019645.15947914,
+  "control_pl_sum_C178": 262019645.1594802
+ },
+ "annexure": {
+  "a4": {
+   "civil": {
+    "current_G": 1821720105.0,
+    "previous_H": 1821720105.0,
+    "name": "Civil Work"
+   },
+   "roads": {
+    "current_G": 274845038.0,
+    "previous_H": 274845038.0,
+    "name": "Construction of roads, rails"
+   },
+   "pipelines": {
+    "current_G": 1690187451.0,
+    "previous_H": 1690187451.0,
+    "name": "Laying of pipelines - Gas, Water"
+   },
+   "tele": {
+    "current_G": 115668339.5,
+    "previous_H": 115668339.5,
+    "name": "Tele-Communication"
+   },
+   "canals": {
+    "current_G": 100408534.0,
+    "previous_H": 100408534.0,
+    "name": "Canals"
+   }
+  },
+  "c2": {
+   "civil": {
+    "materials": 433354456.0,
+    "utilities": 14370486.0,
+    "employees": 25085538.926799517,
+    "direct_expenses": 867943051.0,
+    "repairs": 1923200.0,
+    "depreciation": 16290631.983649213,
+    "other_overheads": 4420860.0,
+    "wip": -24040068.293599963,
+    "cost_of_services_sold": 1339348155.616849,
+    "admin": 95060814.10735527,
+    "selling": 37721420.89199351,
+    "finance": 112415391.73851569,
+    "cost_of_sales": 1584545782.3547134,
+    "sales": 1821720105.0,
+    "margin": 237174322.64528656,
+    "margin_check": 237174322.64528656,
+    "prev_cost_of_sales": 1584545782.3547134,
+    "prev_sales": 1821720105.0,
+    "prev_margin": 237174322.64528656,
+    "heading": "For the Year : 1st April, 2017  to  31st March, 2018",
+    "projects_current": 33.0,
+    "projects_previous": 33.0
+   },
+   "roads": {
+    "materials": 91638353.0,
+    "utilities": 23288413.0,
+    "employees": 4059503.7078937665,
+    "direct_expenses": 133495542.75,
+    "repairs": 4068362.55,
+    "depreciation": 1982947.0,
+    "other_overheads": 1126651.0,
+    "wip": -74406885.79000002,
+    "cost_of_services_sold": 185252887.21789375,
+    "admin": 16777789.793851256,
+    "selling": 5799525.063278763,
+    "finance": 19249602.44992879,
+    "cost_of_sales": 227079804.52495256,
+    "sales": 274845038.0,
+    "margin": 47765233.47504744,
+    "margin_check": 47765233.47504744,
+    "prev_cost_of_sales": 227079804.52495256,
+    "prev_sales": 274845038.0,
+    "prev_margin": 47765233.47504744,
+    "heading": "For the Year : 1st April, 2017  to  31st March, 2018",
+    "projects_current": 16.0,
+    "projects_previous": 16.0
+   },
+   "pipelines": {
+    "materials": 1630884.0,
+    "utilities": 0.0,
+    "employees": 0.0,
+    "direct_expenses": 1631063192.0,
+    "repairs": 0.0,
+    "depreciation": 12223.116438356166,
+    "other_overheads": 126101.0,
+    "wip": 3188406.0,
+    "cost_of_services_sold": 1636020806.1164384,
+    "admin": 0.0,
+    "selling": 1175158.4829478192,
+    "finance": 0.0,
+    "cost_of_sales": 1637195964.5993862,
+    "sales": 1690187451.0,
+    "margin": 52991486.400613785,
+    "margin_check": 52991486.400613785,
+    "prev_cost_of_sales": 1637195964.5993862,
+    "prev_sales": 1690187451.0,
+    "prev_margin": 52991486.400613785,
+    "heading": "For the Year : 1st April, 2017  to  31st March, 2018",
+    "projects_current": 11.0,
+    "projects_previous": 11.0
+   },
+   "tele": {
+    "materials": 27187689.0,
+    "utilities": 67290.0,
+    "employees": 2541494.6403528024,
+    "direct_expenses": 86029579.0,
+    "repairs": 189339.59,
+    "depreciation": 826228.0,
+    "other_overheads": 2293994.0,
+    "wip": 16481549.613000005,
+    "cost_of_services_sold": 135617163.8433528,
+    "admin": 8043184.259365726,
+    "selling": 2417262.2219798705,
+    "finance": 12070983.083700048,
+    "cost_of_sales": 158148593.40839845,
+    "sales": 115668339.5,
+    "margin": -42480253.90839845,
+    "margin_check": -42480253.90839845,
+    "prev_cost_of_sales": 158148593.40839845,
+    "prev_sales": 115668339.5,
+    "prev_margin": -42480253.90839845,
+    "heading": "For the Year : 1st April, 2017  to  31st March, 2018",
+    "projects_current": 17.0,
+    "projects_previous": 17.0
+   },
+   "canals": {
+    "materials": 13434630.0,
+    "utilities": 2325306.0,
+    "employees": 1989107.5006311252,
+    "direct_expenses": 59932378.3,
+    "repairs": 201012.0,
+    "depreciation": 826228.0,
+    "other_overheads": 41929.0,
+    "wip": 22147450.564,
+    "cost_of_services_sold": 100898041.36463112,
+    "admin": 5826896.443171486,
+    "selling": 2406652.339702701,
+    "finance": 7768862.007855444,
+    "cost_of_sales": 116900452.15536074,
+    "sales": 100408534.0,
+    "margin": -16491918.155360743,
+    "margin_check": -16491918.155360743,
+    "prev_cost_of_sales": 116900452.15536074,
+    "prev_sales": 100408534.0,
+    "prev_margin": -16491918.155360743,
+    "heading": "For the Year : 1st April, 2017  to  31st March, 2018",
+    "projects_current": 3.0,
+    "projects_previous": 3.0
+   }
+  },
+  "d1": {
+   "civil": {
+    "sales": 1821720105.0,
+    "cost_of_sales": 1584545782.3547134,
+    "margin": 237174322.64528656,
+    "prev_sales": 1821720105.0,
+    "prev_cost_of_sales": 1584545782.3547134,
+    "prev_margin": 237174322.64528656
+   },
+   "roads": {
+    "sales": 274845038.0,
+    "cost_of_sales": 227079804.52495256,
+    "margin": 47765233.47504744,
+    "prev_sales": 274845038.0,
+    "prev_cost_of_sales": 227079804.52495256,
+    "prev_margin": 47765233.47504744
+   },
+   "pipelines": {
+    "sales": 1690187451.0,
+    "cost_of_sales": 1637195964.5993862,
+    "margin": 52991486.400613785,
+    "prev_sales": 1690187451.0,
+    "prev_cost_of_sales": 1637195964.5993862,
+    "prev_margin": 52991486.400613785
+   },
+   "tele": {
+    "sales": 115668339.5,
+    "cost_of_sales": 158148593.40839845,
+    "margin": -42480253.90839845,
+    "prev_sales": 115668339.5,
+    "prev_cost_of_sales": 158148593.40839845,
+    "prev_margin": -42480253.90839845
+   },
+   "canals": {
+    "sales": 100408534.0,
+    "cost_of_sales": 116900452.15536074,
+    "margin": -16491918.155360743,
+    "prev_sales": 100408534.0,
+    "prev_cost_of_sales": 116900452.15536074,
+    "prev_margin": -16491918.155360743
+   }
+  },
+  "heading": "For the Year : 1st April, 2017  to  31st March, 2018",
+  "a4_totals": {
+   "revenue_G": 4002829467.5,
+   "revenue_H": 4002829467.5,
+   "other_income_G": 34556854.480000004,
+   "other_income_H": 34556854.480000004,
+   "total_revenue_G": 4037386321.98,
+   "service_tax_G": 595997548.0,
+   "service_tax_H": 595997548.0,
+   "service_tax_note": "Turnover as per Service Tax Records \n(Apr to June 17 for 2017-18)",
+   "note_28": "Note: Total Revenue as per Financial Accounts is for the accounting year, whereas turnover as per Service tax records is for the period upto 30th June, 2017 for the year 2017-18."
+  },
+  "c1": {
+   "civil": {
+    "current": 33.0,
+    "previous": 33.0
+   },
+   "roads": {
+    "current": 16.0,
+    "previous": 16.0
+   },
+   "pipelines": {
+    "current": 11.0,
+    "previous": 11.0
+   },
+   "tele": {
+    "current": 17.0,
+    "previous": 17.0
+   },
+   "canals": {
+    "current": 3.0,
+    "previous": 3.0
+   }
+  },
+  "d1_total": {
+   "sales": 4002829467.5,
+   "cost_of_sales": 3723870597.042812,
+   "margin": 278958870.4571886
+  },
+  "d2": {
+   "cost_profit": 278958870.4571886,
+   "unaudited": 0.0,
+   "dividend": 1800.0,
+   "profit_on_sale": 9026.0,
+   "sundry_written_off": 8847011.0,
+   "claim": 1055435.0,
+   "donation": -1137800.0,
+   "loss_on_sale": 0.0,
+   "penalty": -97977.0,
+   "forward": -25616720.0,
+   "stock_valuation": 0.0,
+   "financial_profit": 262019645.4571886,
+   "check_value": 262019645.1594802,
+   "check": 0.2977083921432495,
+   "heading": "For the Year : 1st April, 2017  to  31st March, 2018"
+  },
+  "d3": {
+   "net_sales": 4002829467.5,
+   "stock_adj": 56629548.0,
+   "materials": 567246012.0,
+   "utilities": 40051496.0,
+   "value_added": 527364656.52,
+   "other_income": 34556854.480000004,
+   "earnings": 561921511.0,
+   "employees": 68982058.0,
+   "retained": 240576536.0,
+   "tax": 58000000.0,
+   "finance": 194362917.0,
+   "distribution": 561921511.0
+  },
+  "d4": {
+   "paid_up": 150979350.0,
+   "reserves": 1196819807.0,
+   "net_worth": 1347799157.0,
+   "pbt": 262019645.4571886,
+   "current_assets": 2678398620.0,
+   "current_liabilities": 1963889069.0
+  },
+  "d6": {
+   "Service Tax r18": {
+    "C": null,
+    "D": null,
+    "E": 124935805.54,
+    "F": null
+   },
+   "VAT, CST etc. r19": {
+    "C": null,
+    "D": null,
+    "E": null,
+    "F": 46312898.97
+   }
+  },
+  "external_links": [
+   "file:///C:\\Users\\Tejas-PC\\Desktop\\MV%20OMNI%201718%20KJM2\\Cost%20Audit%20Working%202016-17.xlsx"
+  ]
+ },
+ "financial_statements": {
+  "revenue": 4002829467.64,
+  "other_income": 34556854.35,
+  "total_revenue": 4037386321.99,
+  "construction_project_exp": 3390343996.214723,
+  "wip_change": -56629548.0,
+  "employees": 68982057.6,
+  "finance": 194362916.56,
+  "depreciation": 36556890.750520006,
+  "other_cost": 141750363.69,
+  "total_expenses": 3775366676.8152432,
+  "pbt": 262019645.17475653,
+  "current_tax": 58000000.0,
+  "deferred_tax": -2253602.082685178,
+  "profit_for_year": 206273247.2574417,
+  "prev_revenue": 3836974428.8199997,
+  "prev_pbt": 212525383.65493107,
+  "share_capital": 150979350.0,
+  "reserves": 1196819807.4584706,
+  "notes_material_closing": 208230638.0,
+  "notes_wip_closing": 775715057.0,
+  "notes_material_opening": 179182787.0,
+  "notes_wip_opening": 719085509.0,
+  "pl_heading": "STATEMENT OF PROFIT & LOSS FOR THE YEAR ENDED 31ST MARCH, 2017."
+ },
+ "wip": {
+  "opening_total": 719085509.0,
+  "closing_total": 775715056.9066,
+  "opening_sum": 719085509.0,
+  "closing_sum": 775715056.9066,
+  "cpwd_closing": 70500660.9,
+  "cpwd_bill": 74211222.0,
+  "cpwd_diff": 3710561.099999994,
+  "mahipalpur_share": 3710561.1,
+  "heading": [
+   "S. No.",
+   "Project's Name",
+   "Opening",
+   "Closing"
+  ]
+ },
+ "workings_differences": {
+  "total": 369,
+  "per_sheet": {
+   "Control Sheet": 250,
+   "Stock-in-hand": 0,
+   "Costing": 119,
+   "RM & Utilities": 0,
+   " Details Req.": 0
+  }
+ },
+ "year_labels": [
+  {
+   "where": "Financial statements workbook: Profit and loss!A2",
+   "file": "01_input_financial_statements_fy2016_17.xlsx",
+   "label": "STATEMENT OF PROFIT & LOSS FOR THE YEAR ENDED 31ST MARCH, 2017."
+  },
+  {
+   "where": "Financial statements workbook: BALANCE SHEET!A2",
+   "file": "01_input_financial_statements_fy2016_17.xlsx",
+   "label": "BALANCE SHEET AS AT 31ST MARCH, 2017."
+  },
+  {
+   "where": "Input workings: Control Sheet!B3",
+   "file": "06_input_costing_workings.xlsx",
+   "label": "For the year ending 31st March 2017"
+  },
+  {
+   "where": "Input workings: Costing!A3",
+   "file": "06_input_costing_workings.xlsx",
+   "label": "For the year ending 31st March 2017"
+  },
+  {
+   "where": "Input workings, hidden sheet: Stock-in-hand!B3",
+   "file": "06_input_costing_workings.xlsx",
+   "label": "1-Apr-2014 to 31-Mar-2015"
+  },
+  {
+   "where": "Input workings:  Details Req.!A3",
+   "file": "06_input_costing_workings.xlsx",
+   "label": "For the Year : 1st April, 2015  to  31st March, 2017"
+  },
+  {
+   "where": "Output workings: Control Sheet!B3",
+   "file": "07_output_costing_workings.xlsx",
+   "label": "For the year ending 31st March 2017"
+  },
+  {
+   "where": "Output workings: Costing!A3",
+   "file": "07_output_costing_workings.xlsx",
+   "label": "For the year ending 31st March 2017"
+  },
+  {
+   "where": "Output workings, hidden sheet: Stock-in-hand!B3",
+   "file": "07_output_costing_workings.xlsx",
+   "label": "1-Apr-2014 to 31-Mar-2015"
+  },
+  {
+   "where": "Output workings:  Details Req.!A3",
+   "file": "07_output_costing_workings.xlsx",
+   "label": "For the Year : 1st April, 2015  to  31st March, 2017"
+  },
+  {
+   "where": "Annexure: Part A 4!A3",
+   "file": "08_output_cost_audit_annexure.xlsx",
+   "label": "For the Year : 1st April, 2017  to  31st March, 2018"
+  },
+  {
+   "where": "Annexure current-year column: Part A 4!G8",
+   "file": "08_output_cost_audit_annexure.xlsx",
+   "label": "2017-18  (Rs.)"
+  },
+  {
+   "where": "Annexure previous-year column: Part A 4!H8",
+   "file": "08_output_cost_audit_annexure.xlsx",
+   "label": "2016-17  (Rs.)"
+  },
+  {
+   "where": "Annexure D2 current-year column: Part D2!D7",
+   "file": "08_output_cost_audit_annexure.xlsx",
+   "label": "2017-18 (Rs.)"
+  },
+  {
+   "where": "Policy: Part A1!B2",
+   "file": "10_output_annexure_a1_a2_a3_policy.xlsx",
+   "label": "For the Year 2017-18"
+  },
+  {
+   "where": "Policy reporting year start: Part A1!C29",
+   "file": "10_output_annexure_a1_a2_a3_policy.xlsx",
+   "label": "01-04-2017"
+  },
+  {
+   "where": "Policy reporting year end: Part A1!C33",
+   "file": "10_output_annexure_a1_a2_a3_policy.xlsx",
+   "label": "31-03-2018"
+  },
+  {
+   "where": "Form CRA-3 report text",
+   "file": "09_output_cost_audit_report_cra3.doc",
+   "label": "year 2017-18"
+  },
+  {
+   "where": "Form CRA-3 date",
+   "file": "09_output_cost_audit_report_cra3.doc",
+   "label": "1st  day of September, 2018"
+  },
+  {
+   "where": "Previous year annexure PDF, page 1 (text layer)",
+   "file": "05_input_previous_year_annexure_part_a4_2016_17.pdf",
+   "label": "1st April, 2016 to 31st March, 2017"
+  },
+  {
+   "where": "Previous year annexure PDF, title",
+   "file": "05_input_previous_year_annexure_part_a4_2016_17.pdf",
+   "label": "not read"
+  },
+  {
+   "where": "Audited financial statements scan, page 10 heading (read visually)",
+   "file": "02_input_audited_financial_statements_scan_fy2016_17.pdf",
+   "label": "STATEMENT OF PROFIT & LOSS FOR THE YEAR ENDED 31ST MARCH, 2017"
+  },
+  {
+   "where": "WIP scan, page 1 heading (read visually)",
+   "file": "04_input_wip_scan_31_03_2017_iiidem_dwarka.pdf",
+   "label": "WIP AS ON 31.03.2017"
+  },
+  {
+   "where": "WIP workbook, sheet name",
+   "file": "03_input_wip_projectwise_16_17.xlsx",
+   "label": "WIP16-17"
+  }
+ ],
+ "pdf_pages": {
+  "fs_scan": {
+   "pages": 34,
+   "text_chars": 0
+  },
+  "wip_scan": {
+   "pages": 3,
+   "text_chars": 0
+  },
+  "prev_a4": {
+   "pages": 1,
+   "text_chars": 3716
+  }
+ },
+ "missing_inputs": [
+  {
+   "en": "Project-wise cost records (project ledgers)",
+   "gu": "પ્રોજેક્ટ પ્રમાણે પડતરના રેકોર્ડ (પ્રોજેક્ટ ખાતાવહી)",
+   "why_en": "The policy says costs are collected project-wise and then clubbed by activity group. Only activity-group totals are in the workings, so project-wise costs cannot be checked.",
+   "why_gu": "નીતિ કહે છે કે પડતર પ્રોજેક્ટ પ્રમાણે ભેગી થાય છે અને પછી પ્રવૃત્તિ જૂથમાં ભેગી થાય છે. કાર્યપત્રકમાં ફક્ત પ્રવૃત્તિ જૂથના કુલ આંકડા છે, તેથી પ્રોજેક્ટ પ્રમાણે પડતર તપાસી શકાતી નથી."
+  },
+  {
+   "en": "Material-wise quantity and rate (cement, steel, sand, aggregates, pipes)",
+   "gu": "માલ પ્રમાણે જથ્થો અને દર (સિમેન્ટ, સ્ટીલ, રેતી, કપચી, પાઇપ)",
+   "why_en": "The RM & Utilities sheet lists the materials but quantity and amount are blank. Only the total material consumed of each activity group is available.",
+   "why_gu": "RM & Utilities પત્રકમાં માલની યાદી છે પણ જથ્થો અને રકમ ખાલી છે. ફક્ત દરેક પ્રવૃત્તિ જૂથનો કુલ માલ વપરાશ મળે છે."
+  },
+  {
+   "en": "Service tax returns and VAT returns",
+   "gu": "સર્વિસ ટેક્સ રિટર્ન અને VAT રિટર્ન",
+   "why_en": "Part D6 and Details Req. give service tax and VAT figures, but the returns were not supplied.",
+   "why_gu": "Part D6 અને Details Req.માં સર્વિસ ટેક્સ અને VATના આંકડા છે, પણ રિટર્ન મળ્યાં નથી."
+  },
+  {
+   "en": "Decision on the reporting year and on which workings workbook is final",
+   "gu": "રિપોર્ટના વર્ષ અને કયું કાર્યપત્રક અંતિમ છે તેનો નિર્ણય",
+   "why_en": "Year labels conflict, and the two workings workbooks differ in 369 cells. No year and no final workbook was chosen by the agent.",
+   "why_gu": "વર્ષનાં લખાણ અલગ છે, અને બે કાર્યપત્રકોમાં 369 ખાનાં અલગ છે. Agentએ કોઈ વર્ષ કે અંતિમ કાર્યપત્રક પસંદ કર્યું નથી."
+  },
+  {
+   "en": "Previous year cost statements for the 2015-16 column",
+   "gu": "2015-16ના ખાના માટે ગયા વર્ષનાં પડતર પત્રકો",
+   "why_en": "The previous-year annexure page gives 2015-16 revenue by service, but no 2015-16 cost statements were supplied.",
+   "why_gu": "ગયા વર્ષના જોડાણના પાનામાં સેવા પ્રમાણે 2015-16નું વેચાણ છે, પણ 2015-16નાં પડતર પત્રકો મળ્યાં નથી."
+  }
+ ]
+}

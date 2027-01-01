@@ -1,0 +1,487 @@
+{
+  "company": "M V OMNI PROJECTS (INDIA) LIMITED",
+  "files": {
+    "fs": "01_input_financial_statements_fy2016_17.xlsx",
+    "fs_scan": "02_input_audited_financial_statements_scan_fy2016_17.pdf",
+    "wip": "03_input_wip_projectwise_16_17.xlsx",
+    "wip_scan": "04_input_wip_scan_31_03_2017_iiidem_dwarka.pdf",
+    "prev_a4": "05_input_previous_year_annexure_part_a4_2016_17.pdf",
+    "workings_input": "06_input_costing_workings.xlsx",
+    "workings_output": "07_output_costing_workings.xlsx",
+    "annexure": "08_output_cost_audit_annexure.xlsx",
+    "cra3": "09_output_cost_audit_report_cra3.doc",
+    "policy": "10_output_annexure_a1_a2_a3_policy.xlsx"
+  },
+  "file_roles": {
+    "fs": "Input: financial statements workbook, F.Y. 2016-17",
+    "fs_scan": "Input: scanned audited financial statements, J. T. Shah & Co., year ended 31 March 2017, 34 pages, no text layer",
+    "wip": "Input: project-wise opening and closing WIP, WIP16-17",
+    "wip_scan": "Input: scanned WIP as on 31.03.2017, work no. 1, IIIDEM Campus, Sector 13 Dwarka, 3 pages",
+    "prev_a4": "Input: previous year cost audit annexure Part A4, 1 April 2016 to 31 March 2017, 1 page",
+    "workings_input": "Input: costing workings (Control Sheet, Stock-in-hand, Costing, RM & Utilities, Details Req.)",
+    "workings_output": "Output: costing workings, same sheet names as 06 but revised allocation",
+    "annexure": "Output: cost audit annexure Part A4, C1, C2 and D1 to D6",
+    "cra3": "Output: cost audit report Form CRA-3",
+    "policy": "Output: annexure Part A1, A2, A3 cost accounting policy"
+  },
+  "sheets": {
+    "control": "Control Sheet",
+    "stock": "Stock-in-hand",
+    "costing": "Costing",
+    "rm": "RM & Utilities",
+    "details": " Details Req.",
+    "wip": "WIP16-17",
+    "fs_pl": "Profit and loss",
+    "fs_bs": "BALANCE SHEET",
+    "fs_notes": "NOTES",
+    "fs_notes_pl": "Notes - PNL"
+  },
+  "control_columns": {
+    "total": "C",
+    "not_costing": "D",
+    "civil": "E",
+    "roads": "F",
+    "gas": "G",
+    "water": "H",
+    "tele": "I",
+    "canals": "J",
+    "admin": "K",
+    "selling": "L",
+    "finance": "M",
+    "check": "N"
+  },
+  "control_rows": {
+    "revenue_lines": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "revenue_total": 21,
+    "other_income_lines": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "other_income_total": 32,
+    "project_exp_lines": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "project_exp_total": 43,
+    "material_opening": 45,
+    "purchase_lines": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "material_subtotal": 55,
+    "material_closing": 56,
+    "material_consumed": 57,
+    "direct_total": 58,
+    "wip_opening": 62,
+    "wip_closing": 64,
+    "wip_change": 65,
+    "employee_lines": [
+      69,
+      70,
+      71
+    ],
+    "employee_total": 72,
+    "finance_lines": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
+    ],
+    "finance_total": 84,
+    "dep_lines": [
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ],
+    "dep_total": 99,
+    "other_total": 172,
+    "total_expenses": 174,
+    "pbt": 176,
+    "pl_sum": 178,
+    "control_check": 179,
+    "summary": {
+      "materials": 183,
+      "utilities": 184,
+      "employees": 185,
+      "direct": 186,
+      "stores": 187,
+      "repairs": 188,
+      "qc": 189,
+      "rd": 190,
+      "royalty": 191,
+      "depreciation": 192,
+      "other_oh": 193,
+      "wip": 194,
+      "total_cost": 195
+    }
+  },
+  "services": [
+    {
+      "key": "civil",
+      "name": "Civil Work",
+      "name_gu": "સિવિલ કામ",
+      "cols": [
+        "E"
+      ],
+      "costing_row": 7,
+      "margin_row": 19,
+      "c2_sheet": "Para C2-Civil",
+      "d1_row": 13,
+      "a4_row": 10,
+      "c1_col_current": "D",
+      "details_row": 9
+    },
+    {
+      "key": "roads",
+      "name": "Construction of highways, roads, rails, bridges, etc.",
+      "name_gu": "હાઇવે, રસ્તા, રેલ, પુલ વગેરેનું બાંધકામ",
+      "cols": [
+        "F"
+      ],
+      "costing_row": 8,
+      "margin_row": 20,
+      "c2_sheet": "Para C2-Roads,Rails",
+      "d1_row": 14,
+      "a4_row": 11,
+      "c1_col_current": "E",
+      "details_row": 10
+    },
+    {
+      "key": "pipelines",
+      "name": "Laying of pipelines - Gas, Water",
+      "name_gu": "ગેસ અને પાણીની પાઇપલાઇન નાખવી",
+      "cols": [
+        "G",
+        "H"
+      ],
+      "costing_row": 9,
+      "margin_row": 21,
+      "c2_sheet": "Para C2-Gas,Water Pipelines",
+      "d1_row": 15,
+      "a4_row": 12,
+      "c1_col_current": "F",
+      "details_row": 11
+    },
+    {
+      "key": "tele",
+      "name": "Tele-Communication",
+      "name_gu": "ટેલિકોમ્યુનિકેશન",
+      "cols": [
+        "I"
+      ],
+      "costing_row": 10,
+      "margin_row": 22,
+      "c2_sheet": "Para C2-Tele",
+      "d1_row": 16,
+      "a4_row": 13,
+      "c1_col_current": "G",
+      "details_row": 12
+    },
+    {
+      "key": "canals",
+      "name": "Canals",
+      "name_gu": "નહેરો",
+      "cols": [
+        "J"
+      ],
+      "costing_row": 11,
+      "margin_row": 23,
+      "c2_sheet": "Para C2-Canals",
+      "d1_row": 17,
+      "a4_row": 14,
+      "c1_col_current": "H",
+      "details_row": 13
+    }
+  ],
+  "costing_layout": {
+    "output": {
+      "admin_direct": "D",
+      "admin_alloc": "E",
+      "selling_direct": "F",
+      "selling_alloc": "G",
+      "finance_direct": "H",
+      "finance_alloc": "I",
+      "cost_of_sales": "J",
+      "sales": "K",
+      "margin": "L",
+      "total_row": 24,
+      "pl_row": 25,
+      "reco_item": "L27",
+      "reco_total": "L28",
+      "finance_pl": "L30",
+      "check": "L31"
+    },
+    "input": {
+      "admin": "D",
+      "selling_direct": "E",
+      "selling_alloc": "F",
+      "finance": "G",
+      "cost_of_sales": "H",
+      "sales": "I",
+      "margin": "J",
+      "total_row": 24,
+      "pl_row": 25,
+      "reco_item": "J27",
+      "reco_total": "J28",
+      "finance_pl": "J30",
+      "check": "J31"
+    }
+  },
+  "fs_cells": {
+    "revenue": "C7",
+    "other_income": "C8",
+    "total_revenue": "C9",
+    "construction_project_exp": "C12",
+    "wip_change": "C13",
+    "employees": "C14",
+    "finance": "C15",
+    "depreciation": "C16",
+    "other_cost": "C17",
+    "total_expenses": "C19",
+    "pbt": "C21",
+    "current_tax": "C24",
+    "deferred_tax": "C25",
+    "profit_for_year": "C26",
+    "prev_revenue": "D7",
+    "prev_pbt": "D21",
+    "share_capital": "C7",
+    "reserves": "C8",
+    "notes_material_closing": "E212",
+    "notes_wip_closing": "E213",
+    "notes_material_opening": "F212",
+    "notes_wip_opening": "F213"
+  },
+  "wip_cells": {
+    "first_row": 4,
+    "last_row": 58,
+    "total_row": 59,
+    "opening_col": "C",
+    "closing_col": "D",
+    "cpwd_row": 50,
+    "cpwd_bill_col": "F",
+    "cpwd_diff_col": "G",
+    "mahipalpur_row": 51,
+    "mahipalpur_share_col": "F"
+  },
+  "transcribed_scans": {
+    "note": "The scanned PDFs have no text layer. These figures were read visually from rendered pages and are recorded here so the checks can run. Item lines of the WIP scan were not transcribed one by one.",
+    "fs_scan": {
+      "pages": 34,
+      "page_9_balance_sheet": {
+        "share_capital": 150979350,
+        "reserves": 1196819807,
+        "inventories": 983945695,
+        "total": 3502077704
+      },
+      "page_10_profit_and_loss": {
+        "revenue": 4002829468,
+        "other_income": 34556854,
+        "total_revenue": 4037386322,
+        "construction_project_expenses": 3390343996,
+        "wip_change": -56629548,
+        "employees": 68982058,
+        "finance": 194362917,
+        "depreciation": 36556891,
+        "other_cost": 141750364,
+        "total_expenses": 3775366677,
+        "pbt": 262019645,
+        "current_tax": 58000000,
+        "deferred_tax": -2253602,
+        "profit_for_year": 206273247
+      },
+      "page_25_notes": {
+        "contracts_revenue": 4002829468,
+        "other_income_total": 34556854,
+        "material_opening": 179182787,
+        "purchases": 596293863,
+        "material_closing": 208230638,
+        "material_consumed": 567246012,
+        "wip_opening": 719085509,
+        "wip_closing": 775715057,
+        "wip_change": -56629548
+      }
+    },
+    "wip_scan": {
+      "pages": 3,
+      "heading": "WIP AS ON 31.03.2017, work NO. 1, SECTOR 13, DWARKA, NEW DELHI - 110075, C/o IIIDEM Campus at Plot No.-1, Sector-13, Dwarka, New Delhi (SH: Institutional & Hostel Block), Election Commission of India, Central Public Works Department, M.V. OMNI PROJECTS (INDIA) LIMITED",
+      "page_3_totals": {
+        "civil_works_A": 21927080,
+        "electro_mechanical_B": 21290144,
+        "escalation_C": 13336480,
+        "service_tax_D": 17657518,
+        "total_A_B_C_D": 74211222
+      }
+    },
+    "prev_a4": {
+      "pages": 1,
+      "title_in_header": "M V OMNI CAR 1617 Part - A4 to D6.xlsx",
+      "year": "1st April, 2016 to 31st March, 2017",
+      "current_2016_17": {
+        "civil": 1821720105,
+        "roads": 274845038,
+        "pipelines": 1690187451,
+        "tele": 115668340,
+        "canals": 100408534,
+        "total_revenue_operations": 4002829468,
+        "other_income": 34556854,
+        "total_revenue": 4037386322,
+        "service_tax_turnover": 595997548
+      },
+      "previous_2015_16": {
+        "civil": 2161300998,
+        "roads": 168543341,
+        "pipelines": 1313190674,
+        "tele": 84961727,
+        "canals": 108977689,
+        "total_revenue_operations": 3836974429,
+        "other_income": 26966100,
+        "total_revenue": 3863940529,
+        "service_tax_turnover": 102678780
+      }
+    }
+  },
+  "year_label_cells": [
+    [
+      "fs",
+      "Profit and loss",
+      "A2",
+      "Financial statements workbook"
+    ],
+    [
+      "fs",
+      "BALANCE SHEET",
+      "A2",
+      "Financial statements workbook"
+    ],
+    [
+      "workings_input",
+      "Control Sheet",
+      "B3",
+      "Input workings"
+    ],
+    [
+      "workings_input",
+      "Costing",
+      "A3",
+      "Input workings"
+    ],
+    [
+      "workings_input",
+      "Stock-in-hand",
+      "B3",
+      "Input workings, hidden sheet"
+    ],
+    [
+      "workings_input",
+      " Details Req.",
+      "A3",
+      "Input workings"
+    ],
+    [
+      "workings_output",
+      "Control Sheet",
+      "B3",
+      "Output workings"
+    ],
+    [
+      "workings_output",
+      "Costing",
+      "A3",
+      "Output workings"
+    ],
+    [
+      "workings_output",
+      "Stock-in-hand",
+      "B3",
+      "Output workings, hidden sheet"
+    ],
+    [
+      "workings_output",
+      " Details Req.",
+      "A3",
+      "Output workings"
+    ],
+    [
+      "annexure",
+      "Part A 4",
+      "A3",
+      "Annexure"
+    ],
+    [
+      "annexure",
+      "Part A 4",
+      "G8",
+      "Annexure current-year column"
+    ],
+    [
+      "annexure",
+      "Part A 4",
+      "H8",
+      "Annexure previous-year column"
+    ],
+    [
+      "annexure",
+      "Part D2",
+      "D7",
+      "Annexure D2 current-year column"
+    ],
+    [
+      "policy",
+      "Part A1",
+      "B2",
+      "Policy"
+    ],
+    [
+      "policy",
+      "Part A1",
+      "C29",
+      "Policy reporting year start"
+    ],
+    [
+      "policy",
+      "Part A1",
+      "C33",
+      "Policy reporting year end"
+    ]
+  ]
+}

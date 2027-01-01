@@ -1,0 +1,7 @@
+===== annexure / Part-C NA state=visible
+A1=PART - C
+A2=For Service Sector
+A4=Name Of The Company : Kothi Steel Limited [='A4'!A1]
+A5=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [='A4'!A2:F2]
+A6=For the Year : 1st April, 2017  to  31st March, 2018 [='A4'!A3]
+A9=The Company is manufacturing  unit only.  There are therefore no details relating to Part-C of the Annexure to the Cost Audit Report.

@@ -1,0 +1,58 @@
+===== annexure / Part C (2A,B,C) state=hidden
+A1=PART - C
+A2=For Service Sector
+A4=#REF! [='Part C (2)'!A4]
+A5=#REF! [='Part C (2)'!A5:C5] | J5=Part C (2 A)   
+A6=#REF! [=+'Part C (2)'!A6]
+A8=Name of Service : [=+'Part C (2)'!A8]
+A9=Service Code (if applicable) : [=+'Part C (2)'!A9]
+A11=Details of Materials Consumed
+A13=Sr. | B13=Description of Material | C13=Category | D13=UoM | E13=2014-15 | H13=2013-14
+E14=Quantity | F14=Rate Per Unit (Rs.) | G14=Amount (Rs.) | H14=Quantity | I14=Rate Per Unit (Rs.) | J14=Amount (Rs.)
+A16=1
+A17=2 [=A16+1]
+A18=3 [=A17+1]
+A19=4 [=A18+1]
+A20=5 [=A19+1]
+A21=6 [=A20+1]
+A22=7 [=A21+1]
+A23=8 [=A22+1]
+A24=9 [=A23+1]
+A25=10 [=A24+1]
+A29=Note : Category :- Indigenous/ imported/ Self Manufactured
+A33=#REF! [=A4]
+A34=#REF! [=A5] | J34=Part C (2 B)   
+A35=#REF! [=A6]
+A37=Name of Service : [=A8]
+A38=Service Code (if applicable) : [=A9]
+A40=Details of Utilities Consumed
+A42=Sr. | B42=Description of Utilities | D42=UoM | E42=2014-15 | H42=2013-14
+E43=Quantity | F43=Rate Per Unit (Rs.) | G43=Amount (Rs.) | H43=Quantity | I43=Rate Per Unit (Rs.) | J43=Amount (Rs.)
+A45=1
+A46=2 [=A45+1]
+A47=3 [=A46+1]
+A48=4 [=A47+1]
+A49=5 [=A48+1]
+A50=6 [=A49+1]
+A51=7 [=A50+1]
+A52=8 [=A51+1]
+A53=9 [=A52+1]
+A54=10 [=A53+1]
+A59=#REF! [=A33]
+A60=#REF! [=A34] | G60=Para C (2 C)   
+A61=#REF! [=A35]
+A63=Name of Service : [=A37]
+A64=Service Code (if applicable) : [=A38]
+A66=Details of Industry Specific Operating Expenses
+A68=Sr. | B68=Description of Industry Specific Operating Expenses | E68=UoM | F68=2014-15 | G68=2013-14
+F69=Amount (Rs.) | G69=Amount (Rs.)
+A71=1
+A72=2 [=A71+1]
+A73=3 [=A72+1]
+A74=4 [=A73+1]
+A75=5 [=A74+1]
+A76=6 [=A75+1]
+A77=7 [=A76+1]
+A78=8 [=A77+1]
+A79=9 [=A78+1]
+A80=10 [=A79+1]

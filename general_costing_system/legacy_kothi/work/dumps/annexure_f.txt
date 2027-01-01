@@ -1,0 +1,866 @@
+===== SHEET 'A4' dims=A1:J37 state=visible
+A1='Name Of The Company : Kothi Steel Limited'
+A2='Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001'
+A3='For the Year : 1st April, 2017  to  31st March, 2018'
+H4='Part - A4     '
+A5='PRODUCT/SERVICE DETAILS (for the company as a whole)'
+A7='Sr.' | B7='Name of Product(s) /Service(s)' | D7='UOM' | E7='CETA heading (wherever applicable)' | F7='Whether Covered under Cost Audit (Yes/No)' | G7='Net Operational Revenue (net of taxes, duties etc.)'
+G8='2017-18  (Rs.)' | H8='2016-17  (Rs.)'
+A10='A' | B10=1 | C10='M.S.Ingots' | D10='MT' | E10='7206 10 90' | F10='Yes' | G10='=[1]Costing!$R$31' | H10=0
+B11=2 | C11='Casting' | D11='MT' | E11='7325 99 99' | F11='Yes' | G11='=[1]Costing!$R$32' | H11=15519783
+B12=3 | C12='CTD Bars' | D12='MT' | E12='7214 99 90' | F12='Yes' | G12='=[1]Costing!$R$38' | H12=0
+B13=4 | C13='C.I.Mould' | D13='MT' | E13='8454 20 20' | F13='Yes' | G13='=[1]Costing!$R$33' | H13=1400520
+B14=5 | C14='Billets' | D14='MT' | E14='7207 19 20' | F14='Yes' | G14='=[1]Costing!$R$40+[1]Costing!$R$42+[1]Costing!$R$34' | H14=1782834571
+B15=6 | C15='TMT Bars' | D15='MT' | E15='7214 20 90' | F15='Yes' | G15='=[1]Costing!$R$44' | H15=35572485
+B16=7 | C16='RM Sales' | D16='MT' | E16='7204 49 00' | F16='No' | G16='=-[1]Control!$C$98' | H16=27639154
+A18='B' | C18='Total net revenue from operations' | G18='=SUM(G10:G16)' | H18='=SUM(H10:H16)'
+A20='C' | C20='Other Incomes of company' | G20='=-[1]Control!$C$106-[1]Control!$C$108-[1]Control!$C$101-[1]Control!$C$102' | H20=1565836
+A22='D' | C22='Total revenue as per financial Accounts' | G22='=G20+G18' | H22='=H20+H18'
+A24='E' | C24='Exceptional, Extra ordinary and Other Comprehensive Income, If any' | G24=0 | H24=0
+A26='F' | C26='Total Revenue Including Exceptional, Extra Ordinary and Other Comprehensive Income, if any' | G26='=G24+G22' | H26='=H24+H22' | I26='=3287151320-G26' | J26='Excise Duty difference'
+A28='G' | C28='Turnover as per Excise/service Tax Records \n(Apr-June 17 for  2017-18)' | G28="='D6'!C21" | H28=1862966513
+A30='Note: Difference in Assessable Value and Net Revenue from Operations as per the details provided by the Company:'
+A31='Total Revenue as per Financial Accounts is for the accounting year, whereas Turnover as per Excise/Service Tax Records is for the period upto 30th June, 2017.'
+A32='Note:' | C32='Reconciliation of Income as per Para F above with audited annual report:' | G32='2017-18  (Rs.)' | H32='2016-17  (Rs.)'
+C34='Total Income as per Audited Annual Report:              ' | G34=3287151320 | H34=2094012997
+C35='Less: Excise Shown under Manufacturing Expense' | G35=-89929934 | H35=-229480648
+C36='Net Income ' | G36='=G34+G35' | H36='=H34+H35'
+G37='=G36-G26' | H37='=H36-H26'
+===== SHEET 'B1' dims=A1:Q57 state=visible
+A1='PART-B'
+A2='For Manufacturing Sector'
+A4="=+'A4'!A1"
+A5="=+'A4'!A2:F2"
+A6="=+'A4'!A3"
+N7='Part - B1   '
+A8='Name of Product : M.S.Ingots, Casting, C.I.Mould, Billets & CTD Bars'
+A9='CETA Heading : 7206 10 90, 7325 99 99,  8454 20 20, 7207 19 20 & 7214 20 90'
+A11='QUANTITATIVE INFORMATION'
+A13='Sr.' | B13='Particulars' | C13='UOM' | D13='2017-18' | J13='2016-17'
+D14='M.S.Ingots' | E14='Casting' | F14='C.I.Mould' | G14='Billets' | H14='CTD Bars ' | I14='TMT Bars' | J14='M.S.Ingots' | K14='Casting' | L14='C.I.Mould' | M14='Billets' | N14='CTD Bars ' | O14='TMT Bars'
+A15=1 | B15='Available Capacity :'
+A16='(a)' | B16='Installed Capacity' | C16='MT' | D16='Note 1' | J16='Note 1'
+A17='(b)' | B17='Capacity enhanced during the year, if any'
+A18='(c)' | B18='Capacity available through leasing arrangements, if any' | C18='MT'
+A19='(d)' | B19='Capacity available through loan license /third parties'
+A20='(e)' | B20='Total available Capacity' | C20='MT'
+A22=2 | B22='Actual production :'
+A23='(a)' | B23='Self manufactured' | C23='=C16' | D23='=0' | E23='=[1]Costing!$E$32' | F23='=[1]Costing!$E$33' | G23='=[1]Costing!$E$34+[1]Costing!$E$40+[1]Costing!$E$42' | H23=0 | I23='=[1]Costing!$E$44' | J23=0 | K23=311.85 | L23=26.03 | M23=73350.51 | N23=0 | O23=1340.305
+A24='(b)' | B24='Produced under leasing arrangements'
+A25='(c)' | B25='Produced on loan license/by third parties on job work'
+A26='(d)' | B26='Total Production' | D26='=SUM(D23:D25)' | E26='=SUM(E23:E25)' | F26='=SUM(F23:F25)' | G26='=SUM(G23:G25)' | H26='=SUM(H23:H25)' | I26='=SUM(I23:I25)' | J26='=SUM(J23:J25)' | K26='=SUM(K23:K25)' | L26='=SUM(L23:L25)' | M26='=SUM(M23:M25)' | N26='=SUM(N23:N25)' | O26='=SUM(O23:O25)'
+A28=3 | B28='Production as per Excise Records' | D28='=D26' | E28='=21.5+8.02+0' | F28='=F26' | G28='=5662.825+5599.35+5097.47+877.91+865.9+891.62+929.885+306.06+89.175-22.705-234.69' | H28='=H26' | I28='=2391.695+1515.795+1589.26' | K28='=K26' | L28='=L26' | M28='=M26' | O28='=O26'
+A30=4 | B30='Capacity Utilization (in-house)' | C30='%' | D30='Note 1' | J30='Note 1'
+A32=5 | B32='Finished Goods Purchased'
+A33='(a)' | B33='Domestic purchase'
+A34='(b)' | B34='Imports'
+A35='(c)' | B35='Total Purchases' | C35='=C16' | D35='=SUM(D33:D34)' | E35='=SUM(E33:E34)' | F35='=SUM(F33:F34)' | G35='=SUM(G33:G34)' | J35=0 | K35=0 | L35=0 | M35=0
+A37=6 | B37='Stock & Other Adjustments :'
+A38='(a)' | B38='(Increase)/Decrease in Stock of Finished Goods' | C38='=C16' | D38=0 | E38='=[1]Costing!$G$32-[1]Costing!$I$32' | F38='=[1]Costing!$G$33-[1]Costing!$I$33' | G38='=([1]Costing!$G$34+[1]Costing!$G$40+[1]Costing!$G$42)-([1]Costing!$I$34+[1]Costing!$I$40+[1]Costing!$I$42)' | H38='=[1]Costing!$G$38-[1]Costing!$I$38' | I38='=[1]Costing!$G$44-[1]Costing!$I$44' | J38=0 | K38=0 | L38=16.41 | M38=-113.375 | N38=0 | O38=-177.755
+A39='(b)' | B39='Self/Captive Consumption '
+A40='(c)' | B40='Other Quantitative Adjustments, if any'
+A41='(d)' | B41='Total Adjustments' | C41='=C16' | D41=0 | E41='=SUM(E38:E40)' | F41='=SUM(F38:F40)' | G41='=SUM(G38:G40)' | H41='=SUM(H38:H40)' | I41='=SUM(I38:I40)' | J41=0 | K41='=SUM(K38:K40)' | L41='=SUM(L38:L40)' | M41='=SUM(M38:M40)' | N41='=SUM(N38:N40)' | O41='=SUM(O38:O40)'
+A43=7 | B43='Total Available Quantity for Sales [2(d)+5(c)-6(d)]' | C43='=C16' | D43='=D26+D35+D41' | E43='=E26+E35+E41' | F43='=F26+F35+F41' | G43='=G26+G35+G41' | H43='=H26+H35+H41' | I43='=I26+I35+I41' | J43='=J26+J35+J41' | K43='=K26+K35+K41' | L43='=L26+L35+L41' | M43='=M26+M35+M41' | N43='=N26+N35+N41' | O43='=O26+O35+O41'
+A45=8 | B45='Actual Sales :'
+A46='(a)' | B46='Domestic Sales of Product' | C46='=C16' | D46=0 | E46='=[1]Costing!$K$32' | F46='=[1]Costing!$K$33' | G46='=[1]Costing!$K$34+[1]Costing!$K$40+[1]Costing!$K$42' | H46=0 | I46='=[1]Costing!$K$44' | J46=0 | K46=311.85 | L46=42.440000000000005 | M46=73237.13499999998 | N46=0 | O46=1162.5500000000002
+A47='(b)' | B47='Domestic Sales of Traded Product'
+A48='(c)' | B48='Export Sales of Product' | C48='=C16'
+A49='(d)' | B49='Export Sales Traded Product'
+A50='(e)' | B50='Total Quantity Sold' | C50='=C16' | D50='=SUM(D46:D49)' | E50='=SUM(E46:E49)' | F50='=SUM(F46:F49)' | G50='=SUM(G46:G49)' | H50='=SUM(H46:H49)' | I50='=SUM(I46:I49)' | J50='=SUM(J46:J49)' | K50='=SUM(K46:K49)' | L50='=SUM(L46:L49)' | M50='=SUM(M46:M49)' | N50='=SUM(N46:N49)' | O50='=SUM(O46:O49)'
+A51='Note : 1 (For the year 2017-18) : The installed capacity of the Godhra plant is 80,000 MT, the Awakhal plant is 12,000 MT and the Mamsa plant is 25,200 MT. The plant wise utilization of the Godhra plant is 89.43%, Awakhal plant is 97.22% and Mamsa plant is 89.35%. However, the overall capacity utilization is 90.21%.'
+A52='Note : 2 (For the year 2016-17) : The installed capacity of the Godhra plant is 66,000 MT, the Awakhal plant is 12,000 MT and the Mamsa plant is 25,200 MT. The plant wise utilization of the Godhra plant is 93.40%, Awakhal plant is 93.13% and Mamsa plant is 8.76%. However, the overall capacity utilization is 72.70%.'
+D53='=+D26+D35+D41-D43' | E53='=+E26+E35+E41-E43' | F53='=+F26+F35+F41-F43' | G53='=+G26+G35+G41-G43' | H53='=+H26+H35+H41-H43' | I53='=+I26+I35+I41-I43'
+D54='=D43-D50' | E54='=E43-E50' | F54='=F43-F50' | G54='=G43-G50' | H54='=H43-H50' | I54='=I43-I50' | N54=80000 | O54=12000 | P54=25200
+G55='As per Tax Audit Report' | I55=104300 | L55='=SUM(N54:P54)' | M55='=25200+25200' | N55='Godhra' | O55='Awakhal' | P55='Mamsa'
+G56='As per Costing' | I56='=SUM(E50:I50)' | L56='=SUM(D23:I23)' | N56='=[1]Costing!$E$36' | O56='=[1]Costing!$E$40' | P56='=[1]Costing!$E$42+[1]Costing!$E$44'
+G57='Check to be zero' | I57='=I55-I56' | L57='=L56/L55*100' | N57='=N56/N54*100' | O57='=O56/O54*100' | P57='=P56/P54*100'
+===== SHEET 'B2 Ingots' dims=A1:L107 state=visible
+A1='PART-B ' | L1='Discontinue'
+A2='For Manufacturing Sector'
+A4="=+'B1'!A4"
+A5="=+'B1'!A5:C5"
+A6="=+'B1'!A6"
+A8='Name of Product : M.S.Ingots'
+A9='CETA Heading : 7206 10 90' | J9='Part - B2 (1)'
+A10='Unit of Measure : MT' | J10='Page - 1'
+A12='ABRIDGED COST STATEMENT'
+A14='Sr.' | B14='Year' | E14='Production' | F14='Finished Goods Purchased' | G14='Finished Stock Adjustment' | H14='Captive Consumption' | I14='Other Adjustments' | J14='Quantity Sold'
+A15=1 | B15='2017-18' | E15="='B1'!D26" | F15=0 | G15="='B1'!D41" | H15=0 | I15=0 | J15='=E15+F15+G15-H15+I15' | K15="='B1'!D50-'B2 Ingots'!J15"
+A16=2 | B16='2016-17' | E16=0 | F16=0 | G16=0 | H16=0 | I16=0 | J16=0
+A18='Sr.' | B18='Particulars' | G18='2017-18' | I18='2016-17'
+G19='Amount (Rs.)' | H19='Rate Per Unit (Rs.)' | I19='Amount (Rs.)' | J19='Rate Per Unit (Rs.)'
+A21=1 | B21='Materials Consumed (specify details as per Part B-2A)' | G21='=[1]Costing!$F$7' | H21='=IF($E$15>0,G21/$E$15,0)' | I21=0 | J21=0
+A22='=A21+1' | B22='Process Materials/Chemicals' | G22=0 | H22='=IF($E$15>0,G22/$E$15,0)' | I22=0 | J22=0
+A23='=A22+1' | B23='Utilities (specify details as per Part B-2B )' | G23='=[1]Costing!$I$7' | H23='=IF($E$15>0,G23/$E$15,0)' | I23=0 | J23=0
+A24='=A23+1' | B24='Direct Employees Cost' | G24='=[1]Costing!$H$7' | H24='=IF($E$15>0,G24/$E$15,0)' | I24=0 | J24=0
+A25='=A24+1' | B25='Direct Expenses' | G25='=[1]Costing!$K$7' | H25='=IF($E$15>0,G25/$E$15,0)' | I25=0 | J25=0
+A26='=A25+1' | B26='Consumable Stores and Spares' | G26='=[1]Costing!$J$7' | H26='=IF($E$15>0,G26/$E$15,0)' | I26=0 | J26=0
+A27='=A26+1' | B27='Repairs and Maintenance' | G27='=[1]Costing!$L$7' | H27='=IF($E$15>0,G27/$E$15,0)' | I27=0 | J27=0
+A28='=A27+1' | B28='Quality Control Expenses' | G28=0 | H28='=IF($E$15>0,G28/$E$15,0)' | I28=0 | J28=0
+A29='=A28+1' | B29='Research and Development Expenses' | G29=0 | H29='=IF($E$15>0,G29/$E$15,0)' | I29=0 | J29=0
+A30='=A29+1' | B30='Technical know-how Fee / Royalty' | G30=0 | H30='=IF($E$15>0,G30/$E$15,0)' | I30=0 | J30=0
+A31='=A30+1' | B31='Depreciation/Amortization' | G31='=[1]Costing!$M$7' | H31='=IF($E$15>0,G31/$E$15,0)' | I31=0 | J31=0
+A32='=A31+1' | B32='Other Production Overheads' | G32='=[1]Costing!$N$7' | H32='=IF($E$15>0,G32/$E$15,0)' | I32=0 | J32=0
+A33='=A32+1' | B33='Industry Specific Operating Expenses (specify details as per Part B-2C)' | G33=0 | H33='=IF($E$15>0,G33/$E$15,0)' | I33=0 | J33=0
+A34='=A33+1' | B34='Total (1 to 13)' | G34='=SUM(G21:G33)' | H34='=SUM(H21:H33)' | I34=0 | J34=0
+A35='=A34+1' | B35='Increase/Decrease in Work-in-Progress' | G35=0 | H35='=IF($E$15>0,G35/$E$15,0)' | I35=0 | J35=0
+A36='=A35+1' | B36='Less: Credits for Recoveries, if any' | G36='=[1]Costing!$O$7' | H36=0 | I36=0 | J36=0
+A37='=A36+1' | B37='Primary Packing Cost' | G37=0 | I37=0 | J37=0
+A38='=A37+1' | B38='Cost of Production/Operations (14 + 15 to 17)' | G38='=G34+SUM(G35:G37)' | H38=0 | I38=0 | J38=0
+A39='=A38+1' | B39='Cost of Finished Goods Purchased' | G39=0 | H39=0 | I39=0 | J39=0
+A40='=A39+1' | B40='Total Cost of Production and Purchases (18 + 19)' | G40='=G38+G39' | H40='=H38+H39' | I40=0 | J40=0
+A41='=A40+1' | B41='Increase/Decrease in Stock of Finished Goods' | G41='=[1]Costing!$H$27-[1]Costing!$J$27' | H41='=H44-H40' | I41=0 | J41=0
+A42='=A41+1' | B42='Less: Self/Captive Consumption ' | G42=0 | H42=0 | I42=0 | J42=0
+A43='=A42+1' | B43='Other Adjustments (if any)' | G43=0 | H43=0 | I43=0 | J43=0
+A44='=A43+1' | B44='Cost of Production/Operation of Product Sold (20 + 21 to 23)' | G44='=G40+SUM(G41:G43)' | H44='=IF($J$15>0,G44/$J$15,0)' | I44=0 | J44=0
+A45='=A44+1' | B45='Administrative Overheads' | G45='=[1]Costing!$M$27' | H45='=IF($J$15>0,G45/$J$15,0)' | I45=0 | J45=0
+A46='=A45+1' | B46='Secondary Packing Cost' | G46=0 | H46='=IF($J$15>0,G46/$J$15,0)' | I46=0 | J46=0
+A47='=A46+1' | B47='Selling and Distribution Overheads' | G47='=[1]Costing!$N$27' | H47='=IF($J$15>0,G47/$J$15,0)' | I47=0 | J47=0
+A48='=A47+1' | B48='Cost of Sales before Interest (24 to 27)' | G48='=SUM(G44:G47)' | H48='=SUM(H44:H47)' | I48=0 | J48=0
+A49='=A48+1' | B49='Interest and Financing Charges' | G49='=[1]Costing!$O$27' | H49='=IF($J$15>0,G49/$J$15,0)' | I49=0 | J49=0
+A50='=A49+1' | B50='Cost of Sales (28 + 29)' | G50='=G48+G49' | H50='=H48+H49' | I50=0 | J50=0
+A51='=A50+1' | B51='Net Sales Realisation (Net of Taxes and Duties)' | G51='=[1]Costing!$R$27' | H51='=IF($J$15>0,G51/$J$15,0)' | I51=0 | J51=0
+A52='=A51+1' | B52='Margin [Profit/(Loss) as per Cost Accounts] (31 - 30)' | G52='=G51-G50' | H52='=H51-H50' | I52=0 | J52=0
+G53='=[1]Costing!$S$27'
+G54='=G52-G53'
+A57='=A4'
+A58='=A5'
+A59='=A6'
+A61='=A8' | J61='Part - B2 (1)'
+A62='=A9' | J62='Page - 2'
+A64='A. Details of Materials Consumed'
+A66='Sr.' | B66='Description of Material' | C66='Category' | D66='UOM' | E66='2017-18' | H66='2016-17'
+E67='Quantity' | F67='Rate Per Unit (Rs.)' | G67='Amount (Rs.)' | H67='Quantity' | I67='Rate Per Unit (Rs.)' | J67='Amount (Rs.)'
+A69=1 | B69='Scrap' | C69='Indigenous' | D69='MT' | E69='=[1]Costing!$E$7' | F69=0 | G69='=[1]Costing!$F$7' | H69=0 | I69=0 | J69=0
+B71='Total' | G71='=SUM(G69:G69)' | J71='=SUM(J69:J69)' | K71='=G21-G71'
+A75='=+A57'
+A76='=+A58'
+A77='=+A59'
+A79='=A61'
+A80='=A62'
+A82='B. Details of Utilities Consumed'
+A84='Sr.' | B84='Description of Utilities' | D84='UOM' | E84='2017-18' | H84='2016-17'
+E85='Quantity' | F85='Rate Per Unit (Rs.)' | G85='Amount (Rs.)' | H85='Quantity' | I85='Rate Per Unit (Rs.)' | J85='Amount (Rs.)'
+A87=1 | B87='Power ' | D87='KWhr' | E87='=[1]Costing!$D$45' | F87=0 | G87='=[1]Costing!$F$45' | H87=0 | I87=0 | J87=0
+A88=2 | B88='Other Power Related exps.' | G88=0 | J88=0
+B89='Total' | G89='=SUM(G87:G88)' | J89='=SUM(J87:J88)' | K89='=G23-G89'
+A94='=A75'
+A95='=A76'
+A96='=+A77'
+A98='=+A79'
+A99='=+A80'
+A101='C. Details of Industry Specific Operating Expenses'
+A103='Sr.' | B103='Description of Industry Specific Operating Expenses' | H103='=D84' | I103='2017-18' | J103='2016-17'
+I104='Amount (Rs.)' | J104='Amount (Rs.)'
+B106='NIL'
+===== SHEET 'B2 Casting' dims=A1:K107 state=visible
+A1='PART-B '
+A2='For Manufacturing Sector'
+A4="=+'B1'!A4"
+A5="=+'B1'!A5:C5"
+A6="=+'B1'!A6"
+A8='Name of Product :  Casting'
+A9='CETA Heading :  7325 99 99' | J9='Part - B2 (1)'
+A10='Unit of Measure : MT' | J10='Page - 1'
+A12='ABRIDGED COST STATEMENT'
+A14='Sr.' | B14='Year' | E14='Production' | F14='Finished Goods Purchased' | G14='Finished Stock Adjustment' | H14='Captive Consumption' | I14='Other Adjustments' | J14='Quantity Sold'
+A15=1 | B15='2017-18' | E15="='B1'!E26" | F15=0 | G15="='B1'!E41" | H15=0 | I15=0 | J15='=E15+F15+G15-H15+I15' | K15="='B1'!E50-J15"
+A16=2 | B16='2016-17' | E16=311.85 | F16=0 | G16=0 | H16=0 | I16=0 | J16=311.85
+A18='Sr.' | B18='Particulars' | G18='2017-18' | I18='2016-17'
+G19='Amount (Rs.)' | H19='Rate Per Unit (Rs.)' | I19='Amount (Rs.)' | J19='Rate Per Unit (Rs.)'
+A21=1 | B21='Materials Consumed (specify details as per Part B-2A)' | G21='=[1]Costing!$F$8' | H21='=IF($E$15>0,G21/$E$15,0)' | I21=10713740.292339824 | J21=34355.428226197924
+A22='=A21+1' | B22='Process Materials/Chemicals' | G22=0 | H22='=IF($E$15>0,G22/$E$15,0)' | I22=0 | J22=0
+A23='=A22+1' | B23='Utilities (specify details as per Part B-2B )' | G23='=[1]Costing!$I$8' | H23='=IF($E$15>0,G23/$E$15,0)' | I23=1544403.0161812317 | J23=4952.390624278441
+A24='=A23+1' | B24='Direct Employees Cost' | G24='=[1]Costing!$H$8' | H24='=IF($E$15>0,G24/$E$15,0)' | I24=15920.590604834613 | J24=51.05207825824792
+A25='=A24+1' | B25='Direct Expenses' | G25='=[1]Costing!$K$8' | H25='=IF($E$15>0,G25/$E$15,0)' | I25=0 | J25=0
+A26='=A25+1' | B26='Consumable Stores and Spares' | G26='=[1]Costing!$J$8' | H26='=IF($E$15>0,G26/$E$15,0)' | I26=211342.2167948687 | J26=677.7047195602652
+A27='=A26+1' | B27='Repairs and Maintenance' | G27='=[1]Costing!$L$8' | H27='=IF($E$15>0,G27/$E$15,0)' | I27=6559.740043842692 | J27=21.034920775509672
+A28='=A27+1' | B28='Quality Control Expenses' | G28=0 | H28='=IF($E$15>0,G28/$E$15,0)' | I28=0 | J28=0
+A29='=A28+1' | B29='Research and Development Expenses' | G29=0 | H29='=IF($E$15>0,G29/$E$15,0)' | I29=0 | J29=0
+A30='=A29+1' | B30='Technical know-how Fee / Royalty' | G30=0 | H30='=IF($E$15>0,G30/$E$15,0)' | I30=0 | J30=0
+A31='=A30+1' | B31='Depreciation/Amortization' | G31='=[1]Costing!$M$8' | H31='=IF($E$15>0,G31/$E$15,0)' | I31=108961.88227198481 | J31=349.4047852236165
+A32='=A31+1' | B32='Other Production Overheads' | G32='=[1]Costing!$N$8' | H32='=IF($E$15>0,G32/$E$15,0)' | I32=169811.60741318428 | J32=544.5297656347099
+A33='=A32+1' | B33='Industry Specific Operating Expenses (specify details as per Part B-2C)' | G33=0 | H33='=IF($E$15>0,G33/$E$15,0)' | I33=0 | J33=0
+A34='=A33+1' | B34='Total (1 to 13)' | G34='=SUM(G21:G33)' | H34='=SUM(H21:H33)' | I34=12770739.345649771 | J34=40951.54511992871
+A35='=A34+1' | B35='Increase/Decrease in Work-in-Progress' | G35=0 | H35='=IF($E$15>0,G35/$E$15,0)' | I35=0 | J35=0
+A36='=A35+1' | B36='Less: Credits for Recoveries, if any' | G36='=[1]Costing!$O$8' | H36='=H38-H34' | I36=0 | J36=0
+A37='=A36+1' | B37='Primary Packing Cost' | G37=0 | I37=0
+A38='=A37+1' | B38='Cost of Production/Operations (14 + 15 to 17)' | G38='=G34+SUM(G35:G37)' | H38='=G38/E15' | I38=12770739.345649771 | J38=40951.54511992872
+A39='=A38+1' | B39='Cost of Finished Goods Purchased' | G39=0 | H39=0 | I39=0 | J39=0
+A40='=A39+1' | B40='Total Cost of Production and Purchases (18 + 19)' | G40='=G38+G39' | H40='=H38+H39' | I40=12770739.345649771 | J40=40951.54511992872
+A41='=A40+1' | B41='Increase/Decrease in Stock of Finished Goods' | G41='=[1]Costing!$H$28-[1]Costing!$J$28' | H41='=H44-H40' | I41=0 | J41=0
+A42='=A41+1' | B42='Less: Self/Captive Consumption ' | G42=0 | H42=0 | I42=0 | J42=0
+A43='=A42+1' | B43='Other Adjustments (if any)' | G43=0 | H43=0 | I43=0 | J43=0
+A44='=A43+1' | B44='Cost of Production/Operation of Product Sold (20 + 21 to 23)' | G44='=G40+SUM(G41:G43)' | H44='=IF($J$15>0,G44/$J$15,0)' | I44=12770739.345649771 | J44=40951.54511992872
+A45='=A44+1' | B45='Administrative Overheads' | G45='=[1]Costing!$M$32' | H45='=IF($J$15>0,G45/$J$15,0)' | I45=76367.30528124851 | J45=244.88473715327402
+A46='=A45+1' | B46='Secondary Packing Cost' | G46='=0' | H46='=IF($J$15>0,G46/$J$15,0)' | I46=0 | J46=0
+A47='=A46+1' | B47='Selling and Distribution Overheads' | G47='=[1]Costing!$N$32' | H47='=IF($J$15>0,G47/$J$15,0)' | I47=50757.94531303736 | J47=162.7639740677805
+A48='=A47+1' | B48='Cost of Sales before Interest (24 to 27)' | G48='=SUM(G44:G47)' | H48='=SUM(H44:H47)' | I48=12897864.596244056 | J48=41359.19383114978
+A49='=A48+1' | B49='Interest and Financing Charges' | G49='=[1]Costing!$O$32' | H49='=IF($J$15>0,G49/$J$15,0)' | I49=188204.81894020672 | J49=603.5107229123191
+A50='=A49+1' | B50='Cost of Sales (28 + 29)' | G50='=G48+G49' | H50='=H48+H49' | I50=13086069.415184263 | J50=41962.7045540621
+A51='=A50+1' | B51='Net Sales Realisation (Net of Taxes and Duties)' | G51='=[1]Costing!$R$32' | H51='=IF($J$15>0,G51/$J$15,0)' | I51=15519783 | J51=49766.820586820584
+A52='=A51+1' | B52='Margin [Profit/(Loss) as per Cost Accounts] (31 - 30)' | G52='=G51-G50' | H52='=H51-H50' | I52=2433713.584815737 | J52=7804.116032758488
+G53='=[1]Costing!$S$32' | H53='=[1]Costing!$V$32'
+G54='=G52-G53' | H54='=H52-H53'
+A57='=A4'
+A58='=A5'
+A59='=A6'
+A61='=A8' | J61='=J9'
+A62='=A9' | J62='Page - 2'
+A64='A. Details of Materials Consumed'
+A66='Sr.' | B66='Description of Material' | C66='Category' | D66='UOM' | E66='2017-18' | H66='2016-17'
+E67='Quantity' | F67='Rate Per Unit (Rs.)' | G67='Amount (Rs.)' | H67='Quantity' | I67='Rate Per Unit (Rs.)' | J67='Amount (Rs.)'
+A69=1 | B69='Scrap' | C69='Indigenous' | D69='MT' | E69='=[1]Costing!$E$8' | F69='=+G69/E69' | G69='=[1]Costing!$F$8' | H69=324.5142563690281 | I69=33014.69837478102 | J69=10713740.292339824
+B71='Total' | G71='=SUM(G69:G69)' | J71=10713740.292339824 | K71='=G21-G71'
+A75='=+A57'
+A76='=+A58'
+A77='=+A59'
+A79='=A61'
+A80='=A62'
+A82='B. Details of Utilities Consumed'
+A84='Sr.' | B84='Description of Utilities' | D84='UOM' | E84='2017-18' | H84='2016-17'
+E85='Quantity' | F85='Rate Per Unit (Rs.)' | G85='Amount (Rs.)' | H85='Quantity' | I85='Rate Per Unit (Rs.)' | J85='Amount (Rs.)'
+A87=1 | B87='Power ' | D87='Kwhrs' | E87='=[1]Costing!$D$54' | F87='=+G87/E87' | G87='=[1]Costing!$F$54' | H87=310321.5936744164 | I87=4.976782304751858 | J87=1544403.0161812317
+A88=2 | B88='Other Power Related exps.' | G88=0 | J88=0
+B89='Total' | G89='=SUM(G87:G88)' | J89=1544403.0161812317 | K89='=G23-G89'
+A94='=A75'
+A95='=A76'
+A96='=+A77'
+A98='=+A79'
+A99='=+A80'
+A101='C. Details of Industry Specific Operating Expenses'
+A103='Sr.' | B103='Description of Industry Specific Operating Expenses' | H103='=D84' | I103='2017-18' | J103='2016-17'
+I104='Amount (Rs.)' | J104='Amount (Rs.)'
+B106='NIL'
+===== SHEET 'B2 CTD Bar' dims=A1:M107 state=visible
+A1='PART-B ' | L1='Discontinue'
+A2='For Manufacturing Sector'
+A4="=+'B1'!A4"
+A5="=+'B1'!A5:C5"
+A6="=+'B1'!A6"
+A8='Name of Product : CTD Bars'
+A9='CETA Heading : 7214 99 90' | J9='Part - B2 (3)'
+A10='Unit of Measure : MT' | J10='Page - 1'
+A12='ABRIDGED COST STATEMENT'
+A14='Sr.' | B14='Year' | E14='Production' | F14='Finished Goods Purchased' | G14='Finished Stock Adjustment' | H14='Captive Consumption' | I14='Other Adjustments' | J14='Quantity Sold'
+A15=1 | B15='2017-18' | E15="='B1'!H26" | F15=0 | G15="='B1'!H38" | H15=0 | I15=0 | J15='=E15+F15+G15-H15+I15' | K15="='B1'!H50-J15"
+A16=2 | B16='2016-17' | E16=0 | F16=0 | G16=0 | H16=0 | I16=0 | J16=0
+A18='Sr.' | B18='Particulars' | G18='2017-18' | I18='2016-17'
+G19='Amount (Rs.)' | H19='Rate Per Unit (Rs.)' | I19='Amount (Rs.)' | J19='Rate Per Unit (Rs.)'
+A21=1 | B21='Materials Consumed (specify details as per Part B-2A)' | G21='=[1]Costing!$F$15' | H21='=IF($E$15>0,G21/$E$15,0)' | I21=0 | J21=0
+A22='=A21+1' | B22='Process Materials/Chemicals' | G22=0 | H22='=IF($E$15>0,G22/$E$15,0)' | I22=0 | J22=0
+A23='=A22+1' | B23='Utilities (specify details as per Part B-2B )' | G23='=[1]Costing!$I$15' | H23='=IF($E$15>0,G23/$E$15,0)' | I23=0 | J23=0
+A24='=A23+1' | B24='Direct Employees Cost' | G24='=[1]Costing!$H$15' | H24='=IF($E$15>0,G24/$E$15,0)' | I24=0 | J24=0
+A25='=A24+1' | B25='Direct Expenses' | G25='=[1]Costing!$K$15' | H25='=IF($E$15>0,G25/$E$15,0)' | I25=0 | J25=0
+A26='=A25+1' | B26='Consumable Stores and Spares' | G26='=[1]Costing!$J$15' | H26='=IF($E$15>0,G26/$E$15,0)' | I26=0 | J26=0
+A27='=A26+1' | B27='Repairs and Maintenance' | G27='=[1]Costing!$L$15' | H27='=IF($E$15>0,G27/$E$15,0)' | I27=0 | J27=0
+A28='=A27+1' | B28='Quality Control Expenses' | G28=0 | H28='=IF($E$15>0,G28/$E$15,0)' | I28=0 | J28=0
+A29='=A28+1' | B29='Research and Development Expenses' | G29=0 | H29='=IF($E$15>0,G29/$E$15,0)' | I29=0 | J29=0
+A30='=A29+1' | B30='Technical know-how Fee / Royalty' | G30=0 | H30='=IF($E$15>0,G30/$E$15,0)' | I30=0 | J30=0
+A31='=A30+1' | B31='Depreciation/Amortization' | G31='=[1]Costing!$M$15' | H31='=IF($E$15>0,G31/$E$15,0)' | I31=0 | J31=0
+A32='=A31+1' | B32='Other Production Overheads' | G32='=[1]Costing!$N$15' | H32='=IF($E$15>0,G32/$E$15,0)' | I32=0 | J32=0
+A33='=A32+1' | B33='Industry Specific Operating Expenses\n (specify details as per Part B-2C)' | G33=0 | H33='=IF($E$15>0,G33/$E$15,0)' | I33=0 | J33=0
+A34='=A33+1' | B34='Total (1 to 13)' | G34='=SUM(G21:G33)' | H34='=SUM(H21:H33)' | I34=0 | J34=0
+A35='=A34+1' | B35='Increase/Decrease in Work-in-Progress' | G35=0 | H35='=IF($E$15>0,G35/$E$15,0)' | I35=0 | J35=0
+A36='=A35+1' | B36='Less: Credits for Recoveries, if any' | G36='=[1]Costing!$O$15' | H36=0 | I36=0 | J36=0
+A37='=A36+1' | B37='Primary Packing Cost' | G37=0 | I37=0
+A38='=A37+1' | B38='Cost of Production/Operations (14 + 15 to 17)' | G38='=G34+SUM(G35:G37)' | H38=0 | I38=0 | J38=0
+A39='=A38+1' | B39='Cost of Finished Goods Purchased' | G39=0 | H39=0 | I39=0 | J39=0
+A40='=A39+1' | B40='Total Cost of Production and Purchases (18 + 19)' | G40='=G38+G39' | H40='=H38+H39' | I40=0 | J40=0
+A41='=A40+1' | B41='Increase/Decrease in Stock of Finished Goods' | G41='=[1]Costing!$H$38-[1]Costing!$J$38' | H41='=H44-H40' | I41=0 | J41=0
+A42='=A41+1' | B42='Less: Self/Captive Consumption ' | G42=0 | H42=0 | I42=0 | J42=0
+A43='=A42+1' | B43='Other Adjustments (if any)' | G43=0 | H43=0 | I43=0 | J43=0
+A44='=A43+1' | B44='Cost of Production/Operation of Product Sold\n (20 + 21 to 23)' | G44='=G40+SUM(G41:G43)' | H44='=IF($J$15>0,G44/$J$15,0)' | I44=0 | J44=0
+A45='=A44+1' | B45='Administrative Overheads' | G45=0 | H45='=IF($J$15>0,G45/$J$15,0)' | I45=0 | J45=0
+A46='=A45+1' | B46='Secondary Packing Cost' | G46=0 | H46='=IF($J$15>0,G46/$J$15,0)' | I46=0 | J46=0
+A47='=A46+1' | B47='Selling and Distribution Overheads' | G47=0 | H47='=IF($J$15>0,G47/$J$15,0)' | I47=0 | J47=0
+A48='=A47+1' | B48='Cost of Sales before Interest (24 to 27)' | G48='=SUM(G44:G47)' | H48='=SUM(H44:H47)' | I48=0 | J48=0
+A49='=A48+1' | B49='Interest and Financing Charges' | G49=0 | H49='=IF($J$15>0,G49/$J$15,0)' | I49=0 | J49=0
+A50='=A49+1' | B50='Cost of Sales (28 + 29)' | G50='=G48+G49' | H50='=H48+H49' | I50=0 | J50=0
+A51='=A50+1' | B51='Net Sales Realisation (Net of Taxes and Duties)' | G51=0 | H51='=IF($J$15>0,G51/$J$15,0)' | I51=0 | J51=0
+A52='=A51+1' | B52='Margin [Profit/(Loss) as per Cost Accounts] (31 - 30)' | G52='=G51-G50' | H52='=H51-H50' | I52=0 | J52=0
+G53='=[1]Costing!$S$38' | H53=0
+G54='=G52-G53' | H54=0
+A57='=A4'
+A58='=A5'
+A59='=A6'
+A61='=A8' | J61='=J9'
+A62='=A9' | J62='Page - 2'
+A64='A. Details of Materials Consumed'
+A66='Sr.' | B66='Description of Material' | C66='Category' | D66='UOM' | E66='2017-18' | H66='2016-17'
+E67='Quantity' | F67='Rate Per Unit (Rs.)' | G67='Amount (Rs.)' | H67='Quantity' | I67='Rate Per Unit (Rs.)' | J67='Amount (Rs.)'
+A69=1 | B69='Scrap' | C69='Indigenous' | D69='MT' | E69='=[1]Costing!$E$15' | F69=0 | G69='=[1]Costing!$F$15' | H69=0 | I69=0 | J69=0
+B71='Total' | G71='=SUM(G69:G69)' | J71=0 | K71='=G21-G71'
+A75='=+A57'
+A76='=+A58'
+A77='=+A59'
+A79='=A61'
+A80='=A62'
+A82='B. Details of Utilities Consumed'
+A84='Sr.' | B84='Description of Utilities' | D84='UOM' | E84='2017-18' | H84='2016-17'
+E85='Quantity' | F85='Rate Per Unit (Rs.)' | G85='Amount (Rs.)' | H85='Quantity' | I85='Rate Per Unit (Rs.)' | J85='Amount (Rs.)'
+A87=1 | B87='Power ' | D87='Kwhrs' | E87='=[1]Costing!$D$49' | F87=0 | G87='=[1]Costing!$F$49' | H87=0 | I87=0 | J87=0
+A88=2 | B88='Other Power Related exps.' | G88=0 | J88=0
+B89='Total' | G89='=SUM(G87:G88)' | J89=0 | K89='=G23-G89'
+A94='=A75'
+A95='=A76'
+A96='=+A77'
+A98='=+A79'
+A99='=+A80'
+A101='C. Details of Industry Specific Operating Expenses'
+A103='Sr.' | B103='Description of Industry Specific Operating Expenses' | H103='=D84' | I103='2017-18' | J103='2016-17'
+I104='Amount (Rs.)' | J104='Amount (Rs.)'
+B106='NIL'
+===== SHEET 'B2 C I Mould' dims=A1:M107 state=visible
+A1='PART-B '
+A2='For Manufacturing Sector'
+A4="=+'B1'!A4"
+A5="=+'B1'!A5:C5"
+A6="=+'B1'!A6"
+A8='Name of Product : C.I.Mould'
+A9='CETA Heading : 8454 20 20' | J9='Part - B2 (2)'
+A10='Unit of Measure : MT' | J10='Page - 1'
+A12='ABRIDGED COST STATEMENT'
+A14='Sr.' | B14='Year' | E14='Production' | F14='Finished Goods Purchased' | G14='Finished Stock Adjustment' | H14='Captive Consumption' | I14='Other Adjustments' | J14='Quantity Sold'
+A15=1 | B15='2017-18' | E15="='B1'!F26" | F15=0 | G15="='B1'!F41" | H15=0 | I15=0 | J15='=E15+F15+G15+H15+I15' | K15="='B1'!F50-'B2 C I Mould'!J15"
+A16=2 | B16='2016-17' | E16=26.03 | F16=0 | G16=16.41 | H16=0 | I16=0 | J16=42.44 | K16="='B1'!L50-J16"
+A18='Sr.' | B18='Particulars' | G18='2017-18' | I18='2016-17'
+G19='Amount (Rs.)' | H19='Rate Per Unit (Rs.)' | I19='Amount (Rs.)' | J19='Rate Per Unit (Rs.)'
+A21=1 | B21='Materials Consumed (specify details as per Part B-2A)' | G21='=[1]Costing!$F$9' | H21='=IF($E$15>0,G21/$E$15,0)' | I21=631250.6800432461 | J21=24250.890512610298
+A22='=A21+1' | B22='Process Materials/Chemicals' | G22='=0' | H22='=IF($E$15>0,G22/$E$15,0)' | I22=0 | J22=0
+A23='=A22+1' | B23='Utilities (specify details as per Part B-2B )' | G23='=[1]Costing!$I$9' | H23='=IF($E$15>0,G23/$E$15,0)' | I23=128910.72794996781 | J23=4952.390624278441
+A24='=A23+1' | B24='Direct Employees Cost' | G24='=[1]Costing!$H$9' | H24='=IF($E$15>0,G24/$E$15,0)' | I24=1328.8855970621933 | J24=51.05207825824792
+A25='=A24+1' | B25='Direct Expenses' | G25='=[1]Costing!$K$9' | H25='=IF($E$15>0,G25/$E$15,0)' | I25=0 | J25=0
+A26='=A25+1' | B26='Consumable Stores and Spares' | G26='=[1]Costing!$J$9' | H26='=IF($E$15>0,G26/$E$15,0)' | I26=17640.653850153703 | J26=677.7047195602652
+A27='=A26+1' | B27='Repairs and Maintenance' | G27='=[1]Costing!$L$9' | H27='=IF($E$15>0,G27/$E$15,0)' | I27=547.5389877865168 | J27=21.034920775509672
+A28='=A27+1' | B28='Quality Control Expenses' | G28=0 | H28='=IF($E$15>0,G28/$E$15,0)' | I28=0 | J28=0
+A29='=A28+1' | B29='Research and Development Expenses' | G29=0 | H29='=IF($E$15>0,G29/$E$15,0)' | I29=0 | J29=0
+A30='=A29+1' | B30='Technical know-how Fee / Royalty' | G30=0 | H30='=IF($E$15>0,G30/$E$15,0)' | I30=0 | J30=0
+A31='=A30+1' | B31='Depreciation/Amortization' | G31='=[1]Costing!$M$9' | H31='=IF($E$15>0,G31/$E$15,0)' | I31=9095.006559370739 | J31=349.4047852236165
+A32='=A31+1' | B32='Other Production Overheads' | G32='=[1]Costing!$N$9' | H32='=IF($E$15>0,G32/$E$15,0)' | I32=10629.605812490641 | J32=408.359808393801
+A33='=A32+1' | B33='Industry Specific Operating Expenses \n(specify details as per Part B-2C)' | G33=0 | H33='=IF($E$15>0,G33/$E$15,0)' | I33=0 | J33=0
+A34='=A33+1' | B34='Total (1 to 13)' | G34='=SUM(G21:G33)' | H34='=SUM(H21:H33)' | I34=799403.0988000778 | J34=30710.837449100178
+A35='=A34+1' | B35='Increase/Decrease in Work-in-Progress' | G35=0 | H35='=IF($G$15>0,G35/$G$15,0)' | I35=0 | J35=0
+A36='=A35+1' | B36='Less: Credits for Recoveries, if any' | G36='=[1]Costing!$O$9' | H36=0 | I36=0 | J36=0
+A37='=A36+1' | B37='Primary Packing Cost' | G37=0 | I37=0
+A38='=A37+1' | B38='Cost of Production/Operations (14 + 15 to 17)' | G38='=G34+SUM(G35:G37)' | H38=0 | I38=799403.0988000778 | J38=30710.83744910018
+A39='=A38+1' | B39='Cost of Finished Goods Purchased' | G39=0 | H39=0 | I39=0 | J39=0
+A40='=A39+1' | B40='Total Cost of Production and Purchases (18 + 19)' | G40='=G38+G39' | H40='=H38+H39' | I40=799403.0988000778 | J40=30710.83744910018
+A41='=A40+1' | B41='Increase/Decrease in Stock of Finished Goods' | G41='=[1]Costing!$H$33-[1]Costing!$J$33' | H41='=H44-H40' | I41=537736.542645612 | J41=795.751651882143
+A42='=A41+1' | B42='Less: Self/Captive Consumption ' | G42=0 | H42=0 | I42=0 | J42=0
+A43='=A42+1' | B43='Other Adjustments (if any)' | G43=0 | H43=0 | I43=0 | J43=0
+A44='=A43+1' | B44='Cost of Production/Operation of Product Sold\n (20 + 21 to 23)' | G44='=G40+SUM(G41:G43)' | H44='=IF($J$15>0,G44/$J$15,0)' | I44=1337139.6414456898 | J44=31506.589100982324
+A45='=A44+1' | B45='Administrative Overheads' | G45='=[1]Costing!$M$33' | H45='=IF($J$15>0,G45/$J$15,0)' | I45=7995.915384235467 | J45=188.4051692798178
+A46='=A45+1' | B46='Secondary Packing Cost' | G46=0 | H46='=IF($J$15>0,G46/$J$15,0)' | I46=0 | J46=0
+A47='=A46+1' | B47='Selling and Distribution Overheads' | G47='=[1]Costing!$N$33' | H47='=IF($J$15>0,G47/$J$15,0)' | I47=4580.445330312614 | J47=107.92755255213511
+A48='=A47+1' | B48='Cost of Sales before Interest (24 to 27)' | G48='=SUM(G44:G47)' | H48='=SUM(H44:H47)' | I48=1349716.002160238 | J48=31802.921822814274
+A49='=A48+1' | B49='Interest and Financing Charges' | G49='=[1]Costing!$O$33' | H49='=IF($J$15>0,G49/$J$15,0)' | I49=19694.96996279838 | J49=464.0662102450137
+A50='=A49+1' | B50='Cost of Sales (28 + 29)' | G50='=G48+G49' | H50='=H48+H49' | I50=1369410.9721230364 | J50=32266.98803305929
+A51='=A50+1' | B51='Net Sales Realisation (Net of Taxes and Duties)' | G51='=[1]Costing!$R$33' | H51='=IF($J$15>0,G51/$J$15,0)' | I51=1400520 | J51=33000
+A52='=A51+1' | B52='Margin [Profit/(Loss) as per Cost Accounts] (31 - 30)' | G52='=G51-G50' | H52='=H51-H50' | I52=31109.027876963606 | J52=733.0119669407104
+G53='=[1]Costing!$S$33' | H53='=[1]Costing!$V$33'
+G54='=G52-G53' | H54='=H52-H53'
+A57='=A4'
+A58='=A5'
+A59='=A6'
+A61='=A8' | J61='=J9'
+A62='=A9' | J62='Page - 2'
+A64='A. Details of Materials Consumed'
+A66='Sr.' | B66='Description of Material' | C66='Category' | D66='UOM' | E66='2017-18' | H66='2016-17'
+E67='Quantity' | F67='Rate Per Unit (Rs.)' | G67='Amount (Rs.)' | H67='Quantity' | I67='Rate Per Unit (Rs.)' | J67='Amount (Rs.)'
+A69=1 | B69='Scrap' | C69='Indigenous' | D69='MT' | E69='=[1]Costing!$E$9' | F69=0 | G69='=[1]Costing!$F$9' | H69=27.087080626217094 | I69=23304.49297043366 | J69=631250.6800432461
+B71='Total' | G71='=SUM(G69:G69)' | J71=631250.6800432461 | K71='=G21-G71'
+A75='=+A57'
+A76='=+A58'
+A77='=+A59'
+A79='=A61'
+A80='=A62'
+A82='B. Details of Utilities Consumed'
+A84='Sr.' | B84='Description of Utilities' | D84='UOM' | E84='2017-18' | H84='2016-17'
+E85='Quantity' | F85='Rate Per Unit (Rs.)' | G85='Amount (Rs.)' | H85='Quantity' | I85='Rate Per Unit (Rs.)' | J85='Amount (Rs.)'
+A87=1 | B87='Power ' | D87='Kwhrs' | E87='=[1]Costing!$D$55' | F87=0 | G87='=[1]Costing!$F$55' | H87=25902.424509684337 | I87=4.976782304751858 | J87=128910.72794996781
+B89='Total' | G89='=SUM(G87:G88)' | J89=128910.72794996781 | K89='=G23-G89'
+A94='=A75'
+A95='=A76'
+A96='=+A77'
+A98='=+A79'
+A99='=+A80'
+A101='C. Details of Industry Specific Operating Expenses'
+A103='Sr.' | B103='Description of Industry Specific Operating Expenses' | H103='=D84' | I103='2017-18' | J103='2016-17'
+I104='Amount (Rs.)' | J104='Amount (Rs.)'
+B106='NIL'
+===== SHEET 'B2 Billets' dims=A1:M107 state=visible
+A1='PART-B '
+A2='For Manufacturing Sector'
+A4="=+'B1'!A4"
+A5="=+'B1'!A5:C5"
+A6="=+'B1'!A6"
+A8='Name of Product : Billets'
+A9='CETA Heading : 7207 19 20' | J9='Part - B2 (3)'
+A10='Unit of Measure : MT' | J10='Page - 1'
+A12='ABRIDGED COST STATEMENT'
+A14='Sr.' | B14='Year' | E14='Production' | F14='Finished Goods Purchased' | G14='Finished Stock Adjustment' | H14='Captive Consumption' | I14='Other Adjustments' | J14='Quantity Sold'
+A15=1 | B15='2017-18' | E15="='B1'!G26" | F15=0 | G15="='B1'!G41" | H15=0 | I15=0 | J15='=E15+F15+G15+H15+I15' | K15="='B1'!G50-J15"
+A16=2 | B16='2016-17' | E16=73350.51 | F16=0 | G16=-113.375 | H16=0 | I16=0 | J16=73237.135
+A18='Sr.' | B18='Particulars' | G18='2017-18' | I18='2016-17'
+G19='Amount (Rs.)' | H19='Rate Per Unit (Rs.)' | I19='Amount (Rs.)' | J19='Rate Per Unit (Rs.)'
+A21=1 | B21='Materials Consumed (specify details as per Part B-2A)' | G21='=[1]Costing!$F$10+[1]Costing!$F$17+[1]Costing!$F$19' | H21='=IF($E$15>0,G21/$E$15,0)' | I21=1289972902.79043 | J21=17586.420364226917
+A22='=A21+1' | B22='Process Materials/Chemicals' | G22='=0' | H22='=IF($E$15>0,G22/$E$15,0)' | I22=0 | J22=0
+A23='=A22+1' | B23='Utilities (specify details as per Part B-2B )' | G23='=[1]Costing!$I$10+[1]Costing!$I$17+[1]Costing!$I$19' | H23='=IF($E$15>0,G23/$E$15,0)' | I23=350703049.3530015 | J23=4781.19442322898
+A24='=A23+1' | B24='Direct Employees Cost' | G24='=[1]Costing!$H$10+[1]Costing!$H$17+[1]Costing!$H$19' | H24='=IF($E$15>0,G24/$E$15,0)' | I24=3470753.475674535 | J24=47.31737346713111
+A25='=A24+1' | B25='Direct Expenses' | G25='=[1]Costing!$K$10+[1]Costing!$K$17+[1]Costing!$K$19' | H25='=IF($E$15>0,G25/$E$15,0)' | I25=7773896.586288523 | J25=105.98285664664805
+A26='=A25+1' | B26='Consumable Stores and Spares' | G26='=[1]Costing!$J$10+[1]Costing!$J$17+[1]Costing!$J$19' | H26='=IF($E$15>0,G26/$E$15,0)' | I26=45772641.96586466 | J26=624.0262264824697
+A27='=A26+1' | B27='Repairs and Maintenance' | G27='=[1]Costing!$L$10+[1]Costing!$L$17+[1]Costing!$L$19' | H27='=IF($E$15>0,G27/$E$15,0)' | I27=1289598.7209683708 | J27=17.581319079695163
+A28='=A27+1' | B28='Quality Control Expenses' | G28=0 | H28='=IF($E$15>0,G28/$E$15,0)' | I28=0 | J28=0
+A29='=A28+1' | B29='Research and Development Expenses' | G29=0 | H29='=IF($E$15>0,G29/$E$15,0)' | I29=0 | J29=0
+A30='=A29+1' | B30='Technical know-how Fee / Royalty' | G30=0 | H30='=IF($E$15>0,G30/$E$15,0)' | I30=0 | J30=0
+A31='=A30+1' | B31='Depreciation/Amortization' | G31='=[1]Costing!$M$10+[1]Costing!$M$17+[1]Costing!$M$19' | H31='=IF($E$15>0,G31/$E$15,0)' | I31=21421139.111168645 | J31=292.0380391515839
+A32='=A31+1' | B32='Other Production Overheads' | G32='=[1]Costing!$N$10+[1]Costing!$N$17+[1]Costing!$N$19' | H32='=IF($E$15>0,G32/$E$15,0)' | I32=19884761.2197266 | J32=271.0923375955614
+A33='=A32+1' | B33='Industry Specific Operating Expenses\n (specify details as per Part B-2C)' | G33=0 | H33='=IF($E$15>0,G33/$E$15,0)' | I33=0 | J33=0
+A34='=A33+1' | B34='Total (1 to 13)' | G34='=SUM(G21:G33)' | H34='=SUM(H21:H33)' | I34=1740288743.223123 | J34=23725.652939878986
+A35='=A34+1' | B35='Increase/Decrease in Work-in-Progress' | G35=0 | H35='=IF($G$15>0,G35/$G$15,0)' | I35=0 | J35=0
+A36='=A35+1' | B36='Less: Credits for Recoveries, if any' | G36='=[1]Costing!$O$10+[1]Costing!$O$17' | H36='=H38-H34' | I36=0 | J36=0
+A37='=A36+1' | B37='Primary Packing Cost' | G37=0 | I37=0
+A38='=A37+1' | B38='Cost of Production/Operations (14 + 15 to 17)' | G38='=G34+SUM(G35:G37)' | H38='=G38/E15' | I38=1740288743.223123 | J38=23725.65293987899
+A39='=A38+1' | B39='Cost of Finished Goods Purchased' | G39=0 | H39=0 | I39=0 | J39=0
+A40='=A39+1' | B40='Total Cost of Production and Purchases (18 + 19)' | G40='=G38+G39' | H40='=H38+H39' | I40=1740288743.223123 | J40=23725.65293987899
+A41='=A40+1' | B41='Increase/Decrease in Stock of Finished Goods' | G41='=([1]Costing!$H$34+[1]Costing!$H$40+[1]Costing!$H$42)-([1]Costing!$J$34+[1]Costing!$J$40+[1]Costing!$J$42)' | H41='=H44-H40' | I41=-2879116.789587651 | J41=-2.583674081855861
+A42='=A41+1' | B42='Less: Self/Captive Consumption ' | G42=0 | H42=0 | I42=0 | J42=0
+A43='=A42+1' | B43='Other Adjustments (if any)' | G43=0 | H43=0 | I43=0 | J43=0
+A44='=A43+1' | B44='Cost of Production/Operation of Product Sold\n (20 + 21 to 23)' | G44='=G40+SUM(G41:G43)' | H44='=IF($J$15>0,G44/$J$15,0)' | I44=1737409626.4335353 | J44=23723.069265797134
+A45='=A44+1' | B45='Administrative Overheads' | G45='=[1]Costing!$M$34+[1]Costing!$M$40+[1]Costing!$M$42' | H45='=IF($J$15>0,G45/$J$15,0)' | I45=10389476.11013816 | J45=141.86076653787944
+A46='=A45+1' | B46='Secondary Packing Cost' | G46=0 | H46='=IF($J$15>0,G46/$J$15,0)' | I46=0 | J46=0
+A47='=A46+1' | B47='Selling and Distribution Overheads' | G47='=[1]Costing!$N$34+[1]Costing!$N$40+[1]Costing!$N$42' | H47='=IF($J$15>0,G47/$J$15,0)' | I47=5830817.328889871 | J47=79.61558475614689
+A48='=A47+1' | B48='Cost of Sales before Interest (24 to 27)' | G48='=SUM(G44:G47)' | H48='=SUM(H44:H47)' | I48=1753629919.8725634 | J48=23944.54561709116
+A49='=A48+1' | B49='Interest and Financing Charges' | G49='=[1]Costing!$O$34+[1]Costing!$O$40+[1]Costing!$O$42' | H49='=IF($J$15>0,G49/$J$15,0)' | I49=25588856.131568886 | J49=349.3972850189851
+A50='=A49+1' | B50='Cost of Sales (28 + 29)' | G50='=G48+G49' | H50='=H48+H49' | I50=1779218776.0041323 | J50=24293.942902110146
+A51='=A50+1' | B51='Net Sales Realisation (Net of Taxes and Duties)' | G51='=[1]Costing!$R$34+[1]Costing!$R$40+[1]Costing!$R$42' | H51='=IF($J$15>0,G51/$J$15,0)' | I51=1782834571 | J51=24343.313962240605
+A52='=A51+1' | B52='Margin [Profit/(Loss) as per Cost Accounts] (31 - 30)' | G52='=G51-G50' | H52='=H51-H50' | I52=3615794.995867729 | J52=49.37106013045923
+G53='=[1]Costing!$S$34+[1]Costing!$S$40+[1]Costing!$S$42'
+G54='=G52-G53'
+A57='=A4'
+A58='=A5'
+A59='=A6'
+A61='=A8' | J61='=J9'
+A62='=A9' | J62='Page - 2'
+A64='A. Details of Materials Consumed'
+A66='Sr.' | B66='Description of Material' | C66='Category' | D66='UOM' | E66='2017-18' | H66='2016-17'
+E67='Quantity' | F67='Rate Per Unit (Rs.)' | G67='Amount (Rs.)' | H67='Quantity' | I67='Rate Per Unit (Rs.)' | J67='Amount (Rs.)'
+A69=1 | B69='Scrap' | C69='Indigenous' | D69='MT' | E69='=[1]Costing!$E$10+[1]Costing!$E$17+[1]Costing!$E$19' | F69='=+G69/E69' | G69='=[1]Costing!$F$10+[1]Costing!$F$17+[1]Costing!$F$19' | H69=76344.06704105008 | I69=16896.83236415495 | J69=1289972902.79043
+B71='Total' | G71='=SUM(G69:G69)' | J71=1289972902.79043 | K71='=G21-G71'
+A75='=+A57'
+A76='=+A58'
+A77='=+A59'
+A79='=A61'
+A80='=A62'
+A82='B. Details of Utilities Consumed'
+A84='Sr.' | B84='Description of Utilities' | D84='UOM' | E84='2017-18' | H84='2016-17'
+E85='Quantity' | F85='Rate Per Unit (Rs.)' | G85='Amount (Rs.)' | H85='Quantity' | I85='Rate Per Unit (Rs.)' | J85='Amount (Rs.)'
+A87=1 | B87='Power ' | D87='Kwhrs' | E87='=[1]Costing!$D$56+[1]Costing!$D$58+[1]Costing!$D$59' | F87='=+G87/E87' | G87='=[1]Costing!$F$56+[1]Costing!$F$58+[1]Costing!$F$59' | H87=71570302.46022788 | I87=4.9001197046483025 | J87=350703049.3530015
+B89='Total' | G89='=SUM(G87:G88)' | J89=350703049.3530015 | K89='=G89-G23'
+A94='=A75'
+A95='=A76'
+A96='=+A77'
+A98='=+A79'
+A99='=+A80'
+A101='C. Details of Industry Specific Operating Expenses'
+A103='Sr.' | B103='Description of Industry Specific Operating Expenses' | H103='=D84' | I103='2017-18' | J103='2016-17'
+I104='Amount (Rs.)' | J104='Amount (Rs.)'
+B106='NIL'
+===== SHEET 'B2 TMT' dims=A1:M107 state=visible
+A1='PART-B '
+A2='For Manufacturing Sector'
+A4="=+'B1'!A4"
+A5="=+'B1'!A5:C5"
+A6="=+'B1'!A6"
+A8='Name of Product : TMT Bars'
+A9='CETA Heading : 7214 20 90' | J9='Part - B2 (4)'
+A10='Unit of Measure : MT' | J10='Page - 1'
+A12='ABRIDGED COST STATEMENT'
+A14='Sr.' | B14='Year' | E14='Production' | F14='Finished Goods Purchased' | G14='Finished Stock Adjustment' | H14='Captive Consumption' | I14='Other Adjustments' | J14='Quantity Sold'
+A15=1 | B15='2017-18' | E15="='B1'!I23" | F15=0 | G15="='B1'!I41" | H15=0 | I15=0 | J15='=E15+F15+G15+H15+I15' | K15="='B1'!I50-J15"
+A16=2 | B16='2016-17' | E16=1340.305 | F16=0 | G16=-177.755 | H16=0 | I16=0 | J16=1162.5500000000002
+A18='Sr.' | B18='Particulars' | G18='2017-18' | I18='2016-17'
+G19='Amount (Rs.)' | H19='Rate Per Unit (Rs.)' | I19='Amount (Rs.)' | J19='Rate Per Unit (Rs.)'
+A21=1 | B21='Materials Consumed (specify details as per Part B-2A)' | G21='=[1]Costing!$F$21' | H21='=IF($E$15>0,G21/$E$15,0)' | I21=25564460.237186972 | J21=19073.614018590524
+A22='=A21+1' | B22='Process Materials/Chemicals' | G22='=0' | H22='=IF($E$15>0,G22/$E$15,0)' | I22=0 | J22=0
+A23='=A22+1' | B23='Utilities (specify details as per Part B-2B )' | G23='=[1]Costing!$I$21' | H23='=IF($E$15>0,G23/$E$15,0)' | I23=6393148.130808351 | J23=4769.920376935362
+A24='=A23+1' | B24='Direct Employees Cost' | G24='=[1]Costing!$H$21' | H24='=IF($E$15>0,G24/$E$15,0)' | I24=24598.559279755424 | J24=18.352956438836998
+A25='=A24+1' | B25='Direct Expenses' | G25='=[1]Costing!$K$21' | H25='=IF($E$15>0,G25/$E$15,0)' | I25=2657353.413711477 | J25=1982.6482880474794
+A26='=A25+1' | B26='Consumable Stores and Spares' | G26='=[1]Costing!$J$21' | H26='=IF($E$15>0,G26/$E$15,0)' | I26=1355180.0468307065 | J26=1011.0982551215629
+A27='=A26+1' | B27='Repairs and Maintenance' | G27='=[1]Costing!$L$21' | H27='=IF($E$15>0,G27/$E$15,0)' | I27=0 | J27=0
+A28='=A27+1' | B28='Quality Control Expenses' | G28=0 | H28='=IF($E$15>0,G28/$E$15,0)' | I28=0 | J28=0
+A29='=A28+1' | B29='Research and Development Expenses' | G29=0 | H29='=IF($E$15>0,G29/$E$15,0)' | I29=0 | J29=0
+A30='=A29+1' | B30='Technical know-how Fee / Royalty' | G30=0 | H30='=IF($E$15>0,G30/$E$15,0)' | I30=0 | J30=0
+A31='=A30+1' | B31='Depreciation/Amortization' | G31=0 | H31='=IF($E$15>0,G31/$E$15,0)' | I31=0 | J31=0
+A32='=A31+1' | B32='Other Production Overheads' | G32='=[1]Costing!$N$21' | H32='=IF($E$15>0,G32/$E$15,0)' | I32=103834.88917330193 | J32=77.47108991856474
+A33='=A32+1' | B33='Industry Specific Operating Expenses\n (specify details as per Part B-2C)' | G33=0 | H33='=IF($E$15>0,G33/$E$15,0)' | I33=0 | J33=0
+A34='=A33+1' | B34='Total (1 to 13)' | G34='=SUM(G21:G33)' | H34='=SUM(H21:H33)' | I34=36098575.276990555 | J34=26933.10498505233
+A35='=A34+1' | B35='Increase/Decrease in Work-in-Progress' | G35=0 | H35='=IF($G$15>0,G35/$G$15,0)' | I35=0 | J35=0
+A36='=A35+1' | B36='Less: Credits for Recoveries, if any' | G36=0 | H36='=H38-H34' | I36=0 | J36=0
+A37='=A36+1' | B37='Primary Packing Cost' | G37=0 | I37=0
+A38='=A37+1' | B38='Cost of Production/Operations (14 + 15 to 17)' | G38='=G34+SUM(G35:G37)' | H38='=G38/E15' | I38=36098575.276990555 | J38=26933.104985052323
+A39='=A38+1' | B39='Cost of Finished Goods Purchased' | G39=0 | H39=0 | I39=0 | J39=0
+A40='=A39+1' | B40='Total Cost of Production and Purchases (18 + 19)' | G40='=G38+G39' | H40='=H38+H39' | I40=36098575.276990555 | J40=26933.104985052323
+A41='=A40+1' | B41='Increase/Decrease in Stock of Finished Goods' | G41='=[1]Costing!$H$44-[1]Costing!$J$44' | H41='=H44-H40' | I41=-4787494.076617977 | J41=0
+A42='=A41+1' | B42='Less: Self/Captive Consumption ' | G42=0 | H42=0 | I42=0 | J42=0
+A43='=A42+1' | B43='Other Adjustments (if any)' | G43=0 | H43=0 | I43=0 | J43=0
+A44='=A43+1' | B44='Cost of Production/Operation of Product Sold (20 + 21 to 23)' | G44='=G40+SUM(G41:G43)' | H44='=IF($J$15>0,G44/$J$15,0)' | I44=31311081.200372577 | J44=26933.104985052316
+A45='=A44+1' | B45='Administrative Overheads' | G45='=[1]Costing!$M$44' | H45='=IF($J$15>0,G45/$J$15,0)' | I45=187236.05830459096 | J45=161.05634880615108
+A46='=A45+1' | B46='Secondary Packing Cost' | G46=0 | H46='=IF($J$15>0,G46/$J$15,0)' | I46=0 | J46=0
+A47='=A46+1' | B47='Selling and Distribution Overheads' | G47='=[1]Costing!$N$44' | H47='=IF($J$15>0,G47/$J$15,0)' | I47=116340.94679537992 | J47=100.07392954744303
+A48='=A47+1' | B48='Cost of Sales before Interest (24 to 27)' | G48='=SUM(G44:G47)' | H48='=SUM(H44:H47)' | I48=31614658.205472548 | J48=27194.23526340591
+A49='=A48+1' | B49='Interest and Financing Charges' | G49='=[1]Costing!$O$44' | H49='=IF($J$15>0,G49/$J$15,0)' | I49=461319.07952810824 | J49=396.81654941990297
+A50='=A49+1' | B50='Cost of Sales (28 + 29)' | G50='=G48+G49' | H50='=H48+H49' | I50=32075977.285000656 | J50=27591.05181282581
+A51='=A50+1' | B51='Net Sales Realisation (Net of Taxes and Duties)' | G51='=[1]Costing!$R$44' | H51='=IF($J$15>0,G51/$J$15,0)' | I51=35572485 | J51=30598.67102490215
+A52='=A51+1' | B52='Margin [Profit/(Loss) as per Cost Accounts] (31 - 30)' | G52='=G51-G50' | H52='=H51-H50' | I52=3496507.714999344 | J52=3007.619212076337
+G53='=[1]Costing!$S$44' | H53='=[1]Costing!$V$44'
+G54='=G52-G53' | H54='=H52-H53'
+A57='=A4'
+A58='=A5'
+A59='=A6'
+A61='=A8' | J61='=J9'
+A62='=A9' | J62='Page - 2'
+A64='A. Details of Materials Consumed'
+A66='Sr.' | B66='Description of Material' | C66='Category' | D66='UOM' | E66='2017-18' | H66='2016-17'
+E67='Quantity' | F67='Rate Per Unit (Rs.)' | G67='Amount (Rs.)' | H67='Quantity' | I67='Rate Per Unit (Rs.)' | J67='Amount (Rs.)'
+A69=1 | B69='Scrap' | C69='Indigenous' | D69='MT' | E69='=[1]Costing!$E$21' | F69='=+G69/E69' | G69='=[1]Costing!$F$21' | H69=1413.4266219546726 | I69=18086.86764498115 | J69=25564460.237186972
+B71='Total' | G71='=SUM(G69:G69)' | J71=25564460.237186972 | K71='=G21-G71'
+A75='=+A57'
+A76='=+A58'
+A77='=+A59'
+A79='=A61'
+A80='=A62'
+A82='B. Details of Utilities Consumed'
+A84='Sr.' | B84='Description of Utilities' | D84='UOM' | E84='2017-18' | H84='2016-17'
+E85='Quantity' | F85='Rate Per Unit (Rs.)' | G85='Amount (Rs.)' | H85='Quantity' | I85='Rate Per Unit (Rs.)' | J85='Amount (Rs.)'
+A87=1 | B87='Power ' | D87='Kwhrs' | E87='=[1]Costing!$D$60' | F87='=+G87/E87' | G87='=[1]Costing!$F$60' | H87=1223546.6140648539 | I87=5.225095682762016 | J87=6393148.130808351
+B89='Total' | G89='=SUM(G87:G88)' | J89=6393148.130808351 | K89='=G89-G23'
+A94='=A75'
+A95='=A76'
+A96='=+A77'
+A98='=+A79'
+A99='=+A80'
+A101='C. Details of Industry Specific Operating Expenses'
+A103='Sr.' | B103='Description of Industry Specific Operating Expenses' | H103='=D84' | I103='2017-18' | J103='2016-17'
+I104='Amount (Rs.)' | J104='Amount (Rs.)'
+B106='NIL'
+===== SHEET 'Part-C NA' dims=A1:G12 state=visible
+A1='PART - C'
+A2='For Service Sector'
+A4="='A4'!A1"
+A5="='A4'!A2:F2"
+A6="='A4'!A3"
+A9='The Company is manufacturing  unit only.  There are therefore no details relating to Part-C of the Annexure to the Cost Audit Report.'
+===== SHEET 'C1' dims=A1:H33 state=hidden
+A1='PART - C'
+A2='For Service Sector'
+A4='=#REF!'
+A5='=#REF!' | E5='Part C (1)   '
+A6='=#REF!'
+A8='Name of Service :'
+A9='Service Code (if applicable) :'
+A11='QUANTITATIVE INFORMATION'
+A13='Sr.' | B13='Particulars' | C13='UoM' | D13='Service Name '
+D14='2014-15' | E14='2013-14'
+A15=1 | B15='Available Capacity :'
+A16='(a)' | B16='Installed Capacity'
+A17='(b)' | B17='Capacity enhanced during the year, if any'
+A18='(c)' | B18='Total available Capacity'
+A20=2 | B20='Actual Services Provided :'
+A21='(a)' | B21='Own Services'
+A22='(b)' | B22='Services under contractual arrangements'
+A23='(c)' | B23='Outsourced Services'
+A24='(d)' | B24='Total Services'
+A26=3 | B26='Total Services provided as per Service Tax Records'
+A28=4 | B28='Capacity Utilization (in-house)'
+A30=5 | B30='Actual Sales'
+A31='(a)' | B31='Services rendered - Domestic'
+A32='(b)' | B32='Services rendered - Export'
+A33='(c)' | B33='Total Services Rendered'
+===== SHEET 'Part C (2)' dims=A1:H54 state=hidden
+A1='PART - C'
+A2='For Service Sector'
+A4="='C1'!A4"
+A5="='C1'!A5:C5" | F5='Part C (2)   '
+A6="='C1'!A6"
+A8="='C1'!A8"
+A9="='C1'!A9"
+A10='Unit of Measure:'
+A12='ABRIDGED COST STATEMENT '
+A14='Sr.' | B14='Year' | C14='Services Provided' | D14='Captive Consumption' | E14='Other Adjustments' | F14='Services Rendered'
+A15=1 | B15='2014-15' | F15='=SUM(C15:E15)'
+A16=2 | B16='2013-14' | F16='=SUM(C16:E16)'
+A18='Sr.' | B18='Particulars' | C18='2014-15' | E18='2013-14'
+C19='Amount (Rs.)' | D19='Rate Per Unit (Rs.)' | E19='Amount (Rs.)' | F19='Rate Per Unit (Rs.)'
+A21=1 | B21='Materials Consumed (specify details as per Part C-2A)'
+A22='=A21+1' | B22='Utilities (specify details as per Part C-2B)'
+A23='=A22+1' | B23='Direct Employees Cost'
+A24='=A23+1' | B24='Direct Expenses'
+A25='=A24+1' | B25='Consumable Stores and Spares'
+A26='=A25+1' | B26='Repairs and Maintenance'
+A27='=A26+1' | B27='Quality Control Expenses'
+A28='=A27+1' | B28='Research and Development Expenses'
+A29='=A28+1' | B29='Technical know-how Fee / Royalty'
+A30='=A29+1' | B30='Depreciation/Amortisation'
+A31='=A30+1' | B31='Other Overheads'
+A32='=A31+1' | B32='Industry Specific Operating Expenses (specify details as per Part C-2C)'
+A33='=A32+1' | B33='Total (1 to 12)'
+A34='=A33+1' | B34='Less: Credits for Recoveries, if any'
+A35='=A34+1' | B35='Cost of Services provided (13 - 14)'
+A36='=A35+1' | B36='Cost of Outsourced/Contractual Services'
+A37='=A36+1' | B37='Total Services available'
+A38='=A37+1' | B38='Less: Self/Captive Consumption'
+A39='=A38+1' | B39='Other Adjustments (if any)'
+A40='=A39+1' | B40='Cost of Services Sold (17 -18 + 19)'
+A41='=A40+1' | B41='Administrative Overheads'
+A42='=A41+1' | B42='Selling and Distribution Overheads'
+A43='=A42+1' | B43='Cost of Sales before Interest (20+21+22)'
+A44='=A43+1' | B44='Interest and Financing Charges'
+A45='=A44+1' | B45='Cost of Sales (23 + 24)'
+A46='=A45+1' | B46='Net Sales Realization (Net of Taxes and Duties)'
+A47='=A46+1' | B47='Margin [Profit/(Loss) as per Cost Accounts] (26 - 25)'
+A49='Notes :'
+A50=1 | B50='Separate cost statement shall be prepared for each service'
+A51=2 | B51='The items of cost shown In the Proforma are Indicative and the same shall be reflected keeping in mind the materiality of the item of cost in the service.'
+A52=3 | B52='The Proforma may be suitably modified to meet the requirement of the industry/service.'
+A53=4 | B53='In case the company follows a pre-determlned or standard costing system, the above cost statement shall reflect figures at actuals after adjustment of variances, if any.'
+===== SHEET 'Part C (2A,B,C)' dims=A1:K80 state=hidden
+A1='PART - C'
+A2='For Service Sector'
+A4="='Part C (2)'!A4"
+A5="='Part C (2)'!A5:C5" | J5='Part C (2 A)   '
+A6="=+'Part C (2)'!A6"
+A8="=+'Part C (2)'!A8"
+A9="=+'Part C (2)'!A9"
+A11='Details of Materials Consumed'
+A13='Sr.' | B13='Description of Material' | C13='Category' | D13='UoM' | E13='2014-15' | H13='2013-14'
+E14='Quantity' | F14='Rate Per Unit (Rs.)' | G14='Amount (Rs.)' | H14='Quantity' | I14='Rate Per Unit (Rs.)' | J14='Amount (Rs.)'
+A16=1
+A17='=A16+1'
+A18='=A17+1'
+A19='=A18+1'
+A20='=A19+1'
+A21='=A20+1'
+A22='=A21+1'
+A23='=A22+1'
+A24='=A23+1'
+A25='=A24+1'
+A29='Note : Category :- Indigenous/ imported/ Self Manufactured'
+A33='=A4'
+A34='=A5' | J34='Part C (2 B)   '
+A35='=A6'
+A37='=A8'
+A38='=A9'
+A40='Details of Utilities Consumed'
+A42='Sr.' | B42='Description of Utilities' | D42='UoM' | E42='2014-15' | H42='2013-14'
+E43='Quantity' | F43='Rate Per Unit (Rs.)' | G43='Amount (Rs.)' | H43='Quantity' | I43='Rate Per Unit (Rs.)' | J43='Amount (Rs.)'
+A45=1
+A46='=A45+1'
+A47='=A46+1'
+A48='=A47+1'
+A49='=A48+1'
+A50='=A49+1'
+A51='=A50+1'
+A52='=A51+1'
+A53='=A52+1'
+A54='=A53+1'
+A59='=A33'
+A60='=A34' | G60='Para C (2 C)   '
+A61='=A35'
+A63='=A37'
+A64='=A38'
+A66='Details of Industry Specific Operating Expenses'
+A68='Sr.' | B68='Description of Industry Specific Operating Expenses' | E68='UoM' | F68='2014-15' | G68='2013-14'
+F69='Amount (Rs.)' | G69='Amount (Rs.)'
+A71=1
+A72='=A71+1'
+A73='=A72+1'
+A74='=A73+1'
+A75='=A74+1'
+A76='=A75+1'
+A77='=A76+1'
+A78='=A77+1'
+A79='=A78+1'
+A80='=A79+1'
+===== SHEET 'D1' dims=A1:K23 state=visible
+A1='PART - D'
+A3="='A4'!A1"
+A4="='A4'!A2:F2"
+A5="='A4'!A3"
+H6='Part - D1'
+A7='PRODUCT AND SERVICE PROFITABILITY STATEMENT '
+A8='(for audited products/services)'
+A10='Sr.' | B10='Particulars' | C10='2017-18' | F10='2016-17'
+C11='Sales (Rs.)' | D11='Cost of Sales (Rs.)' | E11='Margin (Rs.)' | F11='Sales (Rs.)' | G11='Cost of Sales (Rs.)' | H11='Margin (Rs.)'
+A13=1 | B13="=T('A4'!C10)" | C13="='B2 Ingots'!G51" | D13="='B2 Ingots'!G50" | E13='=C13-D13' | F13=0 | G13=0 | H13=0
+A14=2 | B14="=T('A4'!C11)" | C14="='B2 Casting'!G51" | D14="='B2 Casting'!G50" | E14='=C14-D14' | F14=15519783 | G14=13086069.415184263 | H14=2433713.584815737
+A15=3 | B15="=T('A4'!C12)" | C15="='B2 CTD Bar'!G51" | D15="='B2 CTD Bar'!G50" | E15='=C15-D15' | F15=0 | G15=0 | H15=0
+A16=4 | B16='C.I.Mould' | C16="='B2 C I Mould'!G51" | D16="='B2 C I Mould'!G50" | E16='=C16-D16' | F16=1400520 | G16=1369410.9721230364 | H16=31109.027876963606
+A17=5 | B17='Billets' | C17="='B2 Billets'!G51" | D17="='B2 Billets'!G50" | E17='=C17-D17' | F17=1782834571 | G17=1779218776.0041323 | H17=3615794.995867729
+A18=6 | B18='TMT Bars' | C18="='B2 TMT'!G51" | D18="='B2 TMT'!G50" | E18='=C18-D18' | F18=35572485 | G18=32075977.285000656 | H18=3496507.714999344
+B20='Total' | C20='=SUM(C13:C19)' | D20='=SUM(D13:D19)' | E20='=SUM(E13:E19)' | F20=1835327359 | G20=1825750233.6764402 | H20=9577125.323559774
+E21="='B2 Ingots'!G52+'B2 Casting'!G52+'B2 CTD Bar'!G52+'B2 C I Mould'!G52+'B2 Billets'!G52+'B2 TMT'!G52-E20"
+===== SHEET 'D2' dims=A1:H40 state=visible
+A1="='D1'!A3"
+A2="='D1'!A4:E4"
+A4="='D1'!A5"
+E5='Part - D2'
+A6='PROFIT RECONCILIATION (for the company as a whole)'
+A8='Sr.' | B8='Particulars' | D8='2017-18 (Rs.)' | E8='2016-17 (Rs.)'
+A9=1 | B9='Profit/Loss as per Cost Accounting Records'
+B10='(a)' | C10='For the audited product(s)/service(s)' | D10="='D1'!E20" | E10=9577125.323559774 | F10="=D10-'D1'!E20"
+B11='(b)' | C11='For the un-audited product(s)/service(s)' | D11=0 | E11=0
+A13=2 | B13='Add:' | C13='Incomes not considered in cost accounts:'
+B14='(a)' | C14='- VAT Refund' | D14='=[1]Reco!$D$22' | E14=0
+B15='(b)' | C15='- Amt Written back' | D15='=[1]Reco!$D$25' | E15=75438
+B16='(c)' | C16='- Other Scrap Sales (P & M)' | D16='=[1]Reco!$D$26'
+B17='(d)' | C17='- Misc. Income' | D17='=[1]Reco!$D$27' | E17=182452
+A19=3 | B19='Less:' | C19='Expenses not considered in cost accounts:'
+B20='(a)' | C20='- Donations & Gifts' | D20='=[1]Reco!$D$33' | E20=-30450
+B21='(b)' | C21='- Loss of Sale of Vehicles' | D21='=[1]Reco!$D$34' | E21=-1783110
+B22='(c)' | C22='- Income Tax Exps.' | D22='=[1]Reco!$D$35' | E22=-284316
+B23='(d)' | C23='- Depreciation on Rolling Mill (Closed Unit)' | D23='=[1]Reco!$D$37' | E23=-740375
+A25=4 | B25='Add /Less:' | C25='Difference in Valuation of stock between Financial accounts and Cost accounts' | D25='=SUM(D27:D30)' | E25=2978296.6764399847
+B27='Add:' | C27='Overvaluation of closing stock in financial accounts' | D27='=H39' | E27=4100046.765622411
+B28=' Less:' | C28='Undervaluation of closing stock in financial accounts' | D28=0 | E28=0
+B29=' Less:' | C29='Overvaluation of opening stock in financial accounts' | D29='=-H38' | E29=-1121750.0891824262
+B30='Add:' | C30='Undervaluation of opening stock in financial accounts' | D30=0 | E30=0
+A32=5 | B32='Other adjustments, if any' | D32=0 | E32=0
+A34=6 | B34='Profit/Loss before tax as per Financial Accounts (excluding other comprehensive income for companies following IND AS)' | D34='=SUM(D10:D25)+D32' | E34=9975060.999999758
+D35='=[1]Control!$C$114' | E35=9975061
+D36='=D34-D35' | E36='Do Not Delete'
+F37='Finance' | G37='Costing' | H37='Difference'
+E38='Opening' | F38='=16137935' | G38='=[1]Reco!$D$84' | H38='=F38-G38'
+E39='Closing' | F39=78723012 | G39='=[1]Reco!$E$84' | H39='=F39-G39'
+E40='Difference' | F40='=F38-F39' | G40='=G38-G39' | H40='=H38-H39'
+===== SHEET 'D3' dims=A1:E52 state=visible
+A1="='D2'!A1"
+A2="='D2'!A2:C2"
+A3="='D2'!A4"
+D4='Part - D3'
+A5='VALUE ADDITION AND DISTRIBUTION OF EARNINGS '
+A6='(for the company as a whole)'
+A8='Sr.' | B8='Particulars' | C8='2017-18 (Rs.)' | D8='2016-17 (Rs.)'
+B9='Value Addition:'
+A10=1 | B10='Gross Sales (excluding sales returns)' | C10='=+C12-C11' | D10=2092447161
+A11=2 | B11='Less: Excise duty, etc.' | C11="='A4'!G35" | D11=-229480648
+A12=3 | B12='Net Sales' | C12="='A4'!G18-C13" | D12=1862966513
+A13=4 | B13='Add: Export Incentives' | C13=0 | D13=0
+A14=5 | B14='Add/Less: Adj. in Stocks [Increase/(Decrease)]' | C14=62585077 | D14=10107171
+A15=6 | B15='Less: Cost of bought out inputs'
+B16='(a) Cost of Materials Consumed' | C16=2413710135 | D16=1354521508
+B17='(b) Process Materials/Chemicals ' | C17=0 | D17=0
+B18='(c ) Consumption of Stores & Spares  ' | C18=126359641 | D18=56004921
+B19='(d) Utilities (e.g. power & fuel)' | C19=542151921 | D19=358994124
+B20='(e) Others, if any' | C20='=C21-SUM(C16:C19)' | D20=28865466 | E20='=13974253+688565262-C19-C20+C11'
+B21='Total cost of bought out inputs' | C21='=+C12+C13+C14-C22' | D21=1798386019
+A22=7 | B22='Value Added' | C22='=C25-C24-C23' | D22=74687665
+A23=8 | B23='Add: Income from any other sources' | C23="='A4'!G20" | D23=1565836
+A24=9 | B24='Add: Exceptional, Extra ordinary and Other Comprehensive Income, If any' | C24=0 | D24=0
+A25=10 | B25='Earnings available for distribution' | C25='=C34' | D25=76253501
+B27='Distribution of Earnings to:'
+A28=1 | B28='Employees as salaries & wages, retirement benefits, etc.' | C28=10515977 | D28=7736669
+A29=2 | B29='Shareholders as dividend' | C29=0 | D29=0
+A30=3 | B30='Company as retained funds' | C30='=(28361126+33637873-(C29+C31))' | D30=39642167
+A31=4 | B31='Government as taxes' | C31=5782530 | D31=1308644
+A32=5 | B32='Exceptional and Extra Ordinary Expenses, if any' | C32=0 | D32=0
+A33=6 | B33='Others, if any (Finance Cost)' | C33=34612130 | D33=27566021
+A34=7 | B34='Total distribution of earnings' | C34='=SUM(C28:C33)' | D34=76253501
+C35='=C25-C34' | D35='=D25-D34'
+===== SHEET 'D4' dims=A1:E49 state=visible
+A1="='D3'!A1"
+A2="='D3'!A2:C2"
+A3="='D3'!A3"
+E4='Part - D4'
+A6='FINANCIAL POSITION AND RATIO ANALYSIS (for the company as a whole)'
+A8='Sr.' | B8='Particulars' | C8='UOM' | D8='2017-18' | E8='2016-17'
+A9='A.' | B9='Financial Position'
+A10=1 | B10='Paid-up Capital' | C10='Rs.' | D10='=49567350' | E10=49567350
+A11=2 | B11='Reserves & Surplus' | C11='Rs.' | D11=248285460 | E11=232986927
+A12=3 | B12='Long Term Borrowings' | C12='Rs.' | D12=189028286 | E12=190269961
+A13=4 | B13='(a) Gross Assets' | C13='Rs.' | D13=562358095 | E13=509722349
+B14='(b) Net Assets' | C14='Rs.' | D14=358332567 | E14=338538541
+A15=5 | B15='(a) Current Assets' | C15='Rs.' | D15=474689223 | E15=535032471
+B16='(b) Less: Current Liabilities' | C16='Rs.' | D16=354410373 | E16=412417655
+B17='(c )Net Current Assets ' | C17='Rs.' | D17='=+D15-D16' | E17=122614816
+A18=6 | B18='Average Capital Employed' | C18='Rs.' | D18='=(D14+E14+D17+E17)/2' | E18=436904247.5
+A19=7 | B19='Net Worth' | C19='Rs.' | D19='=D10+D11' | E19=282554277
+A21='B.' | B21='Financial Performance'
+A22=1 | B22='Value Added' | C22='Rs.' | D22="='D3'!C22" | E22=74687665
+A23=2 | B23='Net Revenue from Operations of Company' | C23='Rs.' | D23="='A4'!G18" | E23=1862966513
+A24=3 | B24='Profit before Tax (PBT)' | C24='Rs.' | D24="='D2'!D34" | E24=9975060.999999758
+A26='C.' | B26='Profitability Ratios'
+A27=1 | B27='PBT to Average Capital Employed ' | C27='%' | D27='=IF(D18<>0,(D24/D18),0)*100' | E27=2.283122916995619
+A28=2 | B28='PBT to Net Worth ' | C28='%' | D28='=IF(D19<>0,(D24/D19),0)*100' | E28=3.5303167610518096
+A29=3 | B29='PBT to Value Added ' | C29='%' | D29='=IF(D22<>0,(D24/D22),0)*100' | E29=13.355700703723643
+A30=4 | B30='PBT to Net Revenue from Operations ' | C30='%' | D30='=IF(D23<>0,(D24/D23),0)*100' | E30=0.5354396297728706
+A32='D.' | B32='Other Financial Ratios'
+A33=1 | B33='Debt-Equity Ratio' | C33='Ratio' | D33='=IF((D19)<>0,(D12/(D19)),0)' | E33=0.6733926062637516
+A34=2 | B34='Current Assets to Current Liabilities' | C34='Ratio' | D34='=IF(D16<>0,(D15/D16),0)' | E34=1.2973073885500852
+A35=3 | B35='Valued Added to Net Revenue from Operations' | C35='%' | D35='=IF(D23<>0,(D22/D23*100),0)' | E35=4.00907179376659
+A37='E.' | B37='Working Capital Ratios'
+A38=1 | B38='Raw Materials Stock to Consumption' | C38='Months' | D38="=(249827063)/(+'D3'!C16/12)" | E38=2.5987519217745785
+A39=2 | B39='Stores & Spares to Consumption' | C39='Months' | D39="=(16547065)/((+'D3'!C18)/12)" | E39=3.325384781812298
+A40=3 | B40='Finished Goods Stock to Sales' | C40='Months' | D40='=(78723012/D23)*12' | E40=0.10394992000588901
+===== SHEET 'D5' dims=A1:J25 state=visible
+A1="='D4'!A1"
+A2="='D4'!A2:C2"
+A4="='D4'!A3"
+J5='Part - D5'
+A6='RELATED PARTY TRANSACTIONS (For the Company as a whole)'
+A8='Sr.' | B8='Name and Address of the Related party' | C8='PAN' | D8='Name of Product / Service' | E8='Nature of transaction (Sales/Purchase etc.)' | F8='Quantity (MT)' | G8='Transfer Price (Rs.)' | H8='Amount (Rs.)' | I8='Normal Price (Rs.)' | J8='Basis adopted to determine Normal price'
+A10=1 | B10='H.K.Ispat Pvt. Ltd.' | C10='AACCH0966K' | D10='Billets' | E10='Sales of Material' | H10=2467527842 | J10='Any Other Method -  Market Price'
+A11=2 | B11='H.K.Ispat Pvt. Ltd.' | C11='AACCH0966K' | D11='Waste & Scrap' | E11='Purchases of Materials' | H11=20369479 | J11='Any Other Method -  Market Price'
+D12='TMT' | H12=59780014
+D13='M.S.Scrap' | H13=17664253
+D14='Pig Iron' | H14=15117691
+D15='Lumps' | H15=7593254
+D16='Waste & Scrap - Trading' | E16='Purchases of Materials' | H16=70831888
+D17='Silico MG - Trading' | H17=14383138
+D18='Spoing Fines - Trading' | H18=7334182
+D19='CI Scrap - Trading' | H19=3245000
+A20=3 | B20='A.K.Traders' | C20='ANVPK6722B' | D20='Scrap' | E20='Purchases of Raw Materials' | H20=14809670 | J20='Any Other Method -  Market Price'
+A22='Note:- This para is prepared in line with the information reported in the "Notes forming parts of Accounts" and annexed to the Audited Annual Report of the Company relating to sale and purchase of goods and services.'
+===== SHEET 'D6' dims=A1:L61 state=visible
+A1="='D5'!A1"
+A2="='D5'!A2:D2"
+A4="='D5'!A4"
+F5='Part - D6'
+A6='RECONCILIATION OF INDIRECT TAXES (for the company as a whole)'
+G7='9 Months'
+A8='Sr.' | B8='Particulars' | C8='Assessable Value (Rs.)' | D8='Excise Duty (Rs.)' | E8='Service Tax (Including Cess & Others) (Rs.)' | F8='VAT, CST  (Rs.)' | G8='Assessable Value (Rs.)' | H8='IGST' | I8='CGST' | J8='SGST'
+B11='Duties/Taxes Payable'
+A12=1 | B12='Domestic' | C12='=553632492+1003680+166730111' | D12=89929934
+A13=2 | B13='Export'
+A14=3 | B14='Stock Transfers (Net)'
+A15=4 | B15='Others ' | C15=8126708.75 | D15=0
+A16=5 | B16='Total Excise Duty (1 to 4)' | C16='=SUM(C12:C15)' | D16='=SUM(D12:D15)' | E16='=SUM(E12:E15)' | F16='=SUM(F12:F15)' | G16='=SUM(G12:G15)' | H16='=SUM(H12:H15)' | I16='=SUM(I12:I15)' | J16='=SUM(J12:J15)'
+A18=6 | B18='Service Tax' | E18=2786778
+A19=7 | B19='VAT, CST etc.' | F19=40892311
+A20=8 | B20='Other State Taxes, If any'
+A21=9 | B21='Total Duties / Taxes Payable (5 to 8)' | C21='=SUM(C16:C20)' | D21='=SUM(D16:D20)' | E21='=SUM(E16:E20)' | F21='=SUM(F16:F20)' | G21='=SUM(G16:G20)' | H21='=SUM(H16:H20)' | I21='=SUM(I16:I20)' | J21='=SUM(J16:J20)'
+B23='Duties/Taxes Paid'
+A24=10 | B24='Cenvat/VAT Credit Utilised - Inputs' | D24='=72742638+1559486-152616' | F24='=31967734+971617'
+A25=11 | B25='Cenvat/VAT Credit Utilised - Capital Goods' | D25=3243648
+A26=12 | B26='Cenvat/VAT Credit Utilised - Input Services' | D26='=2786778'
+A27=13 | B27='Cenvat/VAT Credit Utilised - Others' | D27=0
+A28=14 | B28='Total (10 to 13)' | D28='=SUM(D24:D27)' | E28='=SUM(E24:E27)' | F28='=SUM(F24:F27)' | G28='=SUM(G24:G27)' | H28='=SUM(H24:H27)' | I28='=SUM(I24:I27)' | J28='=SUM(J24:J27)'
+A29=15 | B29='Paid through PLA/Cash' | D29='=9750000' | E29=2786778 | F29=7952960
+A30=16 | B30='Total Duties Taxes Paid (14 + 15)' | D30='=+D28+D29' | E30='=+E28+E29' | F30='=+F28+F29' | G30='=+G28+G29' | H30='=+H28+H29' | I30='=+I28+I29' | J30='=+J28+J29'
+A31=17 | B31='Duties/Taxes Recovered' | D31="=-'A4'!G35" | E31=0 | F31=40892311
+A32=18 | B32='Difference between Duties/Taxes Paid and Recovered' | D32='=D30-D31' | E32='=E30-E31' | F32='=F30-F31' | G32='=G30-G31' | H32='=H30-H31' | I32='=I30-I31' | J32='=J30-J31'
+A33=19 | B33='Interest/Penalty/Fines Paid' | D33=0 | E33=0 | F33=0
+A34='Note 1: Reconciliation of Indirect Taxes for the company as a whole (Part - D6) are prima facie reviewed by us, but detailed Audit of the same has not been carried out by us.'
+A35="Note 2: Assessable Value under 'Others' includes RM non exciseable."
+A36='Note 2 : The above amounts exclude taxes payable and paid under GST for the period July 17 to March 18 of Rs. 44,43,44,321/- by the Company.' | G36='=222138711+222138711+66899'
+A37='Note 3 : Difference between Service tax recovered and paid is on account of service tax paid  under reverse charge mechanism.'
+B39='Signature to the Annexure to the Cost Audit Report Part A to D'
+B41='Kiran J. Mehta and Co. (FRN-000025)' | D41='For, Kothi Steel Limited'
+B42='(Cost Auditor)'
+B47='(Partner)' | D47='(Managing Director)' | F47='(Director)'
+B48='Maitri K. Mehta' | D48='Mohammed Firdos A. Kothi' | F48='Suleman Abdulhakim Kothi'
+B49='Membership No. - Fellow, M/23977' | D49='DIN - 00657598' | F49='DIN - 00657642'
+B51='Place: Ahmedabad' | D51='=+B51' | F51='=D51'
+B52='Date: 06-10-2018' | D52='=+B52' | F52='=D52'
+B57='Seal' | D57='Stamp' | F57='Stamp'

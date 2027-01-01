@@ -1,0 +1,79 @@
+===== annexure / B2 Ingots state=visible
+A1=PART-B  | L1=Discontinue
+A2=For Manufacturing Sector
+A4=Name Of The Company : Kothi Steel Limited [=+'B1'!A4]
+A5=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [=+'B1'!A5:C5]
+A6=For the Year : 1st April, 2017  to  31st March, 2018 [=+'B1'!A6]
+A8=Name of Product : M.S.Ingots
+A9=CETA Heading : 7206 10 90 | J9=Part - B2 (1)
+A10=Unit of Measure : MT | J10=Page - 1
+A12=ABRIDGED COST STATEMENT
+A14=Sr. | B14=Year | E14=Production | F14=Finished Goods Purchased | G14=Finished Stock Adjustment | H14=Captive Consumption | I14=Other Adjustments | J14=Quantity Sold
+A15=1 | B15=2017-18 | E15=0 [='B1'!D26] | F15=0 | G15=0 [='B1'!D41] | H15=0 | I15=0 | J15=0 [=E15+F15+G15-H15+I15] | K15=0 [='B1'!D50-'B2 Ingots'!J15]
+A16=2 | B16=2016-17 | E16=0 | F16=0 | G16=0 | H16=0 | I16=0 | J16=0
+A18=Sr. | B18=Particulars | G18=2017-18 | I18=2016-17
+G19=Amount (Rs.) | H19=Rate Per Unit (Rs.) | I19=Amount (Rs.) | J19=Rate Per Unit (Rs.)
+A21=1 | B21=Materials Consumed (specify details as per Part B-2A) | G21=0 [=[1]Costing!$F$7] | H21=0 [=IF($E$15>0,G21/$E$15,0)] | I21=0 | J21=0
+A22=2 [=A21+1] | B22=Process Materials/Chemicals | G22=0 | H22=0 [=IF($E$15>0,G22/$E$15,0)] | I22=0 | J22=0
+A23=3 [=A22+1] | B23=Utilities (specify details as per Part B-2B ) | G23=0 [=[1]Costing!$I$7] | H23=0 [=IF($E$15>0,G23/$E$15,0)] | I23=0 | J23=0
+A24=4 [=A23+1] | B24=Direct Employees Cost | G24=0 [=[1]Costing!$H$7] | H24=0 [=IF($E$15>0,G24/$E$15,0)] | I24=0 | J24=0
+A25=5 [=A24+1] | B25=Direct Expenses | G25=0 [=[1]Costing!$K$7] | H25=0 [=IF($E$15>0,G25/$E$15,0)] | I25=0 | J25=0
+A26=6 [=A25+1] | B26=Consumable Stores and Spares | G26=0 [=[1]Costing!$J$7] | H26=0 [=IF($E$15>0,G26/$E$15,0)] | I26=0 | J26=0
+A27=7 [=A26+1] | B27=Repairs and Maintenance | G27=0 [=[1]Costing!$L$7] | H27=0 [=IF($E$15>0,G27/$E$15,0)] | I27=0 | J27=0
+A28=8 [=A27+1] | B28=Quality Control Expenses | G28=0 | H28=0 [=IF($E$15>0,G28/$E$15,0)] | I28=0 | J28=0
+A29=9 [=A28+1] | B29=Research and Development Expenses | G29=0 | H29=0 [=IF($E$15>0,G29/$E$15,0)] | I29=0 | J29=0
+A30=10 [=A29+1] | B30=Technical know-how Fee / Royalty | G30=0 | H30=0 [=IF($E$15>0,G30/$E$15,0)] | I30=0 | J30=0
+A31=11 [=A30+1] | B31=Depreciation/Amortization | G31=0 [=[1]Costing!$M$7] | H31=0 [=IF($E$15>0,G31/$E$15,0)] | I31=0 | J31=0
+A32=12 [=A31+1] | B32=Other Production Overheads | G32=0 [=[1]Costing!$N$7] | H32=0 [=IF($E$15>0,G32/$E$15,0)] | I32=0 | J32=0
+A33=13 [=A32+1] | B33=Industry Specific Operating Expenses (specify details as per Part B-2C) | G33=0 | H33=0 [=IF($E$15>0,G33/$E$15,0)] | I33=0 | J33=0
+A34=14 [=A33+1] | B34=Total (1 to 13) | G34=0 [=SUM(G21:G33)] | H34=0 [=SUM(H21:H33)] | I34=0 | J34=0
+A35=15 [=A34+1] | B35=Increase/Decrease in Work-in-Progress | G35=0 | H35=0 [=IF($E$15>0,G35/$E$15,0)] | I35=0 | J35=0
+A36=16 [=A35+1] | B36=Less: Credits for Recoveries, if any | G36=0 [=[1]Costing!$O$7] | H36=0 | I36=0 | J36=0
+A37=17 [=A36+1] | B37=Primary Packing Cost | G37=0 | I37=0 | J37=0
+A38=18 [=A37+1] | B38=Cost of Production/Operations (14 + 15 to 17) | G38=0 [=G34+SUM(G35:G37)] | H38=0 | I38=0 | J38=0
+A39=19 [=A38+1] | B39=Cost of Finished Goods Purchased | G39=0 | H39=0 | I39=0 | J39=0
+A40=20 [=A39+1] | B40=Total Cost of Production and Purchases (18 + 19) | G40=0 [=G38+G39] | H40=0 [=H38+H39] | I40=0 | J40=0
+A41=21 [=A40+1] | B41=Increase/Decrease in Stock of Finished Goods | G41=0 [=[1]Costing!$H$27-[1]Costing!$J$27] | H41=0 [=H44-H40] | I41=0 | J41=0
+A42=22 [=A41+1] | B42=Less: Self/Captive Consumption  | G42=0 | H42=0 | I42=0 | J42=0
+A43=23 [=A42+1] | B43=Other Adjustments (if any) | G43=0 | H43=0 | I43=0 | J43=0
+A44=24 [=A43+1] | B44=Cost of Production/Operation of Product Sold (20 + 21 to 23) | G44=0 [=G40+SUM(G41:G43)] | H44=0 [=IF($J$15>0,G44/$J$15,0)] | I44=0 | J44=0
+A45=25 [=A44+1] | B45=Administrative Overheads | G45=0 [=[1]Costing!$M$27] | H45=0 [=IF($J$15>0,G45/$J$15,0)] | I45=0 | J45=0
+A46=26 [=A45+1] | B46=Secondary Packing Cost | G46=0 | H46=0 [=IF($J$15>0,G46/$J$15,0)] | I46=0 | J46=0
+A47=27 [=A46+1] | B47=Selling and Distribution Overheads | G47=0 [=[1]Costing!$N$27] | H47=0 [=IF($J$15>0,G47/$J$15,0)] | I47=0 | J47=0
+A48=28 [=A47+1] | B48=Cost of Sales before Interest (24 to 27) | G48=0 [=SUM(G44:G47)] | H48=0 [=SUM(H44:H47)] | I48=0 | J48=0
+A49=29 [=A48+1] | B49=Interest and Financing Charges | G49=0 [=[1]Costing!$O$27] | H49=0 [=IF($J$15>0,G49/$J$15,0)] | I49=0 | J49=0
+A50=30 [=A49+1] | B50=Cost of Sales (28 + 29) | G50=0 [=G48+G49] | H50=0 [=H48+H49] | I50=0 | J50=0
+A51=31 [=A50+1] | B51=Net Sales Realisation (Net of Taxes and Duties) | G51=0 [=[1]Costing!$R$27] | H51=0 [=IF($J$15>0,G51/$J$15,0)] | I51=0 | J51=0
+A52=32 [=A51+1] | B52=Margin [Profit/(Loss) as per Cost Accounts] (31 - 30) | G52=0 [=G51-G50] | H52=0 [=H51-H50] | I52=0 | J52=0
+G53=0 [=[1]Costing!$S$27]
+G54=0 [=G52-G53]
+A57=Name Of The Company : Kothi Steel Limited [=A4]
+A58=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [=A5]
+A59=For the Year : 1st April, 2017  to  31st March, 2018 [=A6]
+A61=Name of Product : M.S.Ingots [=A8] | J61=Part - B2 (1)
+A62=CETA Heading : 7206 10 90 [=A9] | J62=Page - 2
+A64=A. Details of Materials Consumed
+A66=Sr. | B66=Description of Material | C66=Category | D66=UOM | E66=2017-18 | H66=2016-17
+E67=Quantity | F67=Rate Per Unit (Rs.) | G67=Amount (Rs.) | H67=Quantity | I67=Rate Per Unit (Rs.) | J67=Amount (Rs.)
+A69=1 | B69=Scrap | C69=Indigenous | D69=MT | E69=0 [=[1]Costing!$E$7] | F69=0 | G69=0 [=[1]Costing!$F$7] | H69=0 | I69=0 | J69=0
+B71=Total | G71=0 [=SUM(G69:G69)] | J71=0 [=SUM(J69:J69)] | K71=0 [=G21-G71]
+A75=Name Of The Company : Kothi Steel Limited [=+A57]
+A76=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [=+A58]
+A77=For the Year : 1st April, 2017  to  31st March, 2018 [=+A59]
+A79=Name of Product : M.S.Ingots [=A61]
+A80=CETA Heading : 7206 10 90 [=A62]
+A82=B. Details of Utilities Consumed
+A84=Sr. | B84=Description of Utilities | D84=UOM | E84=2017-18 | H84=2016-17
+E85=Quantity | F85=Rate Per Unit (Rs.) | G85=Amount (Rs.) | H85=Quantity | I85=Rate Per Unit (Rs.) | J85=Amount (Rs.)
+A87=1 | B87=Power  | D87=KWhr | E87=0 [=[1]Costing!$D$45] | F87=0 | G87=0 [=[1]Costing!$F$45] | H87=0 | I87=0 | J87=0
+A88=2 | B88=Other Power Related exps. | G88=0 | J88=0
+B89=Total | G89=0 [=SUM(G87:G88)] | J89=0 [=SUM(J87:J88)] | K89=0 [=G23-G89]
+A94=Name Of The Company : Kothi Steel Limited [=A75]
+A95=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [=A76]
+A96=For the Year : 1st April, 2017  to  31st March, 2018 [=+A77]
+A98=Name of Product : M.S.Ingots [=+A79]
+A99=CETA Heading : 7206 10 90 [=+A80]
+A101=C. Details of Industry Specific Operating Expenses
+A103=Sr. | B103=Description of Industry Specific Operating Expenses | H103=UOM [=D84] | I103=2017-18 | J103=2016-17
+I104=Amount (Rs.) | J104=Amount (Rs.)
+B106=NIL

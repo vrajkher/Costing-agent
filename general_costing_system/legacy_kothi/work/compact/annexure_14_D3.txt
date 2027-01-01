@@ -1,0 +1,34 @@
+===== annexure / D3 state=visible
+A1=Name Of The Company : Kothi Steel Limited [='D2'!A1]
+A2=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [='D2'!A2:C2]
+A3=For the Year : 1st April, 2017  to  31st March, 2018 [='D2'!A4]
+D4=Part - D3
+A5=VALUE ADDITION AND DISTRIBUTION OF EARNINGS 
+A6=(for the company as a whole)
+A8=Sr. | B8=Particulars | C8=2017-18 (Rs.) | D8=2016-17 (Rs.)
+B9=Value Addition:
+A10=1 | B10=Gross Sales (excluding sales returns) | C10=3251781588 [=+C12-C11] | D10=2092447161
+A11=2 | B11=Less: Excise duty, etc. | C11=-89929934 [='A4'!G35] | D11=-229480648
+A12=3 | B12=Net Sales | C12=3161851654 [='A4'!G18-C13] | D12=1862966513
+A13=4 | B13=Add: Export Incentives | C13=0 | D13=0
+A14=5 | B14=Add/Less: Adj. in Stocks [Increase/(Decrease)] | C14=62585077 | D14=10107171
+A15=6 | B15=Less: Cost of bought out inputs
+B16=(a) Cost of Materials Consumed | C16=2413710135 | D16=1354521508
+B17=(b) Process Materials/Chemicals  | C17=0 | D17=0
+B18=(c ) Consumption of Stores & Spares   | C18=126359641 | D18=56004921
+B19=(d) Utilities (e.g. power & fuel) | C19=542151921 | D19=358994124
+B20=(e) Others, if any | C20=70457660 [=C21-SUM(C16:C19)] | D20=28865466 | E20=0 [=13974253+688565262-C19-C20+C11]
+B21=Total cost of bought out inputs | C21=3152679357 [=+C12+C13+C14-C22] | D21=1798386019
+A22=7 | B22=Value Added | C22=71757374 [=C25-C24-C23] | D22=74687665
+A23=8 | B23=Add: Income from any other sources | C23=35369732 [='A4'!G20] | D23=1565836
+A24=9 | B24=Add: Exceptional, Extra ordinary and Other Comprehensive Income, If any | C24=0 | D24=0
+A25=10 | B25=Earnings available for distribution | C25=107127106 [=C34] | D25=76253501
+B27=Distribution of Earnings to:
+A28=1 | B28=Employees as salaries & wages, retirement benefits, etc. | C28=10515977 | D28=7736669
+A29=2 | B29=Shareholders as dividend | C29=0 | D29=0
+A30=3 | B30=Company as retained funds | C30=56216469 [=(28361126+33637873-(C29+C31))] | D30=39642167
+A31=4 | B31=Government as taxes | C31=5782530 | D31=1308644
+A32=5 | B32=Exceptional and Extra Ordinary Expenses, if any | C32=0 | D32=0
+A33=6 | B33=Others, if any (Finance Cost) | C33=34612130 | D33=27566021
+A34=7 | B34=Total distribution of earnings | C34=107127106 [=SUM(C28:C33)] | D34=76253501
+C35=0 [=C25-C34] | D35=0 [=D25-D34]

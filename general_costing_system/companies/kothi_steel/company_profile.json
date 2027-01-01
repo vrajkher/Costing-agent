@@ -1,0 +1,71 @@
+{
+  "company_id": "kothi_steel",
+  "company_name": "Kothi Steel Limited, Godhra",
+  "company_name_gu": "કોઠી સ્ટીલ લિમિટેડ, ગોધરા",
+  "period_en": "1 April 2017 to 31 March 2018",
+  "period_gu": "1 એપ્રિલ 2017થી 31 માર્ચ 2018",
+  "financial_year": "2017-18",
+  "industry": "steel",
+  "method": "control_sheet_process_costing",
+  "mapping": "mapping.json",
+  "data_dir": "data/company_source",
+  "knowledge_base": "knowledge_base",
+  "rules": "rules/company_rules.py",
+  "rule_catalogue": "rules/rules.json",
+  "missing_inputs": [
+    [
+      "Raw material purchase register / FIFO valuation workings",
+      "કાચા માલની ખરીદીનું રજિસ્ટર / FIFO મૂલ્યાંકનનું કાર્યપત્રક",
+      "Needed to rebuild raw material consumption value independently. Plant-wise RM value is taken from the company Control sheet and summary.",
+      "કાચા માલના વપરાશની રકમ સ્વતંત્ર રીતે ફરી બનાવવા જોઈએ. પ્લાન્ટ પ્રમાણેની રકમ કંપનીના Control પત્રક અને સારાંશમાંથી લીધી છે."
+    ],
+    [
+      "Raw material stock quantities (opening, purchases, sales, closing) by plant, as a separate company input",
+      "પ્લાન્ટ પ્રમાણે કાચા માલના સ્ટોકના જથ્થા (શરૂઆત, ખરીદી, વેચાણ, અંત) અલગ ઇનપુટ તરીકે",
+      "Only inside the workings Qty. sheet ('As per data provided by Co.'). Summary note says purchases were entered once for all plants.",
+      "ફક્ત કાર્યપત્રકના Qty. પત્રકમાં છે ('As per data provided by Co.'). સારાંશની નોંધ મુજબ ખરીદી બધા પ્લાન્ટ માટે એકસાથે નોંધાઈ છે."
+    ],
+    [
+      "Production and finished goods stock quantities by product, as a separate company input",
+      "ઉત્પાદન અને તૈયાર માલના સ્ટોકના જથ્થા અલગ ઇનપુટ તરીકે",
+      "Only inside the workings Qty. sheet.",
+      "ફક્ત કાર્યપત્રકના Qty. પત્રકમાં છે."
+    ],
+    [
+      "Staff and worker numbers by cost centre, stores consumption %, power units and power allocation %",
+      "ખર્ચ કેન્દ્ર પ્રમાણે સ્ટાફ અને કામદારોની સંખ્યા, સ્ટોર્સ વપરાશની ટકાવારી, પાવરના યુનિટ અને પાવર વહેંચણીની ટકાવારી",
+      "Allocation bases are only in Control rows 9-11 and 120-121.",
+      "વહેંચણીના આધાર ફક્ત Controlની લીટી 9-11 અને 120-121માં છે."
+    ],
+    [
+      "Depreciation schedule / fixed asset register",
+      "ઘસારાનું પત્રક / કાયમી મિલકત રજિસ્ટર",
+      "Depreciation is not a separate account in the trial balance.",
+      "ટ્રાયલ બેલેન્સમાં ઘસારો અલગ ખાતા તરીકે નથી."
+    ],
+    [
+      "Opening finished goods stock values (previous year cost records)",
+      "તૈયાર માલના શરૂઆતના સ્ટોકની રકમ (ગયા વર્ષના પડતર રેકોર્ડ)",
+      "Taken from Costing column H of the workings.",
+      "કાર્યપત્રકના Costingના H ખાનામાંથી લીધી છે."
+    ],
+    [
+      "Mamsa billet sales ledger named as Mamsa",
+      "મમસા નામ સાથેનું મમસાનું બિલેટ વેચાણ ખાતું",
+      "The unnamed ledger (2,808.74 MT) does not match Mamsa costing sales (2,713.385 MT).",
+      "નામ વગરનું ખાતું (2,808.74 MT) મમસાના પડતર વેચાણ (2,713.385 MT) સાથે મળતું નથી."
+    ],
+    [
+      "Explanation of 61.64 MT in Godhra billet quantity and of extra amounts added to closing stock values",
+      "ગોધરા બિલેટના જથ્થામાં 61.64 MT અને અંતિમ સ્ટોકની રકમમાં ઉમેરેલી વધારાની રકમની સમજૂતી",
+      "Needed before the CMA can accept those adjustments.",
+      "CMA આ ગોઠવણો સ્વીકારે તે પહેલાં જોઈએ."
+    ],
+    [
+      "Tax audit report (only figures quoted inside the workings and annexure are available)",
+      "ટૅક્સ ઑડિટ રિપોર્ટ (ફક્ત કાર્યપત્રક અને જોડાણમાં ટાંકેલા આંકડા મળે છે)",
+      "The 0.3 MT difference cannot be traced to the original report.",
+      "0.3 MTનો તફાવત મૂળ રિપોર્ટ સુધી તપાસી શકાતો નથી."
+    ]
+  ]
+}

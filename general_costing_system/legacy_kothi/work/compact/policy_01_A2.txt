@@ -1,0 +1,34 @@
+===== policy / A2 state=visible
+B1=Name Of The Company : KOTHI STEELS LIMITED [=+'A1'!B1:C1]
+B2=For the Year 2017-18 [=+'A1'!B2:C2]
+B3=ANNEXURE TO THE COST AUDIT REPORT
+C4=Part - A2
+B5=General Details of Cost Auditor
+B7=1. | C7=Whether cost auditor is lead auditor :
+C9=Yes
+B11=2. | C11=Category of cost auditor :
+C13=Partnership Firm
+B15=3. | C15=Firm's registration number :
+C17=FRN- 000025
+B19=4. | C19=Name of cost auditor/cost auditor's firm :
+C21=Kiran J. Mehta & Co.
+B23=5. | C23=PAN of cost auditor/cost auditor's firm :
+C25=AAGFK4797E
+B27=6. | C27=Address of cost auditor or cost auditor's firm :
+C29=257, Ellisbridge Shopping Centre, Opp. M. J. Library, Ahmedabad - 380 006, Gujarat
+B31=7. | C31=Email id of cost auditor or cost auditor's firm :
+C33=kjmehta1977@gmail.com
+B35=8. | C35=Membership number of member signing report :
+C37=Membership No.- Fellow, M/23977
+B39=9. | C39=Name of member signing report :
+C41=Maitri K. Mehta
+B43=10. | C43=Name(s) of product(s) or services(s) with CETA heading :
+C45=M.S.Ingots    CETA - 7206 1090                                                                                                                         Casting          CETA - 7325 9999                                                                                                             CTD Bars       CETA - 7214 9990                                                                                                       C.I.Mould     CETA - 8454 2020                                                                                                         Billets            CETA - 7207 1920                                                                                                                                          TMT Bars      CETA - 7214 2090
+B47=11. | C47=SRN number of Form CRA-2 :
+C49=CRA-2 : G 4728 5952 Dated : 30 - 06 - 2017
+B51=12. | C51=Number of audit committee meeting attended by cost auditor during year :
+C53=Held - NIL , Invited - NIL, Attended - NIL
+B55=13. | C55=Date of signing cost audit report and annexure by cost auditor :
+C57=06-10-2018 [='A1'!C57]
+B59=14. | C59=Place of signing cost audit report and annexure by cost auditor :
+C61=Ahmedabad

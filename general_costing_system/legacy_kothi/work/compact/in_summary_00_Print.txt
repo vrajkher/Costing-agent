@@ -1,0 +1,35 @@
+===== in_summary / Print state=visible
+A1=Kothi Steel  | C1=2017-18
+B3=A | C3=Sales, Excise & VAT Payable
+B5=Sr. No. | C5=Product Name | D5=UOM | E5=CETA Heading | F5=Qty | G5=Net Sales | H5=Excise
+F6=MT | G6=Amt (Rs.) | H6=Amt (Rs.)
+B7=1 | C7=M.S.Ingots | D7=MT | E7=7206 10 90 | F7=0 | G7=0 | H7=0
+B8=2 | C8=CTD Bars | D8=MT | E8=7214 99 90 | F8=0 | G8=0 | H8=0
+B9=3 | C9=Casting | D9=MT | E9=7325 99 99 | F9=173.48 | G9=6156951 | H9=143235
+B10=4 | C10=C.I.Mould | D10=MT | E10=8454 20 20 | F10=0 | G10=0 | H10=0
+B11=6 | C11=Billets (Godhra Plant) | D11=MT | E11=7207 19 20 | F11=71278.965 | G11=2126020107.81 [=2617344197-56357675-G12-G13-H12-H13] | H11=56357675
+B12=7 | C12=Billets (Awakhal Plant) | D12=MT | E12=7207 19 20 | F12=11577.57 | G12=343589931 | H12=8923521
+B13=8 | C13=Billets (Mamsa Plant) | D13=MT | E13=7207 19 20 | F13=2713.385 | G13=78788807.19 | H13=3664155
+B14=9 | C14=TMT Bars (Mamsa Plant) | D14=MT | E14=7214 20 90 | F14=18617.94 | G14=607295857 [=609300139-2004282] | H14=20841348
+B15=10 | C15=RM Sales (Scrap) (NE) | D15=MT | E15=7204 49 00 | G15=32506835 | H15=0
+B16=11 | C16=Other Scrap (P&M) | G16=1994075 [=1994075]
+C17=GT | G17=3196352564 [=SUM(G7:G16)] | H17=89929934 [=SUM(H7:H16)]
+G18=3196352564 [=3286282498-89929934] | H18=89929934
+G19=0 [=G18-G17] | H19=0 [=H18-H17]
+B20=B. | C20=VAT | E20=Amt (in Rs.)
+C21=Input | E21=31967734 [=25573934+6393800]
+C22=Output | E22=40892311 [=32713843+8178468] | F22=Paid thro. Challan | G22=Credit used
+C23=Paid  | E23=-8924577 [=E21-E22] | F23=7952960 | G23=-971617 [=E23+F23]
+B25=C. | E25=Op | F25=Purchase | G25=Clo | H25=Consumed
+B26=1 | C26=Awakhal RM Consumed | E26=21346490 [=970.295*22000] | F26=285819079 [=(12144.01-134.805)*23800] | G26=27376580 [=944.02*29000] | H26=279788989 [=E26+F26-G26] | J26=21346490 | K26=309837489 | L26=27376580 | M26=303807399
+B27=2 | C27=Mamsa RM Consumed | E27=19338630 [=840.81*23000] | F27=543075270 [=(24483.64-20.79)*22200] | G27=30016397.5 [=(1017.505)*29500] | H27=532397502.5 [=E27+F27-G27] | J27=19338630 | K27=631141530 | L27=30016397.5 | M27=620463762.5
+B29=D. | C29=Important Points
+B31=1 | C31=Production of M S Ingots, CTD Bars are discontiuned.
+B32=2 | C32=Rolling Mill at Godhra has been closed.
+B33=3 | C33=Mamsa Plant has been started in which Company has produced Billet and TMT.
+B34=4 | C34=R R Generated is Nil
+B35=5 | C35=Instead of M S Ingots, Company has started production of Billet. Due to this reason R R generated is NIL.
+B36=6 | C36=Ingots having low quality material and Billet is high quality material.
+B37=7 | C37=Only Billet is manufacture in Awakhal Plant.
+B38=8 | C38=Awakhal Plant and Mamsa plant both is on lease for three year.
+B39=9 | C39=Raw Materials purchase entry entered in single for all plant. So, plant wise rm cosumption is not available.

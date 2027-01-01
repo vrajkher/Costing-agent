@@ -1,0 +1,16 @@
+{
+  "company_id": "<company_id>",
+  "company_name": "<Company name, place>",
+  "company_name_gu": "<કંપનીનું નામ>",
+  "period_en": "<start date to end date>",
+  "period_gu": "<શરૂઆતથી અંત>",
+  "financial_year": "<YYYY-YY>",
+  "industry": "<industry folder name under industry_knowledge_base/, e.g. steel>",
+  "method": "control_sheet_process_costing",
+  "mapping": "mapping.json",
+  "data_dir": "data/company_source",
+  "knowledge_base": "knowledge_base",
+  "rules": "rules/company_rules.py",
+  "rule_catalogue": "rules/rules.json",
+  "missing_inputs": []
+}

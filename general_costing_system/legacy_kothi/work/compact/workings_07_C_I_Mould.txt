@@ -1,0 +1,72 @@
+===== workings / C.I.Mould state=visible
+C2=Name of the Company | D2=KOTHI STEEL LIMITED
+C4=Address of the Company : | D4=Vejalpur Road, 
+D5=Village : Chikhodra,
+D6=Tal. Godhra - 389 001
+D8=PROFORMA - B | F8=Page - 1
+C10=Name of the Product : | D10=C.I.Mould
+C12=Statement Showing Cost of Production and  Cost of Sales for the year :- 2016-17
+B14=A | C14=QUANTITATIVE DETAILS
+B16=Sr. | C16=Particulars | D16=Unit | E16=This | F16=Previous
+B17=No. | E17=Year | F17=Year 
+B19=1 | C19=Installed Capacity | D19=MT | E19=18250 [=50*365] | F19=18250
+B21=2 | C21=Capacity enhanced during the year | D21=MT [=+D19] | E21=N/A | F21=N/A
+C22=by leasing arrangements
+B24=3 | C24=Actual Production | D24=MT [=+D21] | E24=0 [=Costing!G9] | F24=26.555
+B26=4 | C26=Production as % of Installed Capacity | D26=% | E26=0 [=+E24/E19*100] | F26=0.1455
+B28=5 | C28=Captive Consumption | D28=MT [=+D24] | E28=0 | F28=0
+B30=6 | C30=Quantity Sold / Transfer | D30=MT [=+D28] | E30=0 [=Costing!K33] | F30=21.19
+B32=7 | C32=Closing Stocks | D32=MT [=+D30] | E32=0.6 [=Costing!I33] | F32=17.01
+B34=8 | C34=Opening Stocks | D34=MT [=+D32] | E34=0.6 [=+E30+E32-E24] | F34=11.645
+C35=Check | E35=0.6 [=Costing!G33]
+B37=B | C37=COST INFORMATION | D37=C.I.Mould [=+D10] | G37=PROFORMA - B  | I37=Page - 2
+B39=Sr. | C39=Particulars | D39=Unit | E39=Qty | F39=Rate | G39=Amount | H39=Cost per MT
+B40=No. | H40=This Year | I40=Pre. Year
+B42=1 | C42=Cost of Materials
+C43= - Purchased Scrap | E43=0 [=Costing!E9] | F43=#DIV/0! [=G43/E43] | G43=0 [=Costing!F9] | H43=#DIV/0! [=+G43/$E$88] | I43=24781.7757
+C44= - Own Scrap | G44=0 | H44=#DIV/0! [=+G44/$E$88] | I44=0
+B46=2 | C46=Process Chemical Consumed | G46=0 | H46=#DIV/0! [=+G46/$E$88] | I46=0
+B48=3 | C48=Utilities
+C49=- Power        ( In Lacs Units ) | D49=Kwhrs | E49=0 [=Costing!D55] | F49=4.8329 [=4.832901704] | G49=0 [=Costing!I9] | H49=#DIV/0! [=+G49/$E$88] | I49=4872.9572
+C50=- Fuel | G50=0 | H50=#DIV/0! [=+G50/$E$88] | I50=0
+C51=- Gas | G51=0 | H51=#DIV/0! [=+G51/$E$88] | I51=0
+B53=4 | C53=Salaries, Wages and Labour Charges | G53=0 [=Costing!H9+Costing!K9] | H53=#DIV/0! [=+G53/$E$88] | I53=76.5788
+B55=5 | C55=Consumable Stores & Spares | G55=0 [=Costing!J9] | H55=#DIV/0! [=+G55/$E$88] | I55=697.2232
+B57=6 | C57=Depreciation | G57=0 [=Costing!M9] | H57=#DIV/0! [=+G57/$E$88] | I57=358.8662
+B59=7 | C59=Lease Rent | G59=0 | H59=#DIV/0! [=+G59/$E$88] | I59=0
+B61=8 | C61=Repairs and Maintenance | G61=0 [=Costing!L9] | H61=#DIV/0! [=+G61/$E$88] | I61=14.9063
+B63=9 | C63=Other Works Overheads | G63=0 [=Costing!N9] | H63=#DIV/0! [=+G63/$E$88] | I63=404.4997
+B65=10 | C65=Sub Total ( 2 to 9) | G65=0 [=SUM(G46:G64)] | H65=#DIV/0! [=SUM(H46:H64)] | I65=6425.0313
+B67=11 | C67=Royalty | G67=0 | H67=#DIV/0! [=+G67/$E$88] | I67=0
+B69=12 | C69=Tech.Assistance / Foreign Knowhow Fee | G69=0 | H69=#DIV/0! [=+G69/$E$88] | I69=0
+B71=13 | C71=Research & Development Charges | G71=0 | H71=#DIV/0! [=+G71/$E$88] | I71=0
+B73=14 | C73=Quality Control Expenses | G73=0 | H73=#DIV/0! [=+G73/$E$88] | I73=0
+B75=15 | C75=Administrative Overheads | G75=0 | H75=#DIV/0! [=+G75/$E$88] | I75=0
+B77=16 | C77=Sub Total ( 1 + 10 to 15) | G77=0 [=SUM(G65:G76)+G43+G44] | H77=#DIV/0! [=SUM(H65:H76)+H43+H44] | I77=31206.8071
+B79=17 | C79=Adjustment for variences | G79=0 | H79=#DIV/0! [=+G79/$E$88] | I79=0
+B81=18 | C81=Add :  Opening Stock Work in Process | G81=0 | H81=#DIV/0! [=+G81/$E$88] | I81=0
+C82=Less : Closing Stock Work in Process | G82=0 | H82=#DIV/0! [=+G82/$E$88] | I82=0
+B84=19 | C84=Less : Credits for recoveries/ Deffectives | E84=0 [=Qty.!Q22] | F84=#DIV/0! [=G84/E84] | G84=0 [=Costing!O9] | H84=#DIV/0! [=+G84/$E$88] | I84=-72.3257
+B86=20 | C86=Packing Cost | G86=0 | H86=#DIV/0! [=+G86/$E$88] | I86=0
+B88=21 | C88=Cost of Production  | D88=MT | E88=0 [=+E24] | F88=#DIV/0! [=+G88/E88] | G88=0 [=SUM(G77:G87)] | H88=#DIV/0! [=SUM(H77:H87)] | I88=31134.4813
+B90=22 | C90=Finished Goods Purchases | D90=MT [=+D88] | G90=0
+B92=23 | C92=Add :  Opening Stock Finished Goods # | D92=MT [=+D90] | E92=0.6 [=Costing!G33] | F92=31506.5891 [=+G92/E92] | G92=18903.9535 [=Costing!H33]
+C93=Less : Closing Stock Finished Goods | D93=MT [=+D92] | E93=0.6 [=Costing!I33] | F93=31506.5891 [=+G93/E93] | G93=18903.9535 [=+(G88+G92)/(E88+E92)*E93] | H93=#DIV/0! [=+H95-H88] | I93=1589.8277
+B95=24 | C95=Total Cost of Sales  | D95=MT [=+D93] | E95=0 [=+E88+E90+E92-E93] | F95=#DIV/0! [=+G95/E95] | G95=0 [=+G88+G90+G92-G93] | H95=#DIV/0! [=+F95] | I95=32724.309
+C97=KOTHI STEEL LIMITED [=D2]
+C99=Statement Showing Cost of Sales, Sales Realisation and Margin for the year :- 2016-17 | H99=PROFORMA - C
+C102=Name of the Product : [=C10] | D102=C.I.Mould [=+D10]
+B104=Sr. | C104=Particulars | D104=Unit | E104=Qty | F104=Rate | G104=Amount | H104=Cost per MT
+B105=No. | H105=This Year | I105=Pre. Year
+B107=1 | C107=Cost of Sales | D107=MT [=+D90] | E107=0 [=+E95] | F107=#DIV/0! [=+F95] | G107=0 [=+G95] | H107=#DIV/0! [=+H95] | I107=32724.309
+B109=2 | C109=Adjustments for Branch Stocks | G109=0 | H109=0 | I109=0
+B111=3 | C111=Bonus | G111=0 | H111=#DIV/0! [=+G111/$E$121] | I111=0
+B113=4 | C113=Admn Overheads | G113=0 [=Costing!M33] | H113=#DIV/0! [=+G113/$E$121] | I113=111.4271
+B115=5 | C115=Financial Overheads | G115=0 [=Costing!O33] | H115=#DIV/0! [=+G115/$E$121] | I115=620.5588
+B117=6 | C117=Selling Overheads | G117=0 [=Costing!N33] | H117=#DIV/0! [=+G117/$E$121] | I117=27.6876
+B119=7 | C119=Distribution Overheads | G119=0 | H119=#DIV/0! [=+G119/$E$121] | I119=0
+B121=8 | C121=Total Cost of Sales | D121=MT [=+D107] | E121=0 [=+E107] | F121=#DIV/0! [=+G121/E121] | G121=0 [=SUM(G107:G120)] | H121=#DIV/0! [=SUM(H107:H120)] | I121=33483.9825
+B123=9 | C123=Sales Realisation | D123=MT [=+D121] | E123=0 [=+E121] | F123=#DIV/0! [=+G123/E123] | G123=0 [=Costing!R33] | H123=#DIV/0! [=+F123] | I123=35000
+B125=10 | C125=Margin ( + / -) | D125=MT [=+D123] | E125=0 [=+E123] | F125=#DIV/0! [=+G125/E125] | G125=0 [=+G123-G121] | H125=#DIV/0! [=+H123-H121] | I125=1516.0175
+E126=0 [=Qty.!F40-E125] | G126=0 [=Costing!S33] | H126=0 [=Costing!V33] | I126=1516.0175
+E127=0 [=Costing!P33-E125] | G127=0 [=G125-G126] | H127=#DIV/0! [=H125-H126]

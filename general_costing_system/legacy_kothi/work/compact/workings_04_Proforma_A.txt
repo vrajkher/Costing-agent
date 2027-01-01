@@ -1,0 +1,6 @@
+===== workings / Proforma-A state=visible
+C2=KOTHI STEEL LIMITED, GODHRA [=+Control!B1] | F2=PROFORMA - A
+B4=Statement showing Cost of Production of internally manufactured materials
+B6=e.g. sponge irons, ferro alloy etc as detailed below used in manufacture
+B8=of the Ingots and Castings products for the year: 2016-17
+C18=N  O  T    A  P  P  L  I  C  A  B  L  E

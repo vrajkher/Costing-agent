@@ -1,0 +1,41 @@
+===== policy / A3 state=visible
+B1=Name Of The Company : KOTHI STEELS LIMITED [=+'A2'!B1:C1]
+B2=For the Year 2017-18 [=+'A2'!B2:C2]
+B3=ANNEXURE TO THE COST AUDIT REPORT
+C4=Part A3  - Page (1)
+B5= Cost Accounting Policy
+B7=1(a) | C7=Identification of cost centres/cost objects and cost drivers.
+C9=The Company has three units / plants engaged in steel manufacturing activities.Two of the plants are taken on lease. For the purpose of cost records, each plant of the company is divided into following Cost Centres for the purpose of ascertaining the cost, cost of sales and margin of its products. | E9=(Godhra Plant, at Godhra, Dist. Panchmahals, Shreejal Plant at Village Awakhal, Dist. Vadodara and Narmada Plant at Village Mamsa,Dist. Bhavnagar)
+C11=Production Cost Centers - Ingot/Casting making or Billet making and TMT Bars making | E11=Shreejal and Narmda plant on lease
+C12=Service Cost Centers - Power | E12=Shreejal from 2015-16 for three years lease
+C13=Overheads - Factory, Administrative, Selling & Distribution, Financial Overheads | E13=Narmda from 2016-17 for three years lease
+C15=The methodology followed is Process costing. Firstly all conversion costs are traced to respective Process Activities and then within each Process, Product group wise cost allocation is done on appropriate basis.
+B17=(b) | C17=Accounting for material cost including packing materials, stores and spares , employee cost, utilities and other relevant cost components.
+C19=The Company purchases the steel scrap and it is converted into billets or casting. The valuation of Raw material is done on FIFO at the landed cost.
+C21=The expenses like salaries and wages, stores & spares, repairs and maintenance are reasonably identified to cost centers. The other expenses are charged/allocated and collected as common factory overheads, administrative overheads, selling and distribution overheads and financial overheads.
+C23=The expenses of the utilities are recovered to the other cost centres on the basis of the estimated consumption of the utilities. 
+C25=The Production Cost Centers expenses are recovered on products on the basis of the production at each centre.
+B27=(c) | C27=Accounting, allocation and absorption of overheads.
+C29=Factory overheads are allocated on the basis of conversion cost of production cost centers after allocation of power - utilities centre expenses. 
+C31=The administration overheads are allocated on the basis of cost of Sales before allocation of these overheads.
+C33=Financial Overheads are charged to products on the basis of cost of sales. Direct Selling and Distribution Overheads are charged to products sold and common selling expenses are charged to sales on the basis of sales realization. 
+C35=Part A (3)  - Page (2)
+B36=(d) | C36=Accounting for Depreciation/Amortization.
+C38=Depreciation provided in the books of accounts are absorbed as part of manufacturing cost, administrative cost or selling and distribution overheads in the costing depending on the nature and use of the asset.
+B40=(e) | C40=Accounting for by-products/joint-products or services, scraps, wastage etc.
+C42=The production value of the scrap, wastage etc. is based on the realisation value. It is credited to the cost of main products to arrive the net cost of manufacture.
+B44=(f) | C44=Basis for Inventory Valuation.
+C46=In financial records the valuation of  finished goods is at cost or market value, whichever is lower. In cost accounts the valuation of finished goods is done at the current year’s average cost. 
+B48=(g) | C48=Methodology for valuation of Inter-Unit/Inter Company and Related Party transactions.
+C50=Inter unit transactions if any, are valued at cost for the purpose of costing of the cost audit. 
+C52=Related Party transactions - As per method indicated in Part - D5.
+B54=(h) | C54=Treatment of abnormal and non-recurring costs including classification of other non-cost items.
+C56=The abnormal and non-recurring costs including classification of other non-cost items are  not included in costing and are directly charged to Costing Profit and Loss and shown in reconciliation statement.
+B58=(i) | C58=Other relevant cost accounting policy adopted by the Company.
+C60=The Company is following historical system of Cost Accounting to determine the Cost of Production and Cost of Sales for its products.
+C62=Cost statements are prepared at the end of the year. The cost statements are in line with the process of manufacture and methodology.
+C64=The various items of Incomes and Expenses and other details of financial records are taken as basis for its inclusion in Cost Accounts.
+B66=2 | C66=Briefly specify the changes, if any, made in the cost accounting policy for the product(s)/service(s) under audit during the current financial year as compared to the previous financial year.
+C68=The Company has not done any major change in the cost accounting policies during the current financial year as compared to the previous financial year.
+B70=3 | C70=Observations of the Cost Auditor regarding adequacy or otherwise of the Budgetary Control System, if any, followed by the company.
+C72=The Company has estimates and controls for the raw materials, production planning, capital expenditure, cash flow requirements etc. These are in the nature of the budgetary controls.

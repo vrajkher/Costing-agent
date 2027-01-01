@@ -1,0 +1,54 @@
+===== workings / Reco state=visible
+C2=KOTHI STEEL LIMITED, GODHRA [=+Control!B1]
+C4=Statement showing Reconciliation of Profit / Loss between 
+C5=Cost and Financial Accounts for the year :- 2016-17
+B7=Sr. | C7=Particulars | D7=Amount | E7=Amount
+B8=No. | D8=(Rs.) | E8=(Rs.)
+B10=1 | C10=Profit / Loss ( + / -) as per Cost Accounts
+C12=- Ingots and Castings | D12=0 [=Costing!S31]
+C13=- Castings | D13=19015.0496 [=Costing!S32]
+C14=- CTD Bars | D14=0 [=Costing!S38]
+C15=- C.I.Mould | D15=0 [=Costing!S33]
+C16=- Billets (Godhra Plant) | D16=15473753.0469 [=Costing!S34]
+C17=- Billets (Awakhal plant) | D17=3114086.4494 [=Costing!S40]
+C18=- Billets (Mamsa Plant) | D18=348671.6333 [=Costing!S42]
+C19=- TMT Bars (Mamsa Plant) | D19=1443091.1812 [=Costing!S44] | E19=20398617.3603 [=SUM(D12:D19)]
+B21=2 | C21=Add : Incomes of Finacial Account
+C22=         not included in Cost Accounts
+C24=- VAT Refund | D24=0 [=-Control!D107]
+C25=- Amt Written back | D25=290508 [=-Control!D108]
+C26=- Other Scrap Sales (P & M) | D26=1994075 [=-Control!D101]
+C27=- Profit on Sale of Vehicles/Assets | D27=0 [=-Control!D109]
+C28=- Misc. Income | D28=0 [=-Control!D111] | E28=2284583 [=SUM(D24:D28)]
+B30=2 | C30=Add / Less : Expenses / Income of Finacial Account
+C31=not included in Cost Accounts
+C33=- Donations & Gifts | D33=-106800 [=-Control!D29]
+C34=- Loss of Sale of Vehicles | D34=-854105 [=-Control!D43]
+C35=- Income Tax Exps. | D35=-22860 [=-Control!D56]
+C36=- Interest on Excise Duty & Income Tax | D36=0 [=-Control!D57]
+C37=- Depreciation on Rolling Mill (Closed Unit) | D37=-401869 [=-Control!D91]
+C38=- Penalty  | D38=0 [=-Control!D50] | E38=-1385634 [=SUM(D33:D38)]
+B40=3 | C40=Stock Valuation Difference
+C42=- As per Costing  | D42=55521517.3603 [=+F78]
+C43=- As per Accounts  | D43=62585077 [=+F54]
+C44=Net Increase / Decrease ( + / -)  | D44=7063559.6397 [=+D43-D42] | E44=7063559.6397 [=+D44]
+B47=4 | C47=Profit / Loss ( + / -) as per Finacial Accounts | E47=28361126 [=SUM(E10:E46)]
+C49=Check | E49=28361126 [=+Control!C114] | F49=-0 [=+E49-E47]
+C51=Stock valuation Difference (Increase/Decrease) (+/-) | E51=2017-18
+B54=A | C54=As per Financial Accounts | F54=62585077 [=-Control!D112]
+B56=B | C56=As per Costing | D56=Opening | E56=Closing
+B58=1 | C58=Ingots  | D58=0 [=Costing!H31] | E58=0 [=Costing!J31] | F58=0 [=+E58-D58]
+B60=2 | C60=Castings | D60=0 [=Costing!H32] | E60=0 [=Costing!J32] | F60=0 [=+E60-D60]
+B62=3 | C62=CTD Bars | D62=323815.7657 [=Costing!H38] | E62=323815.7657 [=Costing!J38] | F62=0 [=+E62-D62]
+B64=4 | C64=C.I.Mould | D64=18903.9535 [=Costing!H33] | E64=18903.9535 [=Costing!J33] | F64=0 [=+E64-D64]
+B66=5 | C66=Runners & Risers - Ingots | D66=0 [=+Qty.!D45] | E66=0 [=+Qty.!D51] | F66=0 [=+E66-D66]
+B68=6 | C68=Runners & Risers - CTD Bars | D68=121380 [=+Qty.!H45] | E68=121380 [=+Qty.!H51] | F68=0 [=+E68-D68]
+B70=7 | C70=Billets (Godhra Plant) | D70=4169246.2392 [=Costing!H34] | E70=11384329.9591 [=Costing!J34] | F70=7215083.7199 [=+E70-D70]
+B72=8 | C72=Billets (Awakhal Plant) | D72=845399.192 [=Costing!H40] | E72=4516974.8888 [=Costing!J40] | F72=3671575.6967 [=+E72-D72]
+B74=9 | C74=Billets (Mamsa Plant) | D74=1771649.0074 [=Costing!H42] | E74=984421.834 [=Costing!J42] | F74=-787227.1734 [=+E74-D74]
+B76=10 | C76=TMT Bars (Mamsa Plant) | D76=4787494.0766 [=Costing!H44] | E76=50209579.1937 [=Costing!J44] | F76=45422085.1171 [=+E76-D76]
+C78=Net Increase/Decresae As per Costing | F78=55521517.3603 [=SUM(F58:F76)]
+B80=C | C80=Net Difference between both the records | F80=-7063559.6397 [=+F78-F54]
+C84=Total of stock valuation | D84=12037888.2344 [=SUM(D57:D76)] | E84=67559405.5947 [=SUM(E57:E76)] | F84=-55521517.3603 [=D84-E84]
+D85=12037888.2344
+D86=0 [=D84-D85]

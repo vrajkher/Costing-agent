@@ -1,0 +1,113 @@
+[
+  {
+    "id": "G-01",
+    "en": "All source files named in the company mapping are present and readable.",
+    "gu": "કંપનીના મેપિંગમાં નામ આપેલી બધી સ્ત્રોત ફાઇલ હાજર છે અને વાંચી શકાય છે.",
+    "company_rule_ids": [
+      "R-IN-01"
+    ]
+  },
+  {
+    "id": "G-02",
+    "en": "Trial balance: total debit equals total credit.",
+    "gu": "ટ્રાયલ બેલેન્સ: કુલ ઉધાર કુલ જમા જેટલી છે.",
+    "company_rule_ids": [
+      "R-IN-02"
+    ]
+  },
+  {
+    "id": "G-03",
+    "en": "Each ledger: the sum of its lines equals its own Grand Total.",
+    "gu": "દરેક ખાતું: તેની લીટીઓનો સરવાળો તેના પોતાના Grand Total જેટલો છે.",
+    "company_rule_prefixes": [
+      "R-IN-03-"
+    ]
+  },
+  {
+    "id": "G-04",
+    "en": "Raw material consumed = opening stock + purchases - raw material sales - closing stock, and plant or product parts add to the company total.",
+    "gu": "વપરાયેલો કાચો માલ = શરૂઆતનો સ્ટોક + ખરીદી - કાચા માલનું વેચાણ - અંતિમ સ્ટોક, અને ભાગોનો સરવાળો કંપનીના કુલ જેટલો છે.",
+    "company_rule_prefixes": [
+      "R-QTY-01-"
+    ],
+    "company_rule_ids": [
+      "R-QTY-02",
+      "R-QTY-03"
+    ]
+  },
+  {
+    "id": "G-05",
+    "en": "For each product: production + opening finished stock - closing finished stock = quantity sold.",
+    "gu": "દરેક ઉત્પાદન માટે: ઉત્પાદન + શરૂઆતનો તૈયાર સ્ટોક - અંતિમ તૈયાર સ્ટોક = વેચાયેલો જથ્થો.",
+    "company_rule_prefixes": [
+      "R-QTY-06-"
+    ]
+  },
+  {
+    "id": "G-06",
+    "en": "Process loss (consumption - production) is not negative.",
+    "gu": "પ્રોસેસ લૉસ (વપરાશ - ઉત્પાદન) ઋણ નથી.",
+    "company_rule_prefixes": [
+      "R-QTY-05-"
+    ]
+  },
+  {
+    "id": "G-07",
+    "en": "Sales ledger quantity and value agree with the quantity sold and net sales in costing.",
+    "gu": "વેચાણ ખાતાનો જથ્થો અને રકમ પડતરના વેચાયેલા જથ્થા અને ચોખ્ખા વેચાણ સાથે મળે છે.",
+    "company_rule_prefixes": [
+      "R-SAL-01-",
+      "R-SAL-03-"
+    ],
+    "company_rule_ids": [
+      "R-SAL-04"
+    ]
+  },
+  {
+    "id": "G-08",
+    "en": "Each expense or income in the costing P&L column agrees with the trial balance.",
+    "gu": "પડતરના P&L ખાનાનો દરેક ખર્ચ કે આવક ટ્રાયલ બેલેન્સ સાથે મળે છે.",
+    "company_rule_prefixes": [
+      "R-TB-"
+    ]
+  },
+  {
+    "id": "G-09",
+    "en": "The rebuilt cost-centre allocation equals the company's own allocation sheet, and the company's own check cells are zero.",
+    "gu": "ફરી કરેલી ખર્ચ કેન્દ્રની વહેંચણી કંપનીના પોતાના વહેંચણી પત્રક સાથે મળે છે, અને કંપનીના પોતાના તપાસનાં ખાનાં શૂન્ય છે.",
+    "company_rule_ids": [
+      "R-ALC-01",
+      "R-ALC-02",
+      "R-PRD-02",
+      "R-PRD-03"
+    ]
+  },
+  {
+    "id": "G-10",
+    "en": "Allocation percentages add to 100%, and an allocated overhead equals its pool.",
+    "gu": "વહેંચણીની ટકાવારીનો સરવાળો 100% છે, અને વહેંચેલો ઉપરી ખર્ચ તેના કુલ જેટલો છે.",
+    "company_rule_ids": [
+      "R-ALC-03",
+      "R-ALC-04",
+      "R-ALC-05",
+      "R-ALC-06"
+    ]
+  },
+  {
+    "id": "G-11",
+    "en": "The rebuilt product costing equals the company's own costing sheet.",
+    "gu": "ફરી ગણેલી ઉત્પાદનની પડતર કંપનીના પોતાના પડતર પત્રક સાથે મળે છે.",
+    "company_rule_ids": [
+      "R-PRD-01"
+    ]
+  },
+  {
+    "id": "G-12",
+    "en": "Cost profit reconciled with financial profit equals the financial profit in the books.",
+    "gu": "નાણાકીય નફા સાથે મેળવેલો પડતરનો નફો ચોપડાના નાણાકીય નફા જેટલો છે.",
+    "company_rule_ids": [
+      "R-REC-01",
+      "R-REC-03"
+    ]
+  }
+]

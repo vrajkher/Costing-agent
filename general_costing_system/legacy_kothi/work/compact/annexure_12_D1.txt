@@ -1,0 +1,18 @@
+===== annexure / D1 state=visible
+A1=PART - D
+A3=Name Of The Company : Kothi Steel Limited [='A4'!A1]
+A4=Registered Office : P.B. No. 17, Village - Chikhodra, Vejalpur Road,Ta. - Godhra, Dist. - Panchmahal - 389001 [='A4'!A2:F2]
+A5=For the Year : 1st April, 2017  to  31st March, 2018 [='A4'!A3]
+H6=Part - D1
+A7=PRODUCT AND SERVICE PROFITABILITY STATEMENT 
+A8=(for audited products/services)
+A10=Sr. | B10=Particulars | C10=2017-18 | F10=2016-17
+C11=Sales (Rs.) | D11=Cost of Sales (Rs.) | E11=Margin (Rs.) | F11=Sales (Rs.) | G11=Cost of Sales (Rs.) | H11=Margin (Rs.)
+A13=1 | B13=M.S.Ingots [=T('A4'!C10)] | C13=0 [='B2 Ingots'!G51] | D13=0 [='B2 Ingots'!G50] | E13=0 [=C13-D13] | F13=0 | G13=0 | H13=0
+A14=2 | B14=Casting [=T('A4'!C11)] | C14=6156951 [='B2 Casting'!G51] | D14=6137935.9504 [='B2 Casting'!G50] | E14=19015.0496 [=C14-D14] | F14=15519783 | G14=13086069.4152 | H14=2433713.5848
+A15=3 | B15=CTD Bars [=T('A4'!C12)] | C15=0 [='B2 CTD Bar'!G51] | D15=0 [='B2 CTD Bar'!G50] | E15=0 [=C15-D15] | F15=0 | G15=0 | H15=0
+A16=4 | B16=C.I.Mould | C16=0 [='B2 C I Mould'!G51] | D16=0 [='B2 C I Mould'!G50] | E16=0 [=C16-D16] | F16=1400520 | G16=1369410.9721 | H16=31109.0279
+A17=5 | B17=Billets | C17=2548398846 [='B2 Billets'!G51] | D17=2529462334.8704 [='B2 Billets'!G50] | E17=18936511.1296 [=C17-D17] | F17=1782834571 | G17=1779218776.0041 | H17=3615794.9959
+A18=6 | B18=TMT Bars | C18=607295857 [='B2 TMT'!G51] | D18=605852765.8188 [='B2 TMT'!G50] | E18=1443091.1812 [=C18-D18] | F18=35572485 | G18=32075977.285 | H18=3496507.715
+B20=Total | C20=3161851654 [=SUM(C13:C19)] | D20=3141453036.6397 [=SUM(D13:D19)] | E20=20398617.3603 [=SUM(E13:E19)] | F20=1835327359 | G20=1825750233.6764 | H20=9577125.3236
+E21=0 [='B2 Ingots'!G52+'B2 Casting'!G52+'B2 CTD Bar'!G52+'B2 C I Mould'!G52+'B2 Billets'!G52+'B2 TMT'!G52-E20]

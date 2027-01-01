@@ -13,3 +13,5 @@ Input-output mapping: input_output_mapping_gu.md / .txt and input_output_mapping
 
 Company source files are in data/company_source/ and are confidential.
 Nothing here is signed, filed or sent. All outputs are drafts for CMA review.
+
+The generalized costing system is in general_costing_system/.

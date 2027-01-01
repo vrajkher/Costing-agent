@@ -1,0 +1,24 @@
+===== workings / List state=visible
+B2=KOTHI STEEL LIMITED, GODHRA [=+Control!B1]
+B4=COST ACCOUNTS FOR THE YEAR  :- 2016-17
+B6=FOR THE PRODUCT : STEEL
+B8=LIST OF CONTENTS
+B10=PROFORMA / | C10=PARTICULARS | D10=PAGE
+B11=STATEMENT | D11=No.
+B13=Proforma - A | C13=Statement Showing Cost of Production of
+C14=Manufactured Materials | D14=1
+B16=Proforma - B & C | C16=Statement Showing Cost of Production,
+C17=Cost of Sales, Sales Realisation and Margin | D17=2 to 7
+B19=Proforma - D | C19=Statement Showing Movement of Finished Goods | D19=8
+B21=Proforma - E | C21=Statement Showing Cost of Sales and Margin | D21=9
+B23=Proforma - F | C23=Statement showing Allocation of Expenses / Incomes | D23=10 & 11
+B25=Proforma - G | C25=Statement showing Allocation of Expenses / Incomes
+C26=For the Product under reference and Other Activity. | D26=12 & 13
+B28=Proforma - H | C28=Statement Showing Reasons for Losses | D28=14
+B30=- | C30=Statement Showing Reconciliation of Profit 
+C31=between Cost and Financial Profit | D31=15
+C33=Total Pages | D33=15
+B35=Signature to the contents : 1 to 15 Pages
+B37=For, KOTHI STEELS LIMITED. | C37=                                For, Kiran J. Mehta & Co.
+B41=( M.D. Firdos A. H. Kothi )  | C41=                                      ( Kiran J. Mehta - 4733 )
+B42=(Managing Director) | C42=                                                           (Cost Accountant)

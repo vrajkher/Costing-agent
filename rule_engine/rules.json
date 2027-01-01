@@ -1,0 +1,800 @@
+[
+ {
+  "id": "R-IN-01",
+  "group": "inputs",
+  "check_en": "All 11 source files are present and readable",
+  "check_gu": "બધી 11 સ્ત્રોત ફાઇલ હાજર છે અને વાંચી શકાય છે",
+  "source": "data/company_source/"
+ },
+ {
+  "id": "R-IN-02",
+  "group": "inputs",
+  "check_en": "Trial balance: total debit = total credit",
+  "check_gu": "ટ્રાયલ બેલેન્સ: કુલ ઉધાર = કુલ જમા",
+  "source": "04_input_trial_balance.xlsx, Trial Balance!C183:D183"
+ },
+ {
+  "id": "R-IN-03-godhra_billet",
+  "group": "inputs",
+  "check_en": "Godhra billet sales ledger: sum of lines equals its Grand Total quantity",
+  "check_gu": "Godhra billet sales ledger: લીટીઓનો સરવાળો Grand Total જથ્થા જેટલો છે",
+  "source": "Billet Godhra grand total row 2612"
+ },
+ {
+  "id": "R-IN-03-casting",
+  "group": "inputs",
+  "check_en": "Casting sales ledger: sum of lines equals its Grand Total quantity",
+  "check_gu": "Casting sales ledger: લીટીઓનો સરવાળો Grand Total જથ્થા જેટલો છે",
+  "source": "Sales of Casting grand total row 24"
+ },
+ {
+  "id": "R-IN-03-awakhal_billet",
+  "group": "inputs",
+  "check_en": "Awakhal billet sales ledger: sum of lines equals its Grand Total quantity",
+  "check_gu": "Awakhal billet sales ledger: લીટીઓનો સરવાળો Grand Total જથ્થા જેટલો છે",
+  "source": "Sales Of Billet grand total row 451"
+ },
+ {
+  "id": "R-IN-03-noname_billet",
+  "group": "inputs",
+  "check_en": "Billet sales ledger, plant not named: sum of lines equals its Grand Total quantity",
+  "check_gu": "Billet sales ledger, plant not named: લીટીઓનો સરવાળો Grand Total જથ્થા જેટલો છે",
+  "source": "Sales Of Billet grand total row 129"
+ },
+ {
+  "id": "R-IN-03-combined_billet",
+  "group": "inputs",
+  "check_en": "Combined billet sales ledger: sum of lines equals its Grand Total quantity",
+  "check_gu": "Combined billet sales ledger: લીટીઓનો સરવાળો Grand Total જથ્થા જેટલો છે",
+  "source": "Sales Of Billet grand total row 3168"
+ },
+ {
+  "id": "R-IN-03-tmt",
+  "group": "inputs",
+  "check_en": "TMT sales ledger: sum of lines equals its Grand Total quantity",
+  "check_gu": "TMT sales ledger: લીટીઓનો સરવાળો Grand Total જથ્થા જેટલો છે",
+  "source": "Sales of TMT grand total row 1257"
+ },
+ {
+  "id": "R-IN-04",
+  "group": "inputs",
+  "check_en": "Godhra billet ledger supplied twice (files 06 and 07) is identical, so it is counted once",
+  "check_gu": "ગોધરાનું બિલેટ વેચાણ ખાતું બે વાર (ફાઇલ 06 અને 07) આપ્યું છે; બંને સરખાં છે, તેથી એક જ વાર ગણ્યું છે",
+  "source": "06_input_godhra_billet_and_casting_sales.xlsx / 07_input_godhra_billet_sales.xlsx"
+ },
+ {
+  "id": "R-IN-05",
+  "group": "inputs",
+  "check_en": "Combined billet ledger = Godhra + Awakhal + unnamed ledger, with the inter-unit sale to Kothi Steel Ltd (Mamsa) counted once",
+  "check_gu": "ભેગું બિલેટ ખાતું = ગોધરા + અવાખલ + નામ વગરનું ખાતું; Kothi Steel Ltd (Mamsa)ને થયેલું આંતર-એકમ વેચાણ એક જ વાર ગણાય છે",
+  "source": "10_input_combined..., 08_input_awakhal... row 78-79, 09_input_billet_sales_plant_not_named... row 45-46"
+ },
+ {
+  "id": "R-IN-06",
+  "group": "inputs",
+  "check_en": "Plant of the billet sales ledger with quantity 2,808.74 MT is not named in the file",
+  "check_gu": "2,808.74 MT જથ્થાવાળા બિલેટ વેચાણ ખાતાનો પ્લાન્ટ ફાઇલમાં લખેલો નથી",
+  "source": "09_input_billet_sales_plant_not_named.xlsx, sheet title 'Sales Of Billet'"
+ },
+ {
+  "id": "R-QTY-01-opening",
+  "group": "quantity",
+  "check_en": "RM opening: plant quantities add to company total (Qty. check zero)",
+  "check_gu": "કાચો માલ opening: પ્લાન્ટના જથ્થાનો સરવાળો કંપનીના કુલ જેટલો (Qty. check zero)",
+  "source": "01_costing_workings.xlsx, Qty.!L column"
+ },
+ {
+  "id": "R-QTY-01-purchases",
+  "group": "quantity",
+  "check_en": "RM purchases: plant quantities add to company total (Qty. check zero)",
+  "check_gu": "કાચો માલ purchases: પ્લાન્ટના જથ્થાનો સરવાળો કંપનીના કુલ જેટલો (Qty. check zero)",
+  "source": "01_costing_workings.xlsx, Qty.!L column"
+ },
+ {
+  "id": "R-QTY-01-closing",
+  "group": "quantity",
+  "check_en": "RM closing: plant quantities add to company total (Qty. check zero)",
+  "check_gu": "કાચો માલ closing: પ્લાન્ટના જથ્થાનો સરવાળો કંપનીના કુલ જેટલો (Qty. check zero)",
+  "source": "01_costing_workings.xlsx, Qty.!L column"
+ },
+ {
+  "id": "R-QTY-01-sales",
+  "group": "quantity",
+  "check_en": "RM sales: plant quantities add to company total",
+  "check_gu": "કાચા માલનું વેચાણ: પ્લાન્ટના જથ્થાનો સરવાળો કુલ જેટલો",
+  "source": "Qty.!L14"
+ },
+ {
+  "id": "R-QTY-02",
+  "group": "quantity",
+  "check_en": "RM consumed total = company RM consumed (110,829.175 MT)",
+  "check_gu": "કુલ વપરાયેલો કાચો માલ = કંપનીનો કુલ વપરાશ (110,829.175 MT)",
+  "source": "Qty.!K18, W24"
+ },
+ {
+  "id": "R-QTY-03",
+  "group": "quantity",
+  "check_en": "RM consumed split to products adds back to total RM consumed",
+  "check_gu": "ઉત્પાદન પ્રમાણે વહેંચેલો કાચા માલનો વપરાશ ફરી કુલ જેટલો થાય છે",
+  "source": "Qty.!O25, U25"
+ },
+ {
+  "id": "R-QTY-04",
+  "group": "quantity",
+  "check_en": "Total production = 105,725 MT (also tax audit report figure)",
+  "check_gu": "કુલ ઉત્પાદન = 105,725 MT (ટૅક્સ ઑડિટ રિપોર્ટમાં પણ આ જ)",
+  "source": "Costing!E47, E49"
+ },
+ {
+  "id": "R-QTY-05-godhra",
+  "group": "quantity",
+  "check_en": "Burning loss godhra is positive (consumption > production)",
+  "check_gu": "godhraનું બર્નિંગ લૉસ ધન છે (વપરાશ > ઉત્પાદન)",
+  "source": "Qty.!C28:I28"
+ },
+ {
+  "id": "R-QTY-05-awakhal",
+  "group": "quantity",
+  "check_en": "Burning loss awakhal is positive (consumption > production)",
+  "check_gu": "awakhalનું બર્નિંગ લૉસ ધન છે (વપરાશ > ઉત્પાદન)",
+  "source": "Qty.!C28:I28"
+ },
+ {
+  "id": "R-QTY-05-mamsa",
+  "group": "quantity",
+  "check_en": "Burning loss mamsa is positive (consumption > production)",
+  "check_gu": "mamsaનું બર્નિંગ લૉસ ધન છે (વપરાશ > ઉત્પાદન)",
+  "source": "Qty.!C28:I28"
+ },
+ {
+  "id": "R-QTY-06-ingots",
+  "group": "quantity",
+  "check_en": "M.S. Ingots (Godhra): production + opening - closing = sold",
+  "check_gu": "M.S. Ingots (Godhra): ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાણ",
+  "source": "Costing row 31"
+ },
+ {
+  "id": "R-QTY-06-casting",
+  "group": "quantity",
+  "check_en": "Casting (Godhra): production + opening - closing = sold",
+  "check_gu": "Casting (Godhra): ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાણ",
+  "source": "Costing row 32"
+ },
+ {
+  "id": "R-QTY-06-cimould",
+  "group": "quantity",
+  "check_en": "C.I. Mould (Godhra): production + opening - closing = sold",
+  "check_gu": "C.I. Mould (Godhra): ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાણ",
+  "source": "Costing row 33"
+ },
+ {
+  "id": "R-QTY-06-billets_g",
+  "group": "quantity",
+  "check_en": "Billets (Godhra): production + opening - closing = sold",
+  "check_gu": "Billets (Godhra): ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાણ",
+  "source": "Costing row 34"
+ },
+ {
+  "id": "R-QTY-06-ctd",
+  "group": "quantity",
+  "check_en": "CTD Bars (Godhra): production + opening - closing = sold",
+  "check_gu": "CTD Bars (Godhra): ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાણ",
+  "source": "Costing row 38"
+ },
+ {
+  "id": "R-QTY-06-billets_a",
+  "group": "quantity",
+  "check_en": "Billets (Awakhal): production + opening - closing = sold",
+  "check_gu": "Billets (Awakhal): ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાણ",
+  "source": "Costing row 40"
+ },
+ {
+  "id": "R-QTY-06-billets_m",
+  "group": "quantity",
+  "check_en": "Billets (Mamsa): production + opening - closing = sold",
+  "check_gu": "Billets (Mamsa): ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાણ",
+  "source": "Costing row 42"
+ },
+ {
+  "id": "R-QTY-06-tmt",
+  "group": "quantity",
+  "check_en": "TMT Bars (Mamsa): production + opening - closing = sold",
+  "check_gu": "TMT Bars (Mamsa): ઉત્પાદન + શરૂઆતનો સ્ટોક - અંતિમ સ્ટોક = વેચાણ",
+  "source": "Costing row 44"
+ },
+ {
+  "id": "R-QTY-07",
+  "group": "quantity",
+  "check_en": "Opening finished stock: costing 467.7 MT vs tax audit report 468 MT",
+  "check_gu": "તૈયાર માલનો શરૂઆતનો સ્ટોક: પડતરમાં 467.7 MT, ટૅક્સ ઑડિટ રિપોર્ટમાં 468 MT",
+  "source": "Costing!G46 vs G49; annexure B1!I55:I57"
+ },
+ {
+  "id": "R-QTY-08",
+  "group": "quantity",
+  "check_en": "Issued for sales: costing 104,299.7 MT vs tax audit report 104,300 MT",
+  "check_gu": "વેચાણ માટે કાઢેલો જથ્થો: પડતરમાં 104,299.7 MT, ટૅક્સ ઑડિટ રિપોર્ટમાં 104,300 MT",
+  "source": "Costing!K46 vs K49; annexure B1!I55:I57"
+ },
+ {
+  "id": "R-QTY-09",
+  "group": "quantity",
+  "check_en": "Closing finished stock: costing vs tax audit report",
+  "check_gu": "તૈયાર માલનો અંતિમ સ્ટોક: પડતર અને ટૅક્સ ઑડિટ રિપોર્ટ",
+  "source": "Costing!I46 vs I49"
+ },
+ {
+  "id": "R-QTY-10",
+  "group": "quantity",
+  "check_en": "Annexure B1 billet production = Godhra + Awakhal + Mamsa billet production",
+  "check_gu": "જોડાણ B1નું બિલેટ ઉત્પાદન = ગોધરા + અવાખલ + મમસાનું બિલેટ ઉત્પાદન",
+  "source": "02_cost_audit_annexure.xlsx, B1!G23"
+ },
+ {
+  "id": "R-QTY-11-Godhra",
+  "group": "quantity",
+  "check_en": "Godhra production 71,542.182 MT against installed capacity 80,000 MT = 89.43%",
+  "check_gu": "Godhraનું ઉત્પાદન 71,542.182 MT, સ્થાપિત ક્ષમતા 80,000 MT = 89.43%",
+  "source": "Annexure B1 note 1 and B1!N54:P57"
+ },
+ {
+  "id": "R-QTY-11-Awakhal",
+  "group": "quantity",
+  "check_en": "Awakhal production 11,666.813 MT against installed capacity 12,000 MT = 97.22%",
+  "check_gu": "Awakhalનું ઉત્પાદન 11,666.813 MT, સ્થાપિત ક્ષમતા 12,000 MT = 97.22%",
+  "source": "Annexure B1 note 1 and B1!N54:P57"
+ },
+ {
+  "id": "R-QTY-11-Mamsa",
+  "group": "quantity",
+  "check_en": "Mamsa production 22,516.005 MT against installed capacity 25,200 MT = 89.35%",
+  "check_gu": "Mamsaનું ઉત્પાદન 22,516.005 MT, સ્થાપિત ક્ષમતા 25,200 MT = 89.35%",
+  "source": "Annexure B1 note 1 and B1!N54:P57"
+ },
+ {
+  "id": "R-QTY-12",
+  "group": "quantity",
+  "check_en": "Godhra installed capacity: workings Proforma B says 66,000 MT, annexure B1 note 1 says 80,000 MT for 2017-18",
+  "check_gu": "ગોધરાની સ્થાપિત ક્ષમતા: કાર્યપત્રકના Proforma Bમાં 66,000 MT, જોડાણ B1ની નોંધ 1માં 2017-18 માટે 80,000 MT",
+  "source": "Workings Billets-G!E19 vs annexure B1!A51"
+ },
+ {
+  "id": "R-SAL-01-casting",
+  "group": "sales",
+  "check_en": "Casting: sales ledger quantity vs costing sold quantity",
+  "check_gu": "Casting: વેચાણ ખાતાનો જથ્થો અને પડતરમાં વેચાયેલો જથ્થો",
+  "source": "Casting sales ledger"
+ },
+ {
+  "id": "R-SAL-01-billets_g",
+  "group": "sales",
+  "check_en": "Billets Godhra: sales ledger quantity vs costing sold quantity",
+  "check_gu": "Billets Godhra: વેચાણ ખાતાનો જથ્થો અને પડતરમાં વેચાયેલો જથ્થો",
+  "source": "Godhra billet sales ledger"
+ },
+ {
+  "id": "R-SAL-01-billets_a",
+  "group": "sales",
+  "check_en": "Billets Awakhal: sales ledger quantity vs costing sold quantity",
+  "check_gu": "Billets Awakhal: વેચાણ ખાતાનો જથ્થો અને પડતરમાં વેચાયેલો જથ્થો",
+  "source": "Awakhal billet sales ledger"
+ },
+ {
+  "id": "R-SAL-01-billets_m",
+  "group": "sales",
+  "check_en": "Billets Mamsa: sales ledger quantity vs costing sold quantity",
+  "check_gu": "Billets Mamsa: વેચાણ ખાતાનો જથ્થો અને પડતરમાં વેચાયેલો જથ્થો",
+  "source": "No ledger named Mamsa"
+ },
+ {
+  "id": "R-SAL-01-tmt",
+  "group": "sales",
+  "check_en": "TMT Bars: sales ledger quantity vs costing sold quantity",
+  "check_gu": "TMT Bars: વેચાણ ખાતાનો જથ્થો અને પડતરમાં વેચાયેલો જથ્થો",
+  "source": "TMT sales ledger"
+ },
+ {
+  "id": "R-SAL-02-godhra",
+  "group": "sales",
+  "check_en": "Godhra billets: summary quantity 71,278.965 - 61.64 = costing sold 71,217.325",
+  "check_gu": "ગોધરા બિલેટ: સારાંશનો જથ્થો 71,278.965 - 61.64 = પડતરમાં વેચાણ 71,217.325",
+  "source": "Qty.!H41 formula '=71278.965-61.64-H40'; Qty.!H38 closing '=-264.247-61.64'"
+ },
+ {
+  "id": "R-SAL-03-casting",
+  "group": "sales",
+  "check_en": "Casting ledger net sales = costing net sales realisation",
+  "check_gu": "કાસ્ટિંગ ખાતાનું ચોખ્ખું વેચાણ = પડતરનું ચોખ્ખું વેચાણ",
+  "source": "Casting ledger; Costing!R32"
+ },
+ {
+  "id": "R-SAL-03-awakhal",
+  "group": "sales",
+  "check_en": "Awakhal ledger value = costing net sales realisation",
+  "check_gu": "અવાખલ ખાતાની રકમ = પડતરનું ચોખ્ખું વેચાણ",
+  "source": "Awakhal ledger Grand Total Value; Costing!R40"
+ },
+ {
+  "id": "R-SAL-03-combined",
+  "group": "sales",
+  "check_en": "Combined billet ledger net sales (after debit 10,35,096) = all billets net sales in costing",
+  "check_gu": "ભેગા બિલેટ ખાતાનું ચોખ્ખું વેચાણ (10,35,096 ઉધાર પછી) = પડતરમાં બધા બિલેટનું ચોખ્ખું વેચાણ",
+  "source": "Combined ledger Grand Total 'Sales Of Billet' column; TB 'Sales Of Billet'; Proforma-E!J19"
+ },
+ {
+  "id": "R-SAL-03-tmt",
+  "group": "sales",
+  "check_en": "TMT ledger value + TMT IGST sales (TB) = costing TMT net sales",
+  "check_gu": "TMT ખાતાની રકમ + TMT IGST વેચાણ (ટ્રાયલ બેલેન્સ) = પડતરનું TMT ચોખ્ખું વેચાણ",
+  "source": "TMT ledger; TB 'Sales of TMT IGST'; Costing!R44"
+ },
+ {
+  "id": "R-SAL-04",
+  "group": "sales",
+  "check_en": "Trial balance total sales = summary grand total net sales",
+  "check_gu": "ટ્રાયલ બેલેન્સનું કુલ વેચાણ = સારાંશનું કુલ ચોખ્ખું વેચાણ",
+  "source": "TB 'Sales Accounts' closing; summary G17"
+ },
+ {
+  "id": "R-SAL-05",
+  "group": "sales",
+  "check_en": "Godhra billet ledger value vs costing Godhra billet net sales",
+  "check_gu": "ગોધરા બિલેટ ખાતાની રકમ અને પડતરનું ગોધરા બિલેટ ચોખ્ખું વેચાણ",
+  "source": "Godhra ledger Grand Total; Costing!R34"
+ },
+ {
+  "id": "R-TB-17",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Salaries & Wages' = trial balance (Salary, Wages)",
+  "check_gu": "Controlના P&L ખાનામાં 'Salaries & Wages' = ટ્રાયલ બેલેન્સ (Salary, Wages)",
+  "source": "Control!C17; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-18",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Director Salary' = trial balance (Directors Salary)",
+  "check_gu": "Controlના P&L ખાનામાં 'Director Salary' = ટ્રાયલ બેલેન્સ (Directors Salary)",
+  "source": "Control!C18; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-19",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'PF and Leave Encashments' = trial balance (Employers Contribution to PF, Leave Encashment, Employers Contribution to ESIC)",
+  "check_gu": "Controlના P&L ખાનામાં 'PF and Leave Encashments' = ટ્રાયલ બેલેન્સ (Employers Contribution to PF, Leave Encashment, Employers Contribution to ESIC)",
+  "source": "Control!C19; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-20",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Staff and Labour Welfare' = trial balance (Staff Welfare)",
+  "check_gu": "Controlના P&L ખાનામાં 'Staff and Labour Welfare' = ટ્રાયલ બેલેન્સ (Staff Welfare)",
+  "source": "Control!C20; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-21",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Bonus' = trial balance (BONUS)",
+  "check_gu": "Controlના P&L ખાનામાં 'Bonus' = ટ્રાયલ બેલેન્સ (BONUS)",
+  "source": "Control!C21; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-22",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Gratuity' = trial balance (Gratuity)",
+  "check_gu": "Controlના P&L ખાનામાં 'Gratuity' = ટ્રાયલ બેલેન્સ (Gratuity)",
+  "source": "Control!C22; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-26",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Power' = trial balance (Power Charges)",
+  "check_gu": "Controlના P&L ખાનામાં 'Power' = ટ્રાયલ બેલેન્સ (Power Charges)",
+  "source": "Control!C26; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-27",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Fuel - Diesel' = trial balance (Diesel Expenses)",
+  "check_gu": "Controlના P&L ખાનામાં 'Fuel - Diesel' = ટ્રાયલ બેલેન્સ (Diesel Expenses)",
+  "source": "Control!C27; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-28",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Labour Charges' = trial balance (Labour Charges)",
+  "check_gu": "Controlના P&L ખાનામાં 'Labour Charges' = ટ્રાયલ બેલેન્સ (Labour Charges)",
+  "source": "Control!C28; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-29",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Donations & Gifts' = trial balance (Gift & Donation)",
+  "check_gu": "Controlના P&L ખાનામાં 'Donations & Gifts' = ટ્રાયલ બેલેન્સ (Gift & Donation)",
+  "source": "Control!C29; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-30",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Rates & Taxes' = trial balance (Rates & Taxes)",
+  "check_gu": "Controlના P&L ખાનામાં 'Rates & Taxes' = ટ્રાયલ બેલેન્સ (Rates & Taxes)",
+  "source": "Control!C30; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-31",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Legal & Professional Charges' = trial balance (Legal & Professional Charges, Professional Fees)",
+  "check_gu": "Controlના P&L ખાનામાં 'Legal & Professional Charges' = ટ્રાયલ બેલેન્સ (Legal & Professional Charges, Professional Fees)",
+  "source": "Control!C31; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-33",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Repairs & Maintenance - Plant' = trial balance (Repairs To Others, Repairs to P&M)",
+  "check_gu": "Controlના P&L ખાનામાં 'Repairs & Maintenance - Plant' = ટ્રાયલ બેલેન્સ (Repairs To Others, Repairs to P&M)",
+  "source": "Control!C33; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-35",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Compensation Cess' = trial balance (Compensation Cess (Exp))",
+  "check_gu": "Controlના P&L ખાનામાં 'Compensation Cess' = ટ્રાયલ બેલેન્સ (Compensation Cess (Exp))",
+  "source": "Control!C35; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-36",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Water Exps.' = trial balance (Water Exp)",
+  "check_gu": "Controlના P&L ખાનામાં 'Water Exps.' = ટ્રાયલ બેલેન્સ (Water Exp)",
+  "source": "Control!C36; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-37",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Rent of portacryo tank' = trial balance (Rent of Portacryo Tank (Gas))",
+  "check_gu": "Controlના P&L ખાનામાં 'Rent of portacryo tank' = ટ્રાયલ બેલેન્સ (Rent of Portacryo Tank (Gas))",
+  "source": "Control!C37; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-41",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Insurance Charges' = trial balance (Insurance Charges)",
+  "check_gu": "Controlના P&L ખાનામાં 'Insurance Charges' = ટ્રાયલ બેલેન્સ (Insurance Charges)",
+  "source": "Control!C41; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-42",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Freight & Octroi on Sales' = trial balance (Freight Outward to Sales)",
+  "check_gu": "Controlના P&L ખાનામાં 'Freight & Octroi on Sales' = ટ્રાયલ બેલેન્સ (Freight Outward to Sales)",
+  "source": "Control!C42; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-44",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Bank Charges & Commission' = trial balance (Bank Charges)",
+  "check_gu": "Controlના P&L ખાનામાં 'Bank Charges & Commission' = ટ્રાયલ બેલેન્સ (Bank Charges)",
+  "source": "Control!C44; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-49",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Professional Tax' = trial balance (Professional Tax)",
+  "check_gu": "Controlના P&L ખાનામાં 'Professional Tax' = ટ્રાયલ બેલેન્સ (Professional Tax)",
+  "source": "Control!C49; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-50",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Penalty' = trial balance (VAT Penalty)",
+  "check_gu": "Controlના P&L ખાનામાં 'Penalty' = ટ્રાયલ બેલેન્સ (VAT Penalty)",
+  "source": "Control!C50; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-51",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Swachh Bharat Cess & KKC' = trial balance (Swachh Bharat Cess Tax 0.5%, Krishi Kalyan Cess Tax 0.5%)",
+  "check_gu": "Controlના P&L ખાનામાં 'Swachh Bharat Cess & KKC' = ટ્રાયલ બેલેન્સ (Swachh Bharat Cess Tax 0.5%, Krishi Kalyan Cess Tax 0.5%)",
+  "source": "Control!C51; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-55",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Advt. Exps.' = trial balance (Advertisement Exps.)",
+  "check_gu": "Controlના P&L ખાનામાં 'Advt. Exps.' = ટ્રાયલ બેલેન્સ (Advertisement Exps.)",
+  "source": "Control!C55; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-56",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Income Tax exps.' = trial balance (Incometax)",
+  "check_gu": "Controlના P&L ખાનામાં 'Income Tax exps.' = ટ્રાયલ બેલેન્સ (Incometax)",
+  "source": "Control!C56; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-58",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Security Expenses' = trial balance (Security Expense)",
+  "check_gu": "Controlના P&L ખાનામાં 'Security Expenses' = ટ્રાયલ બેલેન્સ (Security Expense)",
+  "source": "Control!C58; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-59",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Interest' = trial balance (Interest  to Bank, Interest To Bank (LC), Interest on Term Loan, Interest on Vehicle Loan, Interest on Loan (Deposit), Interest on Income Tax, Interest on Servicetax, Interest on EPF)",
+  "check_gu": "Controlના P&L ખાનામાં 'Interest' = ટ્રાયલ બેલેન્સ (Interest  to Bank, Interest To Bank (LC), Interest on Term Loan, Interest on Vehicle Loan, Interest on Loan (Deposit), Interest on Income Tax, Interest on Servicetax, Interest on EPF)",
+  "source": "Control!C59; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-60",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Rent - Shreejal Plant' = trial balance (Rent of Shreejal Plant)",
+  "check_gu": "Controlના P&L ખાનામાં 'Rent - Shreejal Plant' = ટ્રાયલ બેલેન્સ (Rent of Shreejal Plant)",
+  "source": "Control!C60; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-61",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Rent - Narmada Plant' = trial balance (Rent of Narmada Plant, Rent of Jamuna Plant)",
+  "check_gu": "Controlના P&L ખાનામાં 'Rent - Narmada Plant' = ટ્રાયલ બેલેન્સ (Rent of Narmada Plant, Rent of Jamuna Plant)",
+  "source": "Control!C61; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-65",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Shortage Of Finished Goods' = trial balance (Shortage of Finish Goods)",
+  "check_gu": "Controlના P&L ખાનામાં 'Shortage Of Finished Goods' = ટ્રાયલ બેલેન્સ (Shortage of Finish Goods)",
+  "source": "Control!C65; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-40",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Telephone, Postage, Communication' = trial balance (Telephone Exps., Postage & Telegramme)",
+  "check_gu": "Controlના P&L ખાનામાં 'Telephone, Postage, Communication' = ટ્રાયલ બેલેન્સ (Telephone Exps., Postage & Telegramme)",
+  "source": "Control!C40; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-106",
+  "group": "trial_balance",
+  "check_en": "Control P&L column 'Interest Receipt' = trial balance (Interest Receipt A/C.)",
+  "check_gu": "Controlના P&L ખાનામાં 'Interest Receipt' = ટ્રાયલ બેલેન્સ (Interest Receipt A/C.)",
+  "source": "Control!C106; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-13",
+  "group": "trial_balance",
+  "check_en": "Control raw material total vs TB raw material purchases + inward freight",
+  "check_gu": "Controlનો કાચા માલનો કુલ ખર્ચ અને ટ્રાયલ બેલેન્સની કાચા માલની ખરીદી + અંદરનું ભાડું",
+  "source": "Control!C13; TB purchase accounts"
+ },
+ {
+  "id": "R-TB-96",
+  "group": "trial_balance",
+  "check_en": "Control 'Sales Castings' less excise duty = trial balance (Sales of Casting)",
+  "check_gu": "Controlનું 'Sales Castings' ઓછું એક્સાઇઝ = ટ્રાયલ બેલેન્સ (Sales of Casting)",
+  "source": "Control!C96 + C70; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-99",
+  "group": "trial_balance",
+  "check_en": "Control 'Sales Billets' less excise duty = trial balance (Sales Of Billet)",
+  "check_gu": "Controlનું 'Sales Billets' ઓછું એક્સાઇઝ = ટ્રાયલ બેલેન્સ (Sales Of Billet)",
+  "source": "Control!C99 + C74; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-100",
+  "group": "trial_balance",
+  "check_en": "Control 'Sales TMT Bars' less excise duty = trial balance (Sales of TMT, Sales of TMT IGST)",
+  "check_gu": "Controlનું 'Sales TMT Bars' ઓછું એક્સાઇઝ = ટ્રાયલ બેલેન્સ (Sales of TMT, Sales of TMT IGST)",
+  "source": "Control!C100 + C75; 04_input_trial_balance.xlsx"
+ },
+ {
+  "id": "R-TB-49b",
+  "group": "trial_balance",
+  "check_en": "Professional tax: Control = trial balance debit side (closing is after a credit of 2,400)",
+  "check_gu": "પ્રોફેશનલ ટૅક્સ: Control = ટ્રાયલ બેલેન્સની ઉધાર બાજુ (જમા 2,400 પછી બાકી અલગ છે)",
+  "source": "Control!C49; TB 'Professional Tax' debit"
+ },
+ {
+  "id": "R-TB-50b",
+  "group": "trial_balance",
+  "check_en": "Penalty in Control = TB VAT Penalty + TB GST Fees",
+  "check_gu": "Controlનો દંડ = ટ્રાયલ બેલેન્સનો VAT દંડ + GST ફી",
+  "source": "Control!C50; TB 'VAT Penalty', 'GST Fees'"
+ },
+ {
+  "id": "R-TB-102",
+  "group": "trial_balance",
+  "check_en": "Control RM sales + other scrap sales (P&M) = TB raw material sales accounts",
+  "check_gu": "Controlનું કાચા માલનું વેચાણ + અન્ય સ્ક્રેપ વેચાણ (P&M) = ટ્રાયલ બેલેન્સનાં કાચા માલ વેચાણ ખાતાં",
+  "source": "Control!C101, C102; TB 'Sales Of Raw Material', 'Sales of Raw Material (NE)'"
+ },
+ {
+  "id": "R-TB-25",
+  "group": "trial_balance",
+  "check_en": "Control stores & spares vs TB stores purchases + stores freight/duty",
+  "check_gu": "Controlનો સ્ટોર્સ અને સ્પેર્સ ખર્ચ અને ટ્રાયલ બેલેન્સની સ્ટોર્સ ખરીદી + ભાડું/ડ્યુટી",
+  "source": "Control!C25; TB stores accounts"
+ },
+ {
+  "id": "R-TB-79",
+  "group": "trial_balance",
+  "check_en": "Depreciation in Control cannot be traced to the trial balance",
+  "check_gu": "Controlનો ઘસારો ટ્રાયલ બેલેન્સમાં અલગ ખાતા તરીકે મળતો નથી",
+  "source": "Control!C80:C91; TB has only 'Depreciation Reserve A/C' opening balance"
+ },
+ {
+  "id": "R-ALC-01",
+  "group": "allocation",
+  "check_en": "Rebuilt cost-centre allocation equals the company's Control sheet (every row and column, and totals)",
+  "check_gu": "ફરી કરેલી ખર્ચ કેન્દ્રની વહેંચણી કંપનીના Control પત્રક જેટલી છે (દરેક લીટી, ખાનું અને કુલ)",
+  "source": "Control rows 13-130, columns C-O"
+ },
+ {
+  "id": "R-ALC-02",
+  "group": "allocation",
+  "check_en": "Every Control 'Check to Be Zero' cell is zero",
+  "check_gu": "Controlનાં બધાં 'Check to Be Zero' ખાનાં શૂન્ય છે",
+  "source": "Control!P column"
+ },
+ {
+  "id": "R-ALC-03",
+  "group": "allocation",
+  "check_en": "Stores consumption % adds to 100%",
+  "check_gu": "સ્ટોર્સ વપરાશની ટકાવારીનો સરવાળો 100%",
+  "source": "Control!F11 = SUM(G11:N11); H11 = 81.8775-7"
+ },
+ {
+  "id": "R-ALC-04",
+  "group": "allocation",
+  "check_en": "Power allocation % adds to 100%",
+  "check_gu": "પાવર વહેંચણીની ટકાવારીનો સરવાળો 100%",
+  "source": "Control!F121"
+ },
+ {
+  "id": "R-ALC-05",
+  "group": "allocation",
+  "check_en": "Power allocated = power cost centre total",
+  "check_gu": "વહેંચેલો પાવર = પાવર ખર્ચ કેન્દ્રનો કુલ ખર્ચ",
+  "source": "Control!F123"
+ },
+ {
+  "id": "R-ALC-06",
+  "group": "allocation",
+  "check_en": "Factory overheads allocated = factory overhead pool after power allocation",
+  "check_gu": "વહેંચેલો કારખાનાનો ઉપરી ખર્ચ = પાવર વહેંચણી પછીનો કારખાનાના ઉપરી ખર્ચનો કુલ",
+  "source": "Control!F128"
+ },
+ {
+  "id": "R-ALC-07",
+  "group": "allocation",
+  "check_en": "Policy: factory overheads allocated on conversion cost. Workings formula for Godhra products also includes raw material cost",
+  "check_gu": "નીતિ: કારખાનાનો ઉપરી ખર્ચ રૂપાંતર ખર્ચ પ્રમાણે વહેંચાય છે. ગોધરાનાં ઉત્પાદનો માટે કાર્યપત્રકનું સૂત્ર કાચા માલનો ખર્ચ પણ ગણે છે",
+  "source": "Policy A3 (c) C29; Costing!N8 formula =(F8+H8+I8+J8+K8+L8+M8)/($F$13+$H$13+$I$13+$J$13+$K$13+$L$13+$M$13)*$N$13"
+ },
+ {
+  "id": "R-ALC-08",
+  "group": "allocation",
+  "check_en": "RM cost weightage: label says 'based on quality of RM input' but also 'actually dependent/based on sales realisation rate'",
+  "check_gu": "કાચા માલના ખર્ચનું વજન: લેબલમાં 'કાચા માલની ગુણવત્તા પર આધારિત' લખ્યું છે, પણ 'ખરેખર વેચાણના ભાવ પર આધારિત' પણ લખ્યું છે",
+  "source": "Qty.!B65"
+ },
+ {
+  "id": "R-ALC-09",
+  "group": "allocation",
+  "check_en": "Closing finished stock valued at current year average cost plus extra amounts written into the formulas",
+  "check_gu": "તૈયાર માલનો અંતિમ સ્ટોક ચાલુ વર્ષની સરેરાશ પડતર ઉપરાંત સૂત્રમાં ઉમેરેલી વધારાની રકમે ગણ્યો છે",
+  "source": "Costing!J34, J40, J42, J44; policy A3 (f) C46"
+ },
+ {
+  "id": "R-PRD-01",
+  "group": "product_costing",
+  "check_en": "Rebuilt product costing equals the company's Costing sheet (all products, all cost elements)",
+  "check_gu": "ફરી કરેલી ઉત્પાદન પડતર કંપનીના Costing પત્રક જેટલી છે (બધાં ઉત્પાદન, બધા ખર્ચ)",
+  "source": "Costing rows 7-21 and 31-44"
+ },
+ {
+  "id": "R-PRD-02",
+  "group": "product_costing",
+  "check_en": "Costing row 25 'Check to be Zero' (product totals vs Control & Qty) all zero",
+  "check_gu": "Costingની લીટી 25 'Check to be Zero' (ઉત્પાદનનો કુલ અને Control તથા Qty) બધાં શૂન્ય",
+  "source": "Costing!E25:P25"
+ },
+ {
+  "id": "R-PRD-03",
+  "group": "product_costing",
+  "check_en": "Costing row 48 'Check to be Zero' all zero",
+  "check_gu": "Costingની લીટી 48 'Check to be Zero' બધાં શૂન્ય",
+  "source": "Costing!E48:R48"
+ },
+ {
+  "id": "R-PRD-04",
+  "group": "product_costing",
+  "check_en": "Annexure D1 total margin = rebuilt cost profit",
+  "check_gu": "જોડાણ D1નો કુલ નફો = ફરી ગણેલો પડતર નફો",
+  "source": "Annexure D1!E20"
+ },
+ {
+  "id": "R-PRD-05",
+  "group": "product_costing",
+  "check_en": "Annexure D1 billets margin = Godhra + Awakhal + Mamsa billet margins",
+  "check_gu": "જોડાણ D1નો બિલેટ નફો = ગોધરા + અવાખલ + મમસા બિલેટનો નફો",
+  "source": "Annexure D1!E17"
+ },
+ {
+  "id": "R-PRD-06",
+  "group": "product_costing",
+  "check_en": "Proforma-E total margin = Costing total margin",
+  "check_gu": "Proforma-Eનો કુલ નફો = Costingનો કુલ નફો",
+  "source": "Proforma-E!K23, K25"
+ },
+ {
+  "id": "R-REC-01",
+  "group": "reconciliation",
+  "check_en": "Rebuilt reconciliation reaches financial profit Rs. 2,83,61,126",
+  "check_gu": "ફરી કરેલો મેળ નાણાકીય નફા ₹2,83,61,126 સુધી પહોંચે છે",
+  "source": "Reco!E47, E49; Control!C114"
+ },
+ {
+  "id": "R-REC-02",
+  "group": "reconciliation",
+  "check_en": "Cost profit Rs. 2,03,98,617 as per company Reco",
+  "check_gu": "કંપનીના Reco મુજબ પડતર નફો ₹2,03,98,617",
+  "source": "Reco!E19"
+ },
+ {
+  "id": "R-REC-03",
+  "group": "reconciliation",
+  "check_en": "Annexure D2 profit as per financial accounts = Control financial profit",
+  "check_gu": "જોડાણ D2નો નાણાકીય હિસાબ મુજબ નફો = Controlનો નાણાકીય નફો",
+  "source": "Annexure D2!D34, D35"
+ },
+ {
+  "id": "R-REC-04",
+  "group": "reconciliation",
+  "check_en": "Stock valuation difference = annexure D2",
+  "check_gu": "સ્ટોક મૂલ્યાંકનનો તફાવત = જોડાણ D2",
+  "source": "Annexure D2!D25; Reco!E44"
+ },
+ {
+  "id": "R-YR-01",
+  "group": "year",
+  "check_en": "Workings sheets labelled 2016-17 while the annexure and policy are for 1 Apr 2017 to 31 Mar 2018",
+  "check_gu": "કાર્યપત્રકનાં પત્રકો પર 2016-17 લખ્યું છે, જ્યારે જોડાણ અને નીતિ 1 એપ્રિલ 2017થી 31 માર્ચ 2018 માટે છે",
+  "source": "Reco!C5; Proforma-A!B8; B&C Ingots!C12; B&C Ingots!C99; Castings!C12; Castings!C99; C.I.Mould!C12; C.I.Mould!C99; B&C CTD Bars!C12; B&C CTD Bars!C99; Billets-G!C12; Billets-G!C99; Billets-A!C12; Billets-A!C99; Billets-M!C12; Billets-M!C99; TMT Bars-M!C12; TMT Bars-M!C99; Proforma-D!C4; Proforma-E!C4; List!B4"
+ },
+ {
+  "id": "R-POL-01",
+  "group": "policy",
+  "check_en": "Policy: raw material valued on FIFO at landed cost",
+  "check_gu": "નીતિ: કાચા માલનું મૂલ્ય FIFO અને લૅન્ડેડ કૉસ્ટ પર",
+  "source": "Policy A3 (b) C19"
+ },
+ {
+  "id": "R-POL-02",
+  "group": "policy",
+  "check_en": "Raw material purchase register / FIFO workings not supplied, so RM valuation cannot be rebuilt from inputs",
+  "check_gu": "કાચા માલની ખરીદીનું રજિસ્ટર / FIFO કાર્યપત્રક આપ્યું નથી, તેથી ઇનપુટમાંથી કાચા માલનું મૂલ્ય ફરી બનાવી શકાતું નથી",
+  "source": "Input files 04-11"
+ },
+ {
+  "id": "R-POL-03",
+  "group": "policy",
+  "check_en": "Summary note: RM purchase entry entered once for all plants, so plant-wise RM consumption is not available from purchase entries",
+  "check_gu": "સારાંશની નોંધ: કાચા માલની ખરીદી બધા પ્લાન્ટ માટે એકસાથે નોંધાઈ છે, તેથી ખરીદીની નોંધમાંથી પ્લાન્ટ પ્રમાણે વપરાશ મળતો નથી",
+  "source": "05_input_sales_excise_vat_rm_summary.xlsx, C39"
+ },
+ {
+  "id": "R-POL-04",
+  "group": "policy",
+  "check_en": "Summary Awakhal RM consumed value = Control Awakhal RM",
+  "check_gu": "સારાંશમાં અવાખલના કાચા માલના વપરાશની રકમ = Controlનો અવાખલનો કાચો માલ",
+  "source": "Summary H26; Control!I13"
+ },
+ {
+  "id": "R-POL-05",
+  "group": "policy",
+  "check_en": "Summary Mamsa RM consumed value = Control Mamsa RM",
+  "check_gu": "સારાંશમાં મમસાના કાચા માલના વપરાશની રકમ = Controlનો મમસાનો કાચો માલ",
+  "source": "Summary H27; Control!J13"
+ }
+]

@@ -1,0 +1,88 @@
+row,label,basis,pnl,not_for_costing,direct,balance,Godhra Rolling Mill (CTD Bars),"Godhra Plant (Ingots, CI Mould, Casting, Billets)","Shreejal Plant, Awakhal (Billets)","Narmada Plant, Mamsa (Billets & TMT)",Godhra Power,Godhra Factory Overheads,Common Admin Overheads,Common Selling & Distribution Overheads,Common Financial Overheads
+13,Raw Materials - Total,"Plant split given by company (Awakhal I13, Mamsa J13); Godhra = balance, shown as direct treatment (column E)",2413710135.0,0.0,1601523643.5,812186491.5,0.0,0.0,279788989.0,532397502.5,0.0,0.0,0.0,0.0,0.0
+15,Share Trading,-,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,Salaries & Wages,Staff numbers,8365966.0,0.0,0.0,8365966.0,0.0,2460578.2352941176,328077.09803921566,328077.09803921566,820192.7450980392,1640385.4901960783,2460578.2352941176,328077.09803921566,0.0
+18,Director Salary,All to Admin,360000.0,0.0,0.0,360000.0,0.0,0.0,0.0,0.0,0.0,0.0,360000.0,0.0,0.0
+19,PF and Leave Encashments,Staff numbers,1158971.0,0.0,0.0,1158971.0,0.0,340873.8235294118,45449.8431372549,45449.8431372549,113624.60784313726,227249.21568627452,340873.82352941175,45449.8431372549,0.0
+20,Staff and Labour Welfare,Staff + workers; Mamsa in salary ratio,17002.0,0.0,0.0,17002.0,0.0,7541.116970926301,1563.4022988505747,666.7450980392157,1367.9770114942528,2540.5287356321837,2931.3793103448274,390.85057471264366,0.0
+21,Bonus,Staff + workers; Mamsa in salary ratio,553350.0,0.0,0.0,553350.0,0.0,245434.4827586207,50882.75862068965,21700.0,44522.41379310345,82684.48275862068,95405.1724137931,12720.689655172413,0.0
+22,Gratuity,All to Admin,60688.0,0.0,0.0,60688.0,0.0,0.0,0.0,0.0,0.0,0.0,60688.0,0.0,0.0
+23,Employee cost sub total,subtotal,10515977.0,0.0,0.0,10515977.0,0.0,3054427.6585530764,425973.1020960108,395893.68627450976,979707.7437457741,1952859.7173766056,3320476.6105476674,386638.4814063556,0.0
+25,Stores & Spares,Stores consumption %,126359641.0,0.0,0.0,126359641.0,0.0,94259112.04181714,7553065.637219497,5035377.091479665,5664799.227914623,13847287.001569077,0.0,0.0,0.0
+26,Power,Awakhal and Mamsa power given directly; Godhra power = balance,542151921.0,0.0,0.0,542151921.0,0.0,0.0,47529764.0,133812165.0,360809992.0,0.0,0.0,0.0,0.0
+27,Fuel - Furnace Oil / Diesel (Truck),"Direct to Godhra Factory Overheads, Common Selling & Distribution Overheads",3050005.0,0.0,0.0,3050005.0,0.0,0.0,0.0,0.0,0.0,1525002.5,0.0,1525002.5,0.0
+28,Labour Charges (Godhra Plant),"Direct to Godhra Plant (Ingots, CI Mould, Casting, Billets)",613920.0,0.0,0.0,613920.0,0.0,613920.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+29,Donations & Gifts,Not for costing,106800.0,106800.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+30,Rates & Taxes,Direct to Common Admin Overheads,884364.0,0.0,0.0,884364.0,0.0,0.0,0.0,0.0,0.0,0.0,884364.0,0.0,0.0
+31,Legal & Professional Charges,Direct to Common Admin Overheads,827921.0,0.0,0.0,827921.0,0.0,0.0,0.0,0.0,0.0,0.0,827921.0,0.0,0.0
+32,Hire charges of lifting crane,Direct to Godhra Factory Overheads,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+33,Repairs & Maintenance - Plant,"Direct to Godhra Plant (Ingots, CI Mould, Casting, Billets)",820665.0,0.0,0.0,820665.0,0.0,820665.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+34,Repairs & Maintenance - Others,Direct to Common Admin Overheads,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+35,Compensation Cess,Direct to Common Admin Overheads,424632.0,0.0,0.0,424632.0,0.0,0.0,0.0,0.0,0.0,0.0,424632.0,0.0,0.0
+36,Water Exps.,Direct to Godhra Factory Overheads,328370.0,0.0,0.0,328370.0,0.0,0.0,0.0,0.0,0.0,328370.0,0.0,0.0,0.0
+37,Rent of portacryo tank - Godhra,Direct to Godhra Factory Overheads,296815.0,0.0,0.0,296815.0,0.0,0.0,0.0,0.0,0.0,296815.0,0.0,0.0,0.0
+38,Travelling Exps.,Direct to Common Admin Overheads,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+39,Auditor's Remuneration,Direct to Common Admin Overheads,29500.0,0.0,0.0,29500.0,0.0,0.0,0.0,0.0,0.0,0.0,29500.0,0.0,0.0
+40,"Telephone, Postage, Communication",Direct to Common Admin Overheads,153638.0,0.0,0.0,153638.0,0.0,0.0,0.0,0.0,0.0,0.0,153638.0,0.0,0.0
+41,Insurance Charges,Direct to Common Admin Overheads,761347.0,0.0,0.0,761347.0,0.0,0.0,0.0,0.0,0.0,0.0,761347.0,0.0,0.0
+42,Freight & Octroi on Sales,Direct to Common Selling & Distribution Overheads,7191354.0,0.0,0.0,7191354.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7191354.0,0.0
+43,Loss on Sale of Vehicles & Fixed Assets,Not for costing,854105.0,854105.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+44,Bank Charges & Commission,Direct to Common Financial Overheads,3077195.0,0.0,0.0,3077195.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3077195.0
+45,Misc. Exps.,Direct to Common Admin Overheads,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+46,Insurance Charges - Marine,Direct treatment (column E),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+47,Discount & Commission,Direct treatment (column E),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Freight - Misc.,Direct to Common Selling & Distribution Overheads,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+49,Professional Tax,Direct to Common Admin Overheads,2500.0,0.0,0.0,2500.0,0.0,0.0,0.0,0.0,0.0,0.0,2500.0,0.0,0.0
+50,Penalty,Direct to Common Admin Overheads,19900.0,0.0,0.0,19900.0,0.0,0.0,0.0,0.0,0.0,0.0,19900.0,0.0,0.0
+51,Swachh Bharat Cess 0.5% & KKC,Direct to Common Admin Overheads,184628.0,0.0,0.0,184628.0,0.0,0.0,0.0,0.0,0.0,0.0,184628.0,0.0,0.0
+52,Rent - Land,Direct to Godhra Factory Overheads,5000.0,0.0,0.0,5000.0,0.0,0.0,0.0,0.0,0.0,5000.0,0.0,0.0,0.0
+53,Sales Tax - Purchase,Direct treatment (column E),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+54,Vat Exps.,Direct to Common Selling & Distribution Overheads,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+55,Advt. Exps.,Direct to Common Selling & Distribution Overheads,15000.0,0.0,0.0,15000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,15000.0,0.0
+56,Income Tax exps.,Not for costing,22860.0,22860.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+57,Interest on Excise duty & Income tax,Direct to Common Financial Overheads,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+58,Security Expenses,Awakhal and Mamsa security given directly; balance to Godhra factory overheads,2726321.0,0.0,0.0,2726321.0,0.0,0.0,342000.0,171000.0,0.0,2213321.0,0.0,0.0,0.0
+59,Interest,Direct to Common Financial Overheads,31534935.0,0.0,0.0,31534935.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,31534935.0
+60,Rent - Shreejal Plant - Awakhal,"Direct to Shreejal Plant, Awakhal (Billets)",6015000.0,0.0,0.0,6015000.0,0.0,0.0,6015000.0,0.0,0.0,0.0,0.0,0.0,0.0
+61,Rent - Narmada Plant - Mamsa,"Direct to Narmada Plant, Mamsa (Billets & TMT)",44934000.0,0.0,0.0,44934000.0,0.0,0.0,0.0,44934000.0,0.0,0.0,0.0,0.0,0.0
+62,Vehicle Exps.,Direct to Common Admin Overheads,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+63,Bad Debt / Balance W/Off,Not for costing,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+64,Preliminary Expenses Written Off,Not for costing,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+65,Shortage Of Finished Goods,Direct to Common Selling & Distribution Overheads,189015.0,0.0,0.0,189015.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,189015.0,0.0
+66,Service Tax on Freight Outward,Direct to Common Selling & Distribution Overheads,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+69,Excise on Ingots,Excise duty: direct treatment / plant split,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+70,Excise on Castings,Excise duty: direct treatment / plant split,143235.0,0.0,143235.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+71,Excise on CI Moulds,Excise duty: direct treatment / plant split,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+72,Excise on CTD Bars,Excise duty: direct treatment / plant split,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+73,Excise Expenses,Excise duty: direct treatment / plant split,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+74,Excise on Billets,Excise duty: direct treatment / plant split,68945351.0,0.0,56357675.0,12587676.0,0.0,0.0,8923521.0,3664155.0,0.0,0.0,0.0,0.0,0.0
+75,Excise on TMT Bars (Mamsa Plant),Excise duty: direct treatment / plant split,20841348.0,0.0,0.0,20841348.0,0.0,0.0,0.0,20841348.0,0.0,0.0,0.0,0.0,0.0
+76,Excise on RM Sales,Excise duty: direct treatment / plant split,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+80,Depreciation - Building Shed,By nature and use of asset,2255328.0,0.0,0.0,2255328.0,0.0,0.0,0.0,0.0,0.0,2255328.0,0.0,0.0,0.0
+81,Depreciation - Plant & Machinery,By nature and use of asset,20448995.0,0.0,0.0,20448995.0,0.0,20448995.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+82,Depreciation - Furniture,By nature and use of asset,142.0,0.0,0.0,142.0,0.0,0.0,0.0,0.0,0.0,0.0,142.0,0.0,0.0
+83,Depreciation - Electrical Installations,By nature and use of asset,6445840.0,0.0,0.0,6445840.0,0.0,0.0,0.0,0.0,6445840.0,0.0,0.0,0.0,0.0
+84,Depreciation - Office Equipments,By nature and use of asset,348209.0,0.0,0.0,348209.0,0.0,0.0,0.0,0.0,0.0,0.0,348209.0,0.0,0.0
+85,Depreciation - Vehicles,By nature and use of asset,2644593.0,0.0,0.0,2644593.0,0.0,0.0,0.0,0.0,0.0,0.0,2644593.0,0.0,0.0
+86,"Depreciation - Tractor, Crane",By nature and use of asset,918504.0,0.0,0.0,918504.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,918504.0,0.0
+87,Depreciation - Weighing Scales,By nature and use of asset,70362.0,0.0,0.0,70362.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,70362.0,0.0
+88,Depreciation - Security Equipments,By nature and use of asset,967.0,0.0,0.0,967.0,0.0,0.0,0.0,0.0,0.0,967.0,0.0,0.0,0.0
+89,Depreciation - Laboratory Equipments,By nature and use of asset,71537.0,0.0,0.0,71537.0,0.0,0.0,0.0,0.0,0.0,71537.0,0.0,0.0,0.0
+90,Depreciation - Computer,By nature and use of asset,31527.0,0.0,0.0,31527.0,0.0,0.0,0.0,0.0,0.0,0.0,31527.0,0.0,0.0
+91,Depreciation - Rolling Mill,Not for costing (closed rolling mill),401869.0,401869.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+92,Depreciation sub total,subtotal,33637873.0,401869.0,0.0,33236004.0,0.0,20448995.0,0.0,0.0,6445840.0,2327832.0,3024471.0,988866.0,0.0
+95,Ingots,Sales: direct treatment,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+96,Castings,Sales: direct treatment,-6300186.0,0.0,-6300186.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+97,C.I.Mould,Sales: direct treatment,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+98,CTD Bars,Sales: direct treatment,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+99,Sales Billets,Plant split given,-2617344197.0,0.0,-2182377783.0,-434966414.0,0.0,0.0,-352513452.0,-82452962.0,0.0,0.0,0.0,0.0,0.0
+100,Sales TMT Bars,Mamsa,-628137205.0,0.0,0.0,-628137205.0,0.0,0.0,0.0,-628137205.0,0.0,0.0,0.0,0.0,0.0
+101,Others Scrap sales (P&M),Not for costing,-1994075.0,-1994075.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+102,Sales Raw Materials,Plant split (Awakhal 11%),-32506835.0,0.0,-28931083.15,-3575751.8500000015,0.0,-1.3969838619232178e-09,-3575751.85,0.0,0.0,0.0,0.0,0.0,0.0
+106,Interest Receipt,Financial overheads,-578314.0,0.0,0.0,-578314.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-578314.0
+107,VAT Refund,Not for costing,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+108,Amt written off,Not for costing,-290508.0,-290508.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+109,Profit on Sale of Vehicles/Assets,Not for costing,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+110,Interest Others,Financial overheads,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+111,Misc. Income,Not for costing,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+112,Stock Increase / Decrease (-/+),Not for costing,-62585077.0,-62585077.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

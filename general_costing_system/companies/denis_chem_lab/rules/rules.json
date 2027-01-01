@@ -1,0 +1,498 @@
+[
+ {
+  "id": "R-IN-01",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "All 5 source files named in the mapping are present and readable",
+  "check_gu": "મેપિંગમાં નામ આપેલી બધી 5 સ્ત્રોત ફાઇલ હાજર છે અને વાંચી શકાય છે",
+  "source": "data/company_source/"
+ },
+ {
+  "id": "R-IN-02",
+  "scope": "general",
+  "group": "inputs",
+  "check_en": "Trial balance: grand total debit = grand total credit",
+  "check_gu": "ટ્રાયલ બેલેન્સ: કુલ ઉધાર = કુલ જમા",
+  "source": "05_financial_statements_trial_balance.xlsx, '020618 Trial Balance' Grand Total row"
+ },
+ {
+  "id": "R-IN-03",
+  "scope": "company",
+  "group": "inputs",
+  "check_en": "Sales ledgers: none were supplied for this company, so the ledger line check cannot run",
+  "check_gu": "વેચાણ ખાતાં: આ કંપનીનાં વેચાણ ખાતાં મળ્યાં નથી, તેથી ખાતાની લીટીઓની તપાસ થઈ શકતી નથી",
+  "source": "supplied files"
+ },
+ {
+  "id": "R-IN-04",
+  "scope": "company",
+  "group": "inputs",
+  "check_en": "Source file copies match the SHA256SUMS written when they were copied",
+  "check_gu": "સ્ત્રોત ફાઇલની નકલો, નકલ કરતી વખતે લખેલા SHA256SUMS સાથે મળે છે",
+  "source": "data/company_source/SHA256SUMS"
+ },
+ {
+  "id": "R-IN-05",
+  "scope": "company",
+  "group": "inputs",
+  "check_en": "The annexure links to external workbooks that were not supplied",
+  "check_gu": "જોડાણ બહારની વર્કબુક સાથે જોડાયેલું છે, જે મળી નથી",
+  "source": "01_cost_audit_annexure.xlsx external links"
+ },
+ {
+  "id": "R-CTL-01",
+  "scope": "company",
+  "group": "allocation",
+  "check_en": "Control primary allocation rebuilt from the P&L column and bases matches the Control sheet",
+  "check_gu": "P&L ખાના અને આધાર પરથી ફરી કરેલી Controlની પ્રાથમિક વહેંચણી Control પત્રક સાથે મળે છે",
+  "source": "03_costing_workings.xlsx, Control G8:U164"
+ },
+ {
+  "id": "R-CTL-02",
+  "scope": "company",
+  "group": "allocation",
+  "check_en": "Net by department (row 166) matches",
+  "check_gu": "વિભાગ પ્રમાણે ચોખ્ખી રકમ (લીટી 166) મળે છે",
+  "source": "Control row 166"
+ },
+ {
+  "id": "R-CTL-03",
+  "scope": "company",
+  "group": "allocation",
+  "check_en": "Secondary allocation of service departments (power, borewell, RO, DM, boiler, WFI, ETP, factory overheads) matches",
+  "check_gu": "સેવા વિભાગોની બીજી વહેંચણી (પાવર, બોરવેલ, RO, DM, બોઇલર, WFI, ETP, ફેક્ટરી ઓવરહેડ) મળે છે",
+  "source": "Control rows 178-206"
+ },
+ {
+  "id": "R-CTL-04",
+  "scope": "company",
+  "group": "allocation",
+  "check_en": "Final cost of Glass, Plastic and Aqua Pulse (row 219) matches",
+  "check_gu": "ગ્લાસ, પ્લાસ્ટિક અને એક્વા પલ્સની આખરી પડતર (લીટી 219) મળે છે",
+  "source": "Control row 219"
+ },
+ {
+  "id": "R-CTL-05",
+  "scope": "company",
+  "group": "allocation",
+  "check_en": "Error cells in the workings (#REF!, #DIV/0!, #VALUE!)",
+  "check_gu": "કાર્યપત્રકમાં ભૂલવાળાં ખાનાં (#REF!, #DIV/0!, #VALUE!)",
+  "source": "Workings Control, Costing, CC Old"
+ },
+ {
+  "id": "R-CTL-06",
+  "scope": "company",
+  "group": "allocation",
+  "check_en": "The side block AB:AE of the Control sheet shows #REF! on the total rows",
+  "check_gu": "Control પત્રકના AB:AE બાજુના ભાગમાં કુલની લીટીઓ પર #REF! છે",
+  "source": "Control AB8:AE8, AB22:AE22, AB164:AE164, AB166:AE166"
+ },
+ {
+  "id": "R-PRD-01",
+  "scope": "general",
+  "group": "product",
+  "check_en": "Product costing rebuilt from typed inputs and Control pools matches the Costing sheet (tolerance Rs. 1)",
+  "check_gu": "લખેલા ઇનપુટ અને Controlની રકમ પરથી ફરી ગણેલી ઉત્પાદન પડતર Costing પત્રક સાથે મળે છે (મર્યાદા ₹1)",
+  "source": "Costing product rows"
+ },
+ {
+  "id": "R-PRD-02",
+  "scope": "general",
+  "group": "product",
+  "check_en": "CETA Wise summary rebuilt matches the workings CETA Wise sheet",
+  "check_gu": "ફરી ગણેલો CETA Wise સારાંશ કાર્યપત્રકના CETA Wise પત્રક સાથે મળે છે",
+  "source": "CETA Wise rows 14-17"
+ },
+ {
+  "id": "R-PRD-03",
+  "scope": "general",
+  "group": "product",
+  "check_en": "Raw material of all product rows = Control raw material consumed (C26)",
+  "check_gu": "બધી ઉત્પાદન લીટીનો કાચો માલ = Controlનો વપરાયેલો કાચો માલ (C26)",
+  "source": "Control!C26"
+ },
+ {
+  "id": "R-PRD-04",
+  "scope": "company",
+  "group": "product",
+  "check_en": "Packing of all product rows = Control packing materials (C28)",
+  "check_gu": "બધી ઉત્પાદન લીટીનું પૅકિંગ = Controlનું પૅકિંગ મટિરિયલ (C28)",
+  "source": "Control!C28"
+ },
+ {
+  "id": "R-PRD-05",
+  "scope": "company",
+  "group": "product",
+  "check_en": "Conversion cost of all product rows = Glass + Plastic + Aqua Pulse cost",
+  "check_gu": "બધી ઉત્પાદન લીટીની રૂપાંતર પડતર = ગ્લાસ + પ્લાસ્ટિક + એક્વા પલ્સની પડતર",
+  "source": "Control row 219"
+ },
+ {
+  "id": "R-PRD-06",
+  "scope": "company",
+  "group": "product",
+  "check_en": "Admin overhead of all product rows = admin pool (F253)",
+  "check_gu": "બધી ઉત્પાદન લીટીનું વહીવટી ઓવરહેડ = વહીવટી રકમ (F253)",
+  "source": "Control!F253"
+ },
+ {
+  "id": "R-PRD-07",
+  "scope": "company",
+  "group": "product",
+  "check_en": "Financial overhead of all product rows = financial pool (C255)",
+  "check_gu": "બધી ઉત્પાદન લીટીનું નાણાકીય ઓવરહેડ = નાણાકીય રકમ (C255)",
+  "source": "Control!C255"
+ },
+ {
+  "id": "R-PRD-08",
+  "scope": "company",
+  "group": "product",
+  "check_en": "Selling overhead of all product rows = selling pool (F254)",
+  "check_gu": "બધી ઉત્પાદન લીટીનું વેચાણ ઓવરહેડ = વેચાણ રકમ (F254)",
+  "source": "Control!F254; Costing AH300 adds +4"
+ },
+ {
+  "id": "R-PRD-09",
+  "scope": "company",
+  "group": "product",
+  "check_en": "Net sales of all product rows = Control sales (E227) + conversion charges (E226)",
+  "check_gu": "બધી ઉત્પાદન લીટીનું ચોખ્ખું વેચાણ = Controlનું વેચાણ (E227) + કન્વર્ઝન ચાર્જ (E226)",
+  "source": "Control!E227, E226"
+ },
+ {
+  "id": "R-QTY-01-own_30031000",
+  "scope": "general",
+  "group": "quantity",
+  "check_en": "Formulation - IV Fluids (Own) (3003 1000): production in annexure B1 = workings CETA Wise production",
+  "check_gu": "Formulation - IV Fluids (Own) (3003 1000): જોડાણ B1નું ઉત્પાદન = કાર્યપત્રક CETA Wiseનું ઉત્પાદન",
+  "source": "Annexure B1 row 22; CETA Wise column C"
+ },
+ {
+  "id": "R-QTY-02-own_30031000",
+  "scope": "company",
+  "group": "quantity",
+  "check_en": "Formulation - IV Fluids (Own) (3003 1000): quantity sold in annexure B1 = workings CETA Wise sold",
+  "check_gu": "Formulation - IV Fluids (Own) (3003 1000): જોડાણ B1નો વેચાયેલો જથ્થો = કાર્યપત્રક CETA Wiseનો વેચાયેલો જથ્થો",
+  "source": "Annexure B1 row 49; CETA Wise column I"
+ },
+ {
+  "id": "R-QTY-01-own_30032000",
+  "scope": "general",
+  "group": "quantity",
+  "check_en": "Formulation - IV Fluids (Own) (3003 2000): production in annexure B1 = workings CETA Wise production",
+  "check_gu": "Formulation - IV Fluids (Own) (3003 2000): જોડાણ B1નું ઉત્પાદન = કાર્યપત્રક CETA Wiseનું ઉત્પાદન",
+  "source": "Annexure B1 row 22; CETA Wise column C"
+ },
+ {
+  "id": "R-QTY-02-own_30032000",
+  "scope": "company",
+  "group": "quantity",
+  "check_en": "Formulation - IV Fluids (Own) (3003 2000): quantity sold in annexure B1 = workings CETA Wise sold",
+  "check_gu": "Formulation - IV Fluids (Own) (3003 2000): જોડાણ B1નો વેચાયેલો જથ્થો = કાર્યપત્રક CETA Wiseનો વેચાયેલો જથ્થો",
+  "source": "Annexure B1 row 49; CETA Wise column I"
+ },
+ {
+  "id": "R-QTY-01-own_30049085",
+  "scope": "general",
+  "group": "quantity",
+  "check_en": "Formulation - IV Fluids (Own) (3004 9085): production in annexure B1 = workings CETA Wise production",
+  "check_gu": "Formulation - IV Fluids (Own) (3004 9085): જોડાણ B1નું ઉત્પાદન = કાર્યપત્રક CETA Wiseનું ઉત્પાદન",
+  "source": "Annexure B1 row 22; CETA Wise column C"
+ },
+ {
+  "id": "R-QTY-02-own_30049085",
+  "scope": "company",
+  "group": "quantity",
+  "check_en": "Formulation - IV Fluids (Own) (3004 9085): quantity sold in annexure B1 = workings CETA Wise sold",
+  "check_gu": "Formulation - IV Fluids (Own) (3004 9085): જોડાણ B1નો વેચાયેલો જથ્થો = કાર્યપત્રક CETA Wiseનો વેચાયેલો જથ્થો",
+  "source": "Annexure B1 row 49; CETA Wise column I"
+ },
+ {
+  "id": "R-QTY-01-job_30049085",
+  "scope": "general",
+  "group": "quantity",
+  "check_en": "Formulation - IV Fluids (Job Work) (3004 9085): production in annexure B1 = workings CETA Wise production",
+  "check_gu": "Formulation - IV Fluids (Job Work) (3004 9085): જોડાણ B1નું ઉત્પાદન = કાર્યપત્રક CETA Wiseનું ઉત્પાદન",
+  "source": "Annexure B1 row 22; CETA Wise column C"
+ },
+ {
+  "id": "R-QTY-02-job_30049085",
+  "scope": "company",
+  "group": "quantity",
+  "check_en": "Formulation - IV Fluids (Job Work) (3004 9085): quantity sold in annexure B1 = workings CETA Wise sold",
+  "check_gu": "Formulation - IV Fluids (Job Work) (3004 9085): જોડાણ B1નો વેચાયેલો જથ્થો = કાર્યપત્રક CETA Wiseનો વેચાયેલો જથ્થો",
+  "source": "Annexure B1 row 49; CETA Wise column I"
+ },
+ {
+  "id": "R-QTY-03",
+  "scope": "general",
+  "group": "quantity",
+  "check_en": "Installed capacity in annexure B1 compared with total production",
+  "check_gu": "જોડાણ B1ની સ્થાપિત ક્ષમતા અને કુલ ઉત્પાદનની સરખામણી",
+  "source": "Annexure B1 C15"
+ },
+ {
+  "id": "R-REC-01",
+  "scope": "general",
+  "group": "reconciliation",
+  "check_en": "Rebuilt cost profit, own products = workings Reco D8",
+  "check_gu": "ફરી ગણેલો પોતાના ઉત્પાદનનો પડતર નફો = કાર્યપત્રક Reco D8",
+  "source": "Reco!D8"
+ },
+ {
+  "id": "R-REC-02",
+  "scope": "company",
+  "group": "reconciliation",
+  "check_en": "Rebuilt cost profit, job work = workings Reco D9",
+  "check_gu": "ફરી ગણેલો જોબ વર્કનો પડતર નફો = કાર્યપત્રક Reco D9",
+  "source": "Reco!D9"
+ },
+ {
+  "id": "R-REC-03",
+  "scope": "general",
+  "group": "reconciliation",
+  "check_en": "Rebuilt financial profit from the reconciliation = workings Reco D32",
+  "check_gu": "મેળમાંથી ફરી ગણેલો નાણાકીય નફો = કાર્યપત્રક Reco D32",
+  "source": "Reco!D32"
+ },
+ {
+  "id": "R-REC-04",
+  "scope": "company",
+  "group": "reconciliation",
+  "check_en": "Workings Reco: financial profit (D32) = revised margin as per Control (D33); check D34 should be zero",
+  "check_gu": "કાર્યપત્રક Reco: નાણાકીય નફો (D32) = Control મુજબ સુધારેલો નફો (D33); તપાસ D34 શૂન્ય હોવી જોઈએ",
+  "source": "Reco!D32:D34"
+ },
+ {
+  "id": "R-REC-05",
+  "scope": "company",
+  "group": "reconciliation",
+  "check_en": "Annexure D2: financial profit = revised margin; check should be zero",
+  "check_gu": "જોડાણ D2: નાણાકીય નફો = સુધારેલો નફો; તપાસ શૂન્ય હોવી જોઈએ",
+  "source": "Annexure D2 D36:D38"
+ },
+ {
+  "id": "R-REC-06",
+  "scope": "company",
+  "group": "reconciliation",
+  "check_en": "Annexure D2 revised margin = current Control revised margin (C166)",
+  "check_gu": "જોડાણ D2નો સુધારેલો નફો = હાલના Controlનો સુધારેલો નફો (C166)",
+  "source": "Annexure D2 D37; Control!C166"
+ },
+ {
+  "id": "R-ANN-01-own_30031000",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Formulation - IV Fluids (Own) (3003 1000): annexure D1 margin = workings CETA Wise margin",
+  "check_gu": "Formulation - IV Fluids (Own) (3003 1000): જોડાણ D1નો નફો = કાર્યપત્રક CETA Wiseનો નફો",
+  "source": "Annexure D1; CETA Wise column P"
+ },
+ {
+  "id": "R-ANN-02-own_30031000",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Formulation - IV Fluids (Own) (3003 1000): annexure B2 cost of sales = workings CETA Wise cost of sales",
+  "check_gu": "Formulation - IV Fluids (Own) (3003 1000): જોડાણ B2ની વેચાણની પડતર = કાર્યપત્રક CETA Wiseની વેચાણની પડતર",
+  "source": "Annexure B2 G46; CETA Wise column N"
+ },
+ {
+  "id": "R-ANN-01-own_30032000",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Formulation - IV Fluids (Own) (3003 2000): annexure D1 margin = workings CETA Wise margin",
+  "check_gu": "Formulation - IV Fluids (Own) (3003 2000): જોડાણ D1નો નફો = કાર્યપત્રક CETA Wiseનો નફો",
+  "source": "Annexure D1; CETA Wise column P"
+ },
+ {
+  "id": "R-ANN-02-own_30032000",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Formulation - IV Fluids (Own) (3003 2000): annexure B2 cost of sales = workings CETA Wise cost of sales",
+  "check_gu": "Formulation - IV Fluids (Own) (3003 2000): જોડાણ B2ની વેચાણની પડતર = કાર્યપત્રક CETA Wiseની વેચાણની પડતર",
+  "source": "Annexure B2 G46; CETA Wise column N"
+ },
+ {
+  "id": "R-ANN-01-own_30049085",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Formulation - IV Fluids (Own) (3004 9085): annexure D1 margin = workings CETA Wise margin",
+  "check_gu": "Formulation - IV Fluids (Own) (3004 9085): જોડાણ D1નો નફો = કાર્યપત્રક CETA Wiseનો નફો",
+  "source": "Annexure D1; CETA Wise column P"
+ },
+ {
+  "id": "R-ANN-02-own_30049085",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Formulation - IV Fluids (Own) (3004 9085): annexure B2 cost of sales = workings CETA Wise cost of sales",
+  "check_gu": "Formulation - IV Fluids (Own) (3004 9085): જોડાણ B2ની વેચાણની પડતર = કાર્યપત્રક CETA Wiseની વેચાણની પડતર",
+  "source": "Annexure B2 G46; CETA Wise column N"
+ },
+ {
+  "id": "R-ANN-01-job_30049085",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Formulation - IV Fluids (Job Work) (3004 9085): annexure D1 margin = workings CETA Wise margin",
+  "check_gu": "Formulation - IV Fluids (Job Work) (3004 9085): જોડાણ D1નો નફો = કાર્યપત્રક CETA Wiseનો નફો",
+  "source": "Annexure D1; CETA Wise column P"
+ },
+ {
+  "id": "R-ANN-02-job_30049085",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Formulation - IV Fluids (Job Work) (3004 9085): annexure B2 cost of sales = workings CETA Wise cost of sales",
+  "check_gu": "Formulation - IV Fluids (Job Work) (3004 9085): જોડાણ B2ની વેચાણની પડતર = કાર્યપત્રક CETA Wiseની વેચાણની પડતર",
+  "source": "Annexure B2 G46; CETA Wise column N"
+ },
+ {
+  "id": "R-ANN-03",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure D1 total margin = rebuilt total margin from the workings",
+  "check_gu": "જોડાણ D1નો કુલ નફો = કાર્યપત્રક પરથી ફરી ગણેલો કુલ નફો",
+  "source": "Annexure D1 E18"
+ },
+ {
+  "id": "R-ANN-04",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure D2 financial profit = workings Reco financial profit",
+  "check_gu": "જોડાણ D2નો નાણાકીય નફો = કાર્યપત્રક Recoનો નાણાકીય નફો",
+  "source": "Annexure D2 D36; Reco D32"
+ },
+ {
+  "id": "R-ANN-05",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure D1: the 2017-18 and 2016-17 columns hold different figures",
+  "check_gu": "જોડાણ D1: 2017-18 અને 2016-17ના ખાનામાં અલગ આંકડા છે",
+  "source": "Annexure D1 columns C:E and F:H"
+ },
+ {
+  "id": "R-ANN-06",
+  "scope": "company",
+  "group": "annexure",
+  "check_en": "Annexure A4 net revenue = annexure D1 total sales",
+  "check_gu": "જોડાણ A4ની ચોખ્ખી આવક = જોડાણ D1નું કુલ વેચાણ",
+  "source": "Annexure A4 G18; D1 C18"
+ },
+ {
+  "id": "R-FIN-01",
+  "scope": "company",
+  "group": "financial",
+  "check_en": "Cash flow profit before tax = P&L profit before tax (year ended 31 March 2018)",
+  "check_gu": "રોકડ પ્રવાહનો કર પહેલાંનો નફો = P&Lનો કર પહેલાંનો નફો (31 માર્ચ 2018ના વર્ષનો)",
+  "source": "Cash Flow B8; P&L D19"
+ },
+ {
+  "id": "R-FIN-02",
+  "scope": "company",
+  "group": "financial",
+  "check_en": "Workings Reco financial profit = P&L profit before tax, year ended 31 March 2018",
+  "check_gu": "કાર્યપત્રક Recoનો નાણાકીય નફો = 31 માર્ચ 2018ના વર્ષનો P&Lનો કર પહેલાંનો નફો",
+  "source": "Reco D32; P&L D19"
+ },
+ {
+  "id": "R-FIN-03",
+  "scope": "company",
+  "group": "financial",
+  "check_en": "Annexure D2 financial profit = P&L profit before tax, year ended 31 March 2018",
+  "check_gu": "જોડાણ D2નો નાણાકીય નફો = 31 માર્ચ 2018ના વર્ષનો P&Lનો કર પહેલાંનો નફો",
+  "source": "Annexure D2 D36; P&L D19"
+ },
+ {
+  "id": "R-FIN-04",
+  "scope": "company",
+  "group": "financial",
+  "check_en": "Annexure D2 financial profit = previous-year P&L profit before tax",
+  "check_gu": "જોડાણ D2નો નાણાકીય નફો = પાછલા વર્ષનો P&Lનો કર પહેલાંનો નફો",
+  "source": "Annexure D2 D36; P&L F19"
+ },
+ {
+  "id": "R-FIN-05",
+  "scope": "company",
+  "group": "financial",
+  "check_en": "Control C169 shows the difference between profit before tax and Control net profit C166",
+  "check_gu": "Control C169 કર પહેલાંના નફા અને Controlના ચોખ્ખા નફા C166 વચ્ચેનો તફાવત બતાવે છે",
+  "source": "Control!C169"
+ },
+ {
+  "id": "D-YR-01",
+  "scope": "company",
+  "group": "year",
+  "check_en": "Year labels of the supplied files agree with each other",
+  "check_gu": "આપેલી ફાઇલોમાં વર્ષનાં લખાણ એકબીજા સાથે મળે છે",
+  "source": "Annexure, A1-A3, workings, CRA-3, financial statements"
+ },
+ {
+  "id": "D-YR-02",
+  "scope": "company",
+  "group": "year",
+  "check_en": "Annexure figures belong to the year in its header (1 April 2017 to 31 March 2018)",
+  "check_gu": "જોડાણના આંકડા તેના મથાળાના વર્ષના (1 એપ્રિલ 2017થી 31 માર્ચ 2018) છે",
+  "source": "Annexure external links; D3, D4; financial notes"
+ },
+ {
+  "id": "D-MISS-01",
+  "scope": "company",
+  "group": "missing",
+  "check_en": "Missing input: The workings workbook that the annexure links to ('Denis Costing 16-17 KJM.xlsx', folder 'Denis Cost Audit 1617')",
+  "check_gu": "મળ્યું નથી: જોડાણ જે કાર્યપત્રક સાથે જોડાયેલું છે તે ('Denis Costing 16-17 KJM.xlsx', 'Denis Cost Audit 1617' ફોલ્ડર)",
+  "source": "supplied files"
+ },
+ {
+  "id": "D-MISS-02",
+  "scope": "company",
+  "group": "missing",
+  "check_en": "Missing input: Excise return summary 2016-17 ('Excise Return Summary 1617.xlsx'), linked from annexure B1 export sales",
+  "check_gu": "મળ્યું નથી: એક્સાઇઝ રિટર્ન સારાંશ 2016-17 ('Excise Return Summary 1617.xlsx'), જોડાણ B1ના નિકાસ વેચાણની લિંક",
+  "source": "supplied files"
+ },
+ {
+  "id": "D-MISS-03",
+  "scope": "company",
+  "group": "missing",
+  "check_en": "Missing input: Raw material consumption by material with quantity and rate, as used in annexure B2 (materials consumed)",
+  "check_gu": "મળ્યું નથી: જોડાણ B2માં વપરાયેલ કાચા માલની વિગત, જથ્થા અને ભાવ સાથે",
+  "source": "supplied files"
+ },
+ {
+  "id": "D-MISS-04",
+  "scope": "company",
+  "group": "missing",
+  "check_en": "Missing input: Department-wise salary bases (the amounts typed in Control row 46) as a separate company input",
+  "check_gu": "મળ્યું નથી: વિભાગ પ્રમાણે પગારના આધાર (Controlની લીટી 46માં લખેલી રકમ) અલગ ઇનપુટ તરીકે",
+  "source": "supplied files"
+ },
+ {
+  "id": "D-MISS-05",
+  "scope": "company",
+  "group": "missing",
+  "check_en": "Missing input: Packing material cost build-up inputs (bottle and hanger rates, packing weights) as separate company inputs",
+  "check_gu": "મળ્યું નથી: પૅકિંગ માલની પડતરના ઇનપુટ (બોટલ અને હૅંગરના ભાવ, પૅકિંગનું વજન) અલગ ઇનપુટ તરીકે",
+  "source": "supplied files"
+ },
+ {
+  "id": "D-MISS-06",
+  "scope": "company",
+  "group": "missing",
+  "check_en": "Missing input: Standard raw material rates per litre by product, as a separate company input",
+  "check_gu": "મળ્યું નથી: ઉત્પાદન પ્રમાણે લિટર દીઠ કાચા માલના પ્રમાણિત ભાવ અલગ ઇનપુટ તરીકે",
+  "source": "supplied files"
+ },
+ {
+  "id": "D-MISS-07",
+  "scope": "company",
+  "group": "missing",
+  "check_en": "Missing input: Explanation of the difference of Rs. 13,446,566.64 between Control net profit (C166) and profit before tax in the financial statements",
+  "check_gu": "મળ્યું નથી: Controlના ચોખ્ખા નફા (C166) અને નાણાકીય પત્રકના કર પહેલાંના નફા વચ્ચેના ₹13,446,566.64ના તફાવતની સમજૂતી",
+  "source": "supplied files"
+ },
+ {
+  "id": "D-MISS-08",
+  "scope": "company",
+  "group": "missing",
+  "check_en": "Missing input: Decision on the reporting year of each file",
+  "check_gu": "મળ્યું નથી: દરેક ફાઇલના વર્ષ અંગે નિર્ણય",
+  "source": "supplied files"
+ }
+]

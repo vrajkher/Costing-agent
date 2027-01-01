@@ -1,0 +1,57 @@
+group,field,cell,company,rebuilt,diff,match
+Formulation - IV Fluids (Own) (3003 1000),production_qty,CETA Wise!C14,1117136.0,1117136.0,0.0,True
+Formulation - IV Fluids (Own) (3003 1000),wip_change_qty,CETA Wise!D14,34838.0,34838.0,0.0,True
+Formulation - IV Fluids (Own) (3003 1000),wip_change_amt,CETA Wise!E14,304427.61,304427.61,0.0,True
+Formulation - IV Fluids (Own) (3003 1000),packing,CETA Wise!F14,5830224.05,5830224.05,-0.0,True
+Formulation - IV Fluids (Own) (3003 1000),fg_change_qty,CETA Wise!G14,-4139.0,-4139.0,0.0,True
+Formulation - IV Fluids (Own) (3003 1000),fg_change_amt,CETA Wise!H14,6404.58,6404.58,-0.0,True
+Formulation - IV Fluids (Own) (3003 1000),sold_qty,CETA Wise!I14,1112997.0,1112997.0,0.0,True
+Formulation - IV Fluids (Own) (3003 1000),cogs,CETA Wise!J14,12952588.37,12952588.37,0.0,True
+Formulation - IV Fluids (Own) (3003 1000),admin,CETA Wise!K14,783032.12,783032.12,-0.0,True
+Formulation - IV Fluids (Own) (3003 1000),finance,CETA Wise!L14,736373.19,736373.19,-0.0,True
+Formulation - IV Fluids (Own) (3003 1000),selling,CETA Wise!M14,4224148.38,4224148.38,0.0,True
+Formulation - IV Fluids (Own) (3003 1000),cost_of_sales,CETA Wise!N14,18696142.06,18696142.06,0.0,True
+Formulation - IV Fluids (Own) (3003 1000),net_sales,CETA Wise!O14,18440421.0,18440421.0,0.0,True
+Formulation - IV Fluids (Own) (3003 1000),margin,CETA Wise!P14,-255721.06,-255721.06,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),production_qty,CETA Wise!C15,66644562.0,66644562.0,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),wip_change_qty,CETA Wise!D15,61076.0,61076.0,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),wip_change_amt,CETA Wise!E15,1413103.23,1413103.23,-0.0,True
+Formulation - IV Fluids (Own) (3003 2000),packing,CETA Wise!F15,275889404.01,275889404.01,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),fg_change_qty,CETA Wise!G15,-196182.0,-196182.0,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),fg_change_amt,CETA Wise!H15,5583895.62,5583895.62,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),sold_qty,CETA Wise!I15,66448380.0,66448380.0,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),cogs,CETA Wise!J15,636779226.14,636779226.14,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),admin,CETA Wise!K15,46748747.41,46748747.41,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),finance,CETA Wise!L15,36101411.01,36101411.01,-0.0,True
+Formulation - IV Fluids (Own) (3003 2000),selling,CETA Wise!M15,210420080.54,210420080.54,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),cost_of_sales,CETA Wise!N15,930049465.11,930049465.11,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),net_sales,CETA Wise!O15,918583947.12,918583947.12,0.0,True
+Formulation - IV Fluids (Own) (3003 2000),margin,CETA Wise!P15,-11465517.99,-11465517.99,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),production_qty,CETA Wise!C16,6106827.0,6106827.0,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),wip_change_qty,CETA Wise!D16,38040.0,38040.0,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),wip_change_amt,CETA Wise!E16,1646600.69,1646600.69,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),packing,CETA Wise!F16,33688559.94,33688559.94,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),fg_change_qty,CETA Wise!G16,-47169.0,-47169.0,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),fg_change_amt,CETA Wise!H16,641665.53,641665.53,-0.0,True
+Formulation - IV Fluids (Own) (3004 9085),sold_qty,CETA Wise!I16,6059658.0,6059658.0,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),cogs,CETA Wise!J16,93632828.36,93632828.36,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),admin,CETA Wise!K16,4263180.25,4263180.25,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),finance,CETA Wise!L16,5231207.04,5231207.04,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),selling,CETA Wise!M16,30817222.88,30817222.88,-0.0,True
+Formulation - IV Fluids (Own) (3004 9085),cost_of_sales,CETA Wise!N16,133944438.53,133944438.53,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),net_sales,CETA Wise!O16,134531866.06,134531866.06,0.0,True
+Formulation - IV Fluids (Own) (3004 9085),margin,CETA Wise!P16,587427.53,587427.53,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),production_qty,CETA Wise!C17,382118.0,382118.0,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),wip_change_qty,CETA Wise!D17,0.0,0.0,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),wip_change_amt,CETA Wise!E17,0.0,0.0,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),packing,CETA Wise!F17,0.0,0.0,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),fg_change_qty,CETA Wise!G17,0.0,0.0,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),fg_change_amt,CETA Wise!H17,0.0,0.0,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),sold_qty,CETA Wise!I17,382118.0,382118.0,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),cogs,CETA Wise!J17,1201162.15,1201162.15,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),admin,CETA Wise!K17,268833.31,268833.31,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),finance,CETA Wise!L17,39507.17,39507.17,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),selling,CETA Wise!M17,149942.27,149942.27,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),cost_of_sales,CETA Wise!N17,1659444.9,1659444.9,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),net_sales,CETA Wise!O17,654552.0,654552.0,0.0,True
+Formulation - IV Fluids (Job Work) (3004 9085),margin,CETA Wise!P17,-1004892.9,-1004892.9,-0.0,True

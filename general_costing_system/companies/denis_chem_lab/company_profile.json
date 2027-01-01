@@ -1,0 +1,65 @@
+{
+  "company_id": "denis_chem_lab",
+  "company_name": "Denis Chem Lab Limited, Chhatral, Kalol",
+  "company_name_gu": "ડેનિસ કેમ લેબ લિમિટેડ, છત્રાલ, કલોલ",
+  "period_en": "Year not settled - the supplied files carry conflicting year labels (see REVIEW D-YR-01). Financial statements are as at 31 March 2018.",
+  "period_gu": "વર્ષ નક્કી થયું નથી - આપેલી ફાઇલોમાં વર્ષનાં લખાણ અલગ અલગ છે (REVIEW D-YR-01 જુઓ). નાણાકીય પત્રકો 31 માર્ચ 2018નાં છે.",
+  "financial_year": "NOT SETTLED (REVIEW)",
+  "industry": "pharmaceutical_formulations_iv_fluids",
+  "method": "department_allocation_formulation_costing",
+  "mapping": "mapping.json",
+  "data_dir": "data/company_source",
+  "knowledge_base": "knowledge_base",
+  "rules": "rules/company_rules.py",
+  "rule_catalogue": "rules/rules.json",
+  "missing_inputs": [
+    [
+      "The workings workbook that the annexure links to ('Denis Costing 16-17 KJM.xlsx', folder 'Denis Cost Audit 1617')",
+      "જોડાણ જે કાર્યપત્રક સાથે જોડાયેલું છે તે ('Denis Costing 16-17 KJM.xlsx', 'Denis Cost Audit 1617' ફોલ્ડર)",
+      "The annexure figures are cached values of links to that workbook. The supplied workings give different CETA Wise values, so the annexure cannot be rebuilt from the supplied workings.",
+      "જોડાણના આંકડા તે કાર્યપત્રકની લિંકના સાચવેલા આંકડા છે. આપેલા કાર્યપત્રકમાં CETA Wiseના આંકડા જુદા છે, તેથી આપેલા કાર્યપત્રકથી જોડાણ ફરી બનાવી શકાતું નથી."
+    ],
+    [
+      "Excise return summary 2016-17 ('Excise Return Summary 1617.xlsx'), linked from annexure B1 export sales",
+      "એક્સાઇઝ રિટર્ન સારાંશ 2016-17 ('Excise Return Summary 1617.xlsx'), જોડાણ B1ના નિકાસ વેચાણની લિંક",
+      "Needed to trace export quantity 4,484,369 bottles.",
+      "નિકાસનો જથ્થો 4,484,369 બોટલ ક્યાંથી આવ્યો તે તપાસવા જોઈએ."
+    ],
+    [
+      "Raw material consumption by material with quantity and rate, as used in annexure B2 (materials consumed)",
+      "જોડાણ B2માં વપરાયેલ કાચા માલની વિગત, જથ્થા અને ભાવ સાથે",
+      "Workings RM sheet lists material names but no quantities or amounts. Only CETA-wise totals are available.",
+      "કાર્યપત્રકના RM પત્રકમાં માલનાં નામ છે, પણ જથ્થો કે રકમ નથી. ફક્ત CETA પ્રમાણેનો કુલ આંકડો મળે છે."
+    ],
+    [
+      "Department-wise salary bases (the amounts typed in Control row 46) as a separate company input",
+      "વિભાગ પ્રમાણે પગારના આધાર (Controlની લીટી 46માં લખેલી રકમ) અલગ ઇનપુટ તરીકે",
+      "Salary allocation bases exist only inside the Control sheet formulas.",
+      "પગાર વહેંચણીના આધાર ફક્ત Control પત્રકનાં સૂત્રોમાં છે."
+    ],
+    [
+      "Packing material cost build-up inputs (bottle and hanger rates, packing weights) as separate company inputs",
+      "પૅકિંગ માલની પડતરના ઇનપુટ (બોટલ અને હૅંગરના ભાવ, પૅકિંગનું વજન) અલગ ઇનપુટ તરીકે",
+      "Packing rates per bottle by volume are taken from the Costing rate table (rows 4-12), which is calculated inside the workings.",
+      "કદ પ્રમાણે બોટલ દીઠ પૅકિંગ ભાવ Costingના ભાવ કોઠામાંથી (લીટી 4-12) લીધા છે, જે કાર્યપત્રકમાં જ ગણાય છે."
+    ],
+    [
+      "Standard raw material rates per litre by product, as a separate company input",
+      "ઉત્પાદન પ્રમાણે લિટર દીઠ કાચા માલના પ્રમાણિત ભાવ અલગ ઇનપુટ તરીકે",
+      "Standard rates are typed in Costing column AS and scaled to actual RM consumption.",
+      "પ્રમાણિત ભાવ Costingના AS ખાનામાં લખેલા છે અને ખરેખર વપરાયેલા કાચા માલ પ્રમાણે ગોઠવાય છે."
+    ],
+    [
+      "Explanation of the difference of Rs. 13,446,566.64 between Control net profit (C166) and profit before tax in the financial statements",
+      "Controlના ચોખ્ખા નફા (C166) અને નાણાકીય પત્રકના કર પહેલાંના નફા વચ્ચેના ₹13,446,566.64ના તફાવતની સમજૂતી",
+      "Control C169 itself shows this difference. The workings Reco does not explain it.",
+      "Control C169માં જ આ તફાવત બતાવ્યો છે. કાર્યપત્રકનું Reco તેની સમજૂતી આપતું નથી."
+    ],
+    [
+      "Decision on the reporting year of each file",
+      "દરેક ફાઇલના વર્ષ અંગે નિર્ણય",
+      "Year labels conflict across the files. No year was chosen by the agent.",
+      "ફાઇલોમાં વર્ષનાં લખાણ અલગ છે. Agentએ કોઈ વર્ષ પસંદ કર્યું નથી."
+    ]
+  ]
+}

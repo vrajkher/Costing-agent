@@ -230,6 +230,13 @@ def run(company_id, data_dir=None, out_dir=None):
     out_dir = out_dir or os.path.join(ROOT, "outputs", company_id)
     os.makedirs(out_dir, exist_ok=True)
 
+    # A method module may run the whole company flow itself (for a layout the shared
+    # Control-sheet flow below does not fit). It then writes its own outputs.
+    if hasattr(method, "run_company"):
+        return method.run_company(company_id=company_id, profile=profile, mapping=m, data_dir=data_dir,
+                                  out_dir=out_dir, rules_module=rules_mod, rule_engine=general_rules,
+                                  knowledge_used=knowledge_used(profile), root=ROOT)
+
     b = method.Books(data_dir, m)
     PRODUCTS = method.products(m)
     CENTRES = m["centres"]
@@ -314,11 +321,20 @@ if __name__ == "__main__":
     ap.add_argument("--out", default=None, help="output folder")
     a = ap.parse_args()
     res = run(a.company, a.data, a.out)
-    print(json.dumps({"company": res["company"], "status": res["status"], "rule_counts": res["rule_counts"],
-                      "control_differences": len(res["control_allocation_differences"]),
-                      "product_values_compared": res["product_comparison"]["values_compared"],
-                      "product_mismatches": len(res["product_comparison"]["mismatches"]),
-                      "cost_profit": round(res["totals"]["margin"], 2),
-                      "financial_profit_rebuilt": round(res["reconciliation"]["financial_profit_rebuilt"], 2),
-                      "knowledge_bases_used": res["knowledge_bases_used"],
-                      "rule_scope_counts": res["rule_scope_counts"]}, indent=1, ensure_ascii=False))
+    if "control_allocation_differences" in res:
+        summary = {"company": res["company"], "status": res["status"], "rule_counts": res["rule_counts"],
+                   "control_differences": len(res["control_allocation_differences"]),
+                   "product_values_compared": res["product_comparison"]["values_compared"],
+                   "product_mismatches": len(res["product_comparison"]["mismatches"]),
+                   "cost_profit": round(res["totals"]["margin"], 2),
+                   "financial_profit_rebuilt": round(res["reconciliation"]["financial_profit_rebuilt"], 2),
+                   "knowledge_bases_used": res["knowledge_bases_used"],
+                   "rule_scope_counts": res["rule_scope_counts"]}
+    else:
+        # a method that runs the whole company flow reports its own summary
+        summary = {k: res.get(k) for k in ("company", "status", "financial_year", "method", "rule_counts", "rule_scope",
+                                          "knowledge_used", "control_differences", "product_values_compared",
+                                          "product_mismatches", "ceta_values_compared", "ceta_mismatches")}
+        summary["cost_profit"] = round(res["totals"]["margin"], 2)
+        summary["financial_profit_rebuilt"] = round(res["reconciliation"]["financial_profit_rebuilt"], 2)
+    print(json.dumps(summary, indent=1, ensure_ascii=False))

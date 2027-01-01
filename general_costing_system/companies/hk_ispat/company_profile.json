@@ -1,0 +1,65 @@
+{
+  "company_id": "hk_ispat",
+  "company_name": "HK Ispat Private Limited, Godhra",
+  "company_name_gu": "એચ.કે. ઇસ્પાત પ્રાઇવેટ લિમિટેડ, ગોધરા",
+  "period_en": "Year not settled - most sheets and all input files say 1 April 2017 to 31 March 2018, but Proforma-C says 2015-16 and the annexure Part C sheets say 2013-14 and 2014-15 (see REVIEW H-YR-01). No year was chosen.",
+  "period_gu": "વર્ષ નક્કી થયું નથી - મોટા ભાગનાં પત્રક અને બધી input ફાઇલ 1 એપ્રિલ 2017થી 31 માર્ચ 2018 કહે છે, પણ Proforma-C 2015-16 કહે છે અને જોડાણનાં Part C પત્રક 2013-14 અને 2014-15 કહે છે (REVIEW H-YR-01 જુઓ). કોઈ વર્ષ પસંદ કર્યું નથી.",
+  "financial_year": "NOT SETTLED (REVIEW)",
+  "industry": "steel",
+  "method": "hk_sizewise_control_costing",
+  "mapping": "mapping.json",
+  "data_dir": "data/company_source",
+  "knowledge_base": "knowledge_base",
+  "rules": "rules/company_rules.py",
+  "rule_catalogue": "rules/rules.json",
+  "missing_inputs": [
+    [
+      "Trial balance and financial statements / profit and loss account",
+      "ટ્રાયલ બેલેન્સ અને નાણાકીય પત્રકો / નફા-નુકસાન ખાતું",
+      "The Control P&L column and the financial profit of Rs. 2,63,19,083.92 cannot be checked against the books.",
+      "Controlનું P&L ખાનું અને ₹2,63,19,083.92નો નાણાકીય નફો ચોપડા સાથે તપાસી શકાતાં નથી."
+    ],
+    [
+      "Size-wise sales and production records (production register, size-wise sales summary)",
+      "સાઇઝ પ્રમાણે વેચાણ અને ઉત્પાદનના રેકોર્ડ (ઉત્પાદન રજિસ્ટર, સાઇઝ પ્રમાણે વેચાણનો સારાંશ)",
+      "The sales ledgers have no product or size column. Size-wise production, opening and closing quantities are taken from the Qty sheet of the workings and compared with the Stock Summary.",
+      "વેચાણ ખાતાંમાં ઉત્પાદન કે સાઇઝનું ખાનું નથી. સાઇઝ પ્રમાણે ઉત્પાદન, શરૂઆત અને અંતિમ જથ્થો કાર્યપત્રકના Qty પત્રકમાંથી લીધો છે અને સ્ટોક સારાંશ સાથે સરખાવ્યો છે."
+    ],
+    [
+      "Previous year cost records for opening finished goods values at cost",
+      "શરૂઆતના તૈયાર માલની પડતર કિંમત માટે ગયા વર્ષના પડતર રેકોર્ડ",
+      "Opening finished goods values are typed in Costing column G (total Rs. 14,96,44,990.20).",
+      "શરૂઆતના તૈયાર માલની રકમ Costingના G ખાનામાં લખેલી છે (કુલ ₹14,96,44,990.20)."
+    ],
+    [
+      "Power units record and the basis of MT per hour by size",
+      "પાવર યુનિટનો રેકોર્ડ અને સાઇઝ પ્રમાણે કલાક દીઠ MTનો આધાર",
+      "Total units 1,03,45,260 and the 95% / 4% / 1% split, and MT per hour by size, are typed in the workings.",
+      "કુલ 1,03,45,260 યુનિટ, 95% / 4% / 1%ની વહેંચણી અને સાઇઝ પ્રમાણે કલાક દીઠ MT કાર્યપત્રકમાં લખેલાં છે."
+    ],
+    [
+      "Depreciation schedule",
+      "ઘસારાનું પત્રક",
+      "Depreciation by asset is typed in Control rows 66-75.",
+      "મિલકત પ્રમાણે ઘસારો Controlની લીટી 66-75માં લખેલો છે."
+    ],
+    [
+      "Excise records and GST returns",
+      "એક્સાઇઝ રેકોર્ડ અને GST રિટર્ન",
+      "B1 production as per excise records (TMT 16,429.775 MT, Round Bar 1,071.918 MT) cannot be traced to a source record.",
+      "B1નું એક્સાઇઝ રેકોર્ડ પ્રમાણેનું ઉત્પાદન (TMT 16,429.775 MT, Round Bar 1,071.918 MT) કોઈ મૂળ રેકોર્ડ સુધી તપાસી શકાતું નથી."
+    ],
+    [
+      "Annual report quantities",
+      "વાર્ષિક અહેવાલનો જથ્થો",
+      "B1 quotes annual report quantities (opening 5,096, production 69,680, sales 71,246, closing 3,530 MT). The annual report was not supplied.",
+      "B1 વાર્ષિક અહેવાલનો જથ્થો ટાંકે છે (શરૂઆત 5,096, ઉત્પાદન 69,680, વેચાણ 71,246, અંતિમ 3,530 MT). વાર્ષિક અહેવાલ મળ્યો નથી."
+    ],
+    [
+      "Decision on the reporting year of each file",
+      "દરેક ફાઇલના વર્ષ અંગે નિર્ણય",
+      "Year labels conflict across the files. No year was chosen by the agent.",
+      "ફાઇલોમાં વર્ષનાં લખાણ અલગ છે. Agentએ કોઈ વર્ષ પસંદ કર્યું નથી."
+    ]
+  ]
+}

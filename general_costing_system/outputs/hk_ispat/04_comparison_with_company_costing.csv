@@ -1,0 +1,320 @@
+product,field,cell,company,rebuilt,diff,match
+TMT Bars 6 MM,production,Costing!D7,326.715,326.715,0.0,True
+TMT Bars 6 MM,hours,Costing!E7,59.4027,59.4027,0.0,True
+TMT Bars 6 MM,rm_qty,Costing!F7,336.7251,336.7251,0.0,True
+TMT Bars 6 MM,rm_cost,Costing!G7,9985758.2293,9985758.2293,0.0,True
+TMT Bars 6 MM,rm_expenses,Costing!H7,0,0.0,0.0,True
+TMT Bars 6 MM,power_units,Costing!I7,58749.1677,58749.1677,0.0,True
+TMT Bars 6 MM,power,Costing!J7,429259.9525,429259.9525,0.0,True
+TMT Bars 6 MM,salaries,Costing!K7,21150.7278,21150.7278,0.0,True
+TMT Bars 6 MM,direct_expenses,Costing!L7,11108.1152,11108.1152,0.0,True
+TMT Bars 6 MM,stores,Costing!M7,249647.2458,249647.2458,0.0,True
+TMT Bars 6 MM,repairs,Costing!N7,0,0.0,0.0,True
+TMT Bars 6 MM,royalty,Costing!O7,0,0.0,0.0,True
+TMT Bars 6 MM,depreciation,Costing!P7,35415.0349,35415.0349,0.0,True
+TMT Bars 6 MM,production_oh,Costing!Q7,34706.4022,34706.4022,0.0,True
+TMT Bars 6 MM,scrap_credit,Costing!R7,-118864.7859,-118864.7859,-0.0,True
+TMT Bars 6 MM,cost_of_production,Costing!T7,10648180.9218,10648180.9218,0.0,True
+TMT Bars 6 MM,cost_of_production,Costing!E26,10648180.9218,10648180.9218,0.0,True
+TMT Bars 6 MM,opening_qty,Costing!F26,18.325,18.325,0.0,True
+TMT Bars 6 MM,opening_value,Costing!G26,550762.6002,550762.6002,0.0,True
+TMT Bars 6 MM,closing_qty,Costing!H26,2.475,2.475,0.0,True
+TMT Bars 6 MM,closing_value,Costing!I26,98059.865,98059.865,0.0,True
+TMT Bars 6 MM,sold_qty,Costing!J26,342.565,342.565,0.0,True
+TMT Bars 6 MM,cogs,Costing!K26,11100883.657,11100883.657,0.0,True
+TMT Bars 6 MM,admin,Costing!L26,15169.5788,15169.5788,0.0,True
+TMT Bars 6 MM,selling,Costing!M26,162087.0421,162087.0421,0.0,True
+TMT Bars 6 MM,finance,Costing!N26,84250.3122,84250.3122,0.0,True
+TMT Bars 6 MM,cost_of_sales,Costing!P26,11362390.5901,11362390.5901,0.0,True
+TMT Bars 6 MM,net_sales,Costing!R26,10669169.5034,10669169.5034,0.0,True
+TMT Bars 6 MM,margin,Costing!S26,-693221.0867,-693221.0867,-0.0,True
+TMT Bars 8 MM,production,Costing!D8,18555.865,18555.865,0.0,True
+TMT Bars 8 MM,hours,Costing!E8,3092.6442,3092.6442,0.0,True
+TMT Bars 8 MM,rm_qty,Costing!F8,19124.3919,19124.3919,0.0,True
+TMT Bars 8 MM,rm_cost,Costing!G8,567143784.7207,567143784.7207,0.0,True
+TMT Bars 8 MM,rm_expenses,Costing!H8,0,0.0,0.0,True
+TMT Bars 8 MM,power_units,Costing!I8,3058618.3333,3058618.3333,0.0,True
+TMT Bars 8 MM,power,Costing!J8,22348271.6861,22348271.6861,0.0,True
+TMT Bars 8 MM,salaries,Costing!K8,1101156.0916,1101156.0916,0.0,True
+TMT Bars 8 MM,direct_expenses,Costing!L8,578314.3199,578314.3199,0.0,True
+TMT Bars 8 MM,stores,Costing!M8,12997216.3573,12997216.3573,0.0,True
+TMT Bars 8 MM,repairs,Costing!N8,0,0.0,0.0,True
+TMT Bars 8 MM,royalty,Costing!O8,0,0.0,0.0,True
+TMT Bars 8 MM,depreciation,Costing!P8,1843789.0986,1843789.0986,0.0,True
+TMT Bars 8 MM,production_oh,Costing!Q8,1959732.551,1959732.551,0.0,True
+TMT Bars 8 MM,scrap_credit,Costing!R8,-6750957.0143,-6750957.0143,-0.0,True
+TMT Bars 8 MM,cost_of_production,Costing!T8,601221307.8108,601221307.8108,0.0,True
+TMT Bars 8 MM,cost_of_production,Costing!E27,601221307.8108,601221307.8108,0.0,True
+TMT Bars 8 MM,opening_qty,Costing!F27,801.638,801.638,0.0,True
+TMT Bars 8 MM,opening_value,Costing!G27,24002358.3302,24002358.3302,0.0,True
+TMT Bars 8 MM,closing_qty,Costing!H27,643.578,643.578,0.0,True
+TMT Bars 8 MM,closing_value,Costing!I27,25396863.0529,25396863.0529,0.0,True
+TMT Bars 8 MM,sold_qty,Costing!J27,18713.925,18713.925,0.0,True
+TMT Bars 8 MM,cogs,Costing!K27,599826803.0882,599826803.0882,0.0,True
+TMT Bars 8 MM,admin,Costing!L27,861560.2458,861560.2458,0.0,True
+TMT Bars 8 MM,selling,Costing!M27,8854625.398,8854625.398,0.0,True
+TMT Bars 8 MM,finance,Costing!N27,4552393.9368,4552393.9368,0.0,True
+TMT Bars 8 MM,cost_of_sales,Costing!P27,614095382.6688,614095382.6688,0.0,True
+TMT Bars 8 MM,net_sales,Costing!R27,637612510.0077,637612510.0077,0.0,True
+TMT Bars 8 MM,margin,Costing!S27,23517127.3389,23517127.3389,-0.0,True
+TMT Bars 10 MM,production,Costing!D9,16505.465,16505.465,0.0,True
+TMT Bars 10 MM,hours,Costing!E9,2539.3023,2539.3023,0.0,True
+TMT Bars 10 MM,rm_qty,Costing!F9,17011.1704,17011.1704,0.0,True
+TMT Bars 10 MM,rm_cost,Costing!G9,504475102.0055,504475102.0055,0.0,True
+TMT Bars 10 MM,rm_expenses,Costing!H9,0,0.0,0.0,True
+TMT Bars 10 MM,power_units,Costing!I9,2511364.4421,2511364.4421,0.0,True
+TMT Bars 10 MM,power,Costing!J9,18349675.8137,18349675.8137,0.0,True
+TMT Bars 10 MM,salaries,Costing!K9,904135.1199,904135.1199,0.0,True
+TMT Bars 10 MM,direct_expenses,Costing!L9,474841.2064,474841.2064,0.0,True
+TMT Bars 10 MM,stores,Costing!M9,10671729.3394,10671729.3394,0.0,True
+TMT Bars 10 MM,repairs,Costing!N9,0,0.0,0.0,True
+TMT Bars 10 MM,royalty,Costing!O9,0,0.0,0.0,True
+TMT Bars 10 MM,depreciation,Costing!P9,1513894.797,1513894.797,0.0,True
+TMT Bars 10 MM,production_oh,Costing!Q9,1734584.1359,1734584.1359,0.0,True
+TMT Bars 10 MM,scrap_credit,Costing!R9,-6004984.6621,-6004984.6621,-0.0,True
+TMT Bars 10 MM,cost_of_production,Costing!T9,532118977.7557,532118977.7557,0.0,True
+TMT Bars 10 MM,cost_of_production,Costing!E28,532118977.7557,532118977.7557,0.0,True
+TMT Bars 10 MM,opening_qty,Costing!F28,826.48,826.48,0.0,True
+TMT Bars 10 MM,opening_value,Costing!G28,24647597.8747,24647597.8747,0.0,True
+TMT Bars 10 MM,closing_qty,Costing!H28,483.655,483.655,0.0,True
+TMT Bars 10 MM,closing_value,Costing!I28,19001318.3389,19001318.3389,0.0,True
+TMT Bars 10 MM,sold_qty,Costing!J28,16848.29,16848.29,0.0,True
+TMT Bars 10 MM,cogs,Costing!K28,537765257.2915,537765257.2915,0.0,True
+TMT Bars 10 MM,admin,Costing!L28,766358.9103,766358.9103,0.0,True
+TMT Bars 10 MM,selling,Costing!M28,7971887.0599,7971887.0599,0.0,True
+TMT Bars 10 MM,finance,Costing!N28,4081376.9643,4081376.9643,0.0,True
+TMT Bars 10 MM,cost_of_sales,Costing!P28,550584880.2261,550584880.2261,0.0,True
+TMT Bars 10 MM,net_sales,Costing!R28,553422392.0969,553422392.0969,0.0,True
+TMT Bars 10 MM,margin,Costing!S28,2837511.8709,2837511.8709,-0.0,True
+TMT Bars 12 MM,production,Costing!D10,12726.375,12726.375,0.0,True
+TMT Bars 12 MM,hours,Costing!E10,1818.0536,1818.0536,0.0,True
+TMT Bars 12 MM,rm_qty,Costing!F10,13116.2941,13116.2941,0.0,True
+TMT Bars 12 MM,rm_cost,Costing!G10,388970521.3568,388970521.3568,0.0,True
+TMT Bars 12 MM,rm_expenses,Costing!H10,0,0.0,0.0,True
+TMT Bars 12 MM,power_units,Costing!I10,1798051.0155,1798051.0155,0.0,True
+TMT Bars 12 MM,power,Costing!J10,13137740.0582,13137740.0582,0.0,True
+TMT Bars 12 MM,salaries,Costing!K10,647329.8114,647329.8114,0.0,True
+TMT Bars 12 MM,direct_expenses,Costing!L10,339970.0573,339970.0573,0.0,True
+TMT Bars 12 MM,stores,Costing!M10,7640593.0794,7640593.0794,0.0,True
+TMT Bars 12 MM,repairs,Costing!N10,0,0.0,0.0,True
+TMT Bars 12 MM,royalty,Costing!O10,0,0.0,0.0,True
+TMT Bars 12 MM,depreciation,Costing!P10,1083896.8776,1083896.8776,0.0,True
+TMT Bars 12 MM,production_oh,Costing!Q10,1331749.95,1331749.95,0.0,True
+TMT Bars 12 MM,scrap_credit,Costing!R10,-4630083.8346,-4630083.8346,-0.0,True
+TMT Bars 12 MM,cost_of_production,Costing!T10,408521717.3561,408521717.3561,0.0,True
+TMT Bars 12 MM,cost_of_production,Costing!E29,408521717.3561,408521717.3561,0.0,True
+TMT Bars 12 MM,opening_qty,Costing!F29,928.39,928.39,0.0,True
+TMT Bars 12 MM,opening_value,Costing!G29,27600214.5148,27600214.5148,0.0,True
+TMT Bars 12 MM,closing_qty,Costing!H29,670.743,670.743,0.0,True
+TMT Bars 12 MM,closing_value,Costing!I29,26227647.6241,26227647.6241,0.0,True
+TMT Bars 12 MM,sold_qty,Costing!J29,12984.022,12984.022,0.0,True
+TMT Bars 12 MM,cogs,Costing!K29,409894284.2467,409894284.2467,0.0,True
+TMT Bars 12 MM,admin,Costing!L29,590893.433,590893.433,0.0,True
+TMT Bars 12 MM,selling,Costing!M29,6143481.4434,6143481.4434,0.0,True
+TMT Bars 12 MM,finance,Costing!N29,3110898.4206,3110898.4206,0.0,True
+TMT Bars 12 MM,cost_of_sales,Costing!P29,419739557.5437,419739557.5437,0.0,True
+TMT Bars 12 MM,net_sales,Costing!R29,417243697.7214,417243697.7214,0.0,True
+TMT Bars 12 MM,margin,Costing!S29,-2495859.8222,-2495859.8222,-0.0,True
+TMT Bars 16 MM,production,Costing!D11,11164.535,11164.535,0.0,True
+TMT Bars 16 MM,hours,Costing!E11,1395.5669,1395.5669,0.0,True
+TMT Bars 16 MM,rm_qty,Costing!F11,11506.6014,11506.6014,0.0,True
+TMT Bars 16 MM,rm_cost,Costing!G11,341234247.7458,341234247.7458,0.0,True
+TMT Bars 16 MM,rm_expenses,Costing!H11,0,0.0,0.0,True
+TMT Bars 16 MM,power_units,Costing!I11,1380212.5945,1380212.5945,0.0,True
+TMT Bars 16 MM,power,Costing!J11,10084738.4949,10084738.4949,0.0,True
+TMT Bars 16 MM,salaries,Costing!K11,496900.6723,496900.6723,0.0,True
+TMT Bars 16 MM,direct_expenses,Costing!L11,260966.4302,260966.4302,0.0,True
+TMT Bars 16 MM,stores,Costing!M11,5865040.9287,5865040.9287,0.0,True
+TMT Bars 16 MM,repairs,Costing!N11,0,0.0,0.0,True
+TMT Bars 16 MM,royalty,Costing!O11,0,0.0,0.0,True
+TMT Bars 16 MM,depreciation,Costing!P11,832016.5049,832016.5049,0.0,True
+TMT Bars 16 MM,production_oh,Costing!Q11,1160208.5336,1160208.5336,0.0,True
+TMT Bars 16 MM,scrap_credit,Costing!R11,-4061858.3866,-4061858.3866,-0.0,True
+TMT Bars 16 MM,cost_of_production,Costing!T11,355872260.9239,355872260.9239,0.0,True
+TMT Bars 16 MM,cost_of_production,Costing!E30,355872260.9239,355872260.9239,0.0,True
+TMT Bars 16 MM,opening_qty,Costing!F30,862.358,862.358,0.0,True
+TMT Bars 16 MM,opening_value,Costing!G30,25484262.614,25484262.614,0.0,True
+TMT Bars 16 MM,closing_qty,Costing!H30,469.808,469.808,0.0,True
+TMT Bars 16 MM,closing_value,Costing!I30,18262307.6499,18262307.6499,0.0,True
+TMT Bars 16 MM,sold_qty,Costing!J30,11557.085,11557.085,0.0,True
+TMT Bars 16 MM,cogs,Costing!K30,363094215.8879,363094215.8879,0.0,True
+TMT Bars 16 MM,admin,Costing!L30,518376.2394,518376.2394,0.0,True
+TMT Bars 16 MM,selling,Costing!M30,5468316.1533,5468316.1533,0.0,True
+TMT Bars 16 MM,finance,Costing!N30,2755708.6452,2755708.6452,-0.0,True
+TMT Bars 16 MM,cost_of_sales,Costing!P30,371836616.9258,371836616.9258,0.0,True
+TMT Bars 16 MM,net_sales,Costing!R30,371284069.7578,371284069.7578,0.0,True
+TMT Bars 16 MM,margin,Costing!S30,-552547.1681,-552547.1681,-0.0,True
+TMT Bars 20 MM,production,Costing!D12,4803.8,4803.8,0.0,True
+TMT Bars 20 MM,hours,Costing!E12,533.7556,533.7556,0.0,True
+TMT Bars 20 MM,rm_qty,Costing!F12,4950.982,4950.982,0.0,True
+TMT Bars 20 MM,rm_cost,Costing!G12,146823945.5849,146823945.5849,0.0,True
+TMT Bars 20 MM,rm_expenses,Costing!H12,0,0.0,0.0,True
+TMT Bars 20 MM,power_units,Costing!I12,527883.0799,527883.0799,0.0,True
+TMT Bars 20 MM,power,Costing!J12,3857060.0194,3857060.0194,0.0,True
+TMT Bars 20 MM,salaries,Costing!K12,190047.1408,190047.1408,0.0,True
+TMT Bars 20 MM,direct_expenses,Costing!L12,99810.539,99810.539,0.0,True
+TMT Bars 20 MM,stores,Costing!M12,2243173.176,2243173.176,0.0,True
+TMT Bars 20 MM,repairs,Costing!N12,0,0.0,0.0,True
+TMT Bars 20 MM,royalty,Costing!O12,0,0.0,0.0,True
+TMT Bars 20 MM,depreciation,Costing!P12,318217.2347,318217.2347,0.0,True
+TMT Bars 20 MM,production_oh,Costing!Q12,496494.9389,496494.9389,0.0,True
+TMT Bars 20 MM,scrap_credit,Costing!R12,-1747708.7328,-1747708.7328,-0.0,True
+TMT Bars 20 MM,cost_of_production,Costing!T12,152281039.9009,152281039.9009,0.0,True
+TMT Bars 20 MM,cost_of_production,Costing!E31,152281039.9009,152281039.9009,0.0,True
+TMT Bars 20 MM,opening_qty,Costing!F31,766.573,766.573,0.0,True
+TMT Bars 20 MM,opening_value,Costing!G31,23077048.5944,23077048.5944,0.0,True
+TMT Bars 20 MM,closing_qty,Costing!H31,672.728,672.728,0.0,True
+TMT Bars 20 MM,closing_value,Costing!I31,25996697.5099,25996697.5099,0.0,True
+TMT Bars 20 MM,sold_qty,Costing!J31,4897.645,4897.645,0.0,True
+TMT Bars 20 MM,cogs,Costing!K31,149361390.9854,149361390.9854,0.0,True
+TMT Bars 20 MM,admin,Costing!L31,223043.394,223043.394,0.0,True
+TMT Bars 20 MM,selling,Costing!M31,2317355.2212,2317355.2212,0.0,True
+TMT Bars 20 MM,finance,Costing!N31,1133580.3722,1133580.3722,0.0,True
+TMT Bars 20 MM,cost_of_sales,Costing!P31,153035369.9728,153035369.9728,0.0,True
+TMT Bars 20 MM,net_sales,Costing!R31,156410228.9482,156410228.9482,0.0,True
+TMT Bars 20 MM,margin,Costing!S31,3374858.9754,3374858.9754,-0.0,True
+TMT Bars 25 MM,production,Costing!D13,2176.62,2176.62,0.0,True
+TMT Bars 25 MM,hours,Costing!E13,217.662,217.662,0.0,True
+TMT Bars 25 MM,rm_qty,Costing!F13,2243.3087,2243.3087,0.0,True
+TMT Bars 25 MM,rm_cost,Costing!G13,66526486.6229,66526486.6229,0.0,True
+TMT Bars 25 MM,rm_expenses,Costing!H13,0,0.0,0.0,True
+TMT Bars 25 MM,power_units,Costing!I13,215267.2431,215267.2431,0.0,True
+TMT Bars 25 MM,power,Costing!J13,1572883.6716,1572883.6716,0.0,True
+TMT Bars 25 MM,salaries,Costing!K13,77499.9723,77499.9723,0.0,True
+TMT Bars 25 MM,direct_expenses,Costing!L13,40702.0804,40702.0804,0.0,True
+TMT Bars 25 MM,stores,Costing!M13,914751.2466,914751.2466,0.0,True
+TMT Bars 25 MM,repairs,Costing!N13,0,0.0,0.0,True
+TMT Bars 25 MM,royalty,Costing!O13,0,0.0,0.0,True
+TMT Bars 25 MM,depreciation,Costing!P13,129766.8924,129766.8924,0.0,True
+TMT Bars 25 MM,production_oh,Costing!Q13,223980.8025,223980.8025,0.0,True
+TMT Bars 25 MM,scrap_credit,Costing!R13,-791893.4556,-791893.4556,-0.0,True
+TMT Bars 25 MM,cost_of_production,Costing!T13,68694177.833,68694177.833,0.0,True
+TMT Bars 25 MM,cost_of_production,Costing!E32,68694177.833,68694177.833,0.0,True
+TMT Bars 25 MM,opening_qty,Costing!F32,711.275,711.275,0.0,True
+TMT Bars 25 MM,opening_value,Costing!G32,20905321.1189,20905321.1189,0.0,True
+TMT Bars 25 MM,closing_qty,Costing!H32,495.915,495.915,0.0,True
+TMT Bars 25 MM,closing_value,Costing!I32,18938542.5631,18938542.5631,0.0,True
+TMT Bars 25 MM,sold_qty,Costing!J32,2391.98,2391.98,0.0,True
+TMT Bars 25 MM,cogs,Costing!K32,70660956.3888,70660956.3888,0.0,True
+TMT Bars 25 MM,admin,Costing!L32,101061.8078,101061.8078,0.0,True
+TMT Bars 25 MM,selling,Costing!M32,1131782.1814,1131782.1814,0.0,True
+TMT Bars 25 MM,finance,Costing!N32,536282.3198,536282.3198,-0.0,True
+TMT Bars 25 MM,cost_of_sales,Costing!P32,72430082.6978,72430082.6978,0.0,True
+TMT Bars 25 MM,net_sales,Costing!R32,78049412.0891,78049412.0891,0.0,True
+TMT Bars 25 MM,margin,Costing!S32,5619329.3913,5619329.3913,0.0,True
+TMT Bars 28 MM,production,Costing!D14,0,0.0,0.0,True
+TMT Bars 28 MM,hours,Costing!E14,0,0.0,0.0,True
+TMT Bars 28 MM,rm_qty,Costing!F14,0,0.0,0.0,True
+TMT Bars 28 MM,rm_cost,Costing!G14,0,0.0,0.0,True
+TMT Bars 28 MM,rm_expenses,Costing!H14,0,0.0,0.0,True
+TMT Bars 28 MM,power_units,Costing!I14,0,0.0,0.0,True
+TMT Bars 28 MM,power,Costing!J14,0,0.0,0.0,True
+TMT Bars 28 MM,salaries,Costing!K14,0,0.0,0.0,True
+TMT Bars 28 MM,direct_expenses,Costing!L14,0,0.0,0.0,True
+TMT Bars 28 MM,stores,Costing!M14,0,0.0,0.0,True
+TMT Bars 28 MM,repairs,Costing!N14,0,0.0,0.0,True
+TMT Bars 28 MM,royalty,Costing!O14,0,0.0,0.0,True
+TMT Bars 28 MM,depreciation,Costing!P14,0,0.0,0.0,True
+TMT Bars 28 MM,production_oh,Costing!Q14,0,0.0,0.0,True
+TMT Bars 28 MM,scrap_credit,Costing!R14,0,-0.0,0.0,True
+TMT Bars 28 MM,cost_of_production,Costing!T14,0,0.0,0.0,True
+TMT Bars 28 MM,cost_of_production,Costing!E33,0,0.0,0.0,True
+TMT Bars 28 MM,opening_qty,Costing!F33,5.248,5.248,0.0,True
+TMT Bars 28 MM,opening_value,Costing!G33,339967.8325,339967.8325,0.0,True
+TMT Bars 28 MM,closing_qty,Costing!H33,0,0.0,0.0,True
+TMT Bars 28 MM,closing_value,Costing!I33,0,0.0,0.0,True
+TMT Bars 28 MM,sold_qty,Costing!J33,5.248,5.248,0.0,True
+TMT Bars 28 MM,cogs,Costing!K33,339967.8325,339967.8325,0.0,True
+TMT Bars 28 MM,admin,Costing!L33,0,0.0,0.0,True
+TMT Bars 28 MM,selling,Costing!M33,2483.1282,2483.1282,0.0,True
+TMT Bars 28 MM,finance,Costing!N33,2580.1906,2580.1906,-0.0,True
+TMT Bars 28 MM,cost_of_sales,Costing!P33,345031.1512,345031.1512,0.0,True
+TMT Bars 28 MM,net_sales,Costing!R33,141315.9554,141315.9554,0.0,True
+TMT Bars 28 MM,margin,Costing!S33,-203715.1958,-203715.1958,0.0,True
+TMT Bars 32 MM,production,Costing!D15,531.665,531.665,0.0,True
+TMT Bars 32 MM,hours,Costing!E15,53.1665,53.1665,0.0,True
+TMT Bars 32 MM,rm_qty,Costing!F15,547.9545,547.9545,0.0,True
+TMT Bars 32 MM,rm_cost,Costing!G15,16249875.7295,16249875.7295,0.0,True
+TMT Bars 32 MM,rm_expenses,Costing!H15,0,0.0,0.0,True
+TMT Bars 32 MM,power_units,Costing!I15,52581.5525,52581.5525,0.0,True
+TMT Bars 32 MM,power,Costing!J15,384195.3107,384195.3107,0.0,True
+TMT Bars 32 MM,salaries,Costing!K15,18930.2785,18930.2785,0.0,True
+TMT Bars 32 MM,direct_expenses,Costing!L15,9941.9612,9941.9612,0.0,True
+TMT Bars 32 MM,stores,Costing!M15,223438.736,223438.736,0.0,True
+TMT Bars 32 MM,repairs,Costing!N15,0,0.0,0.0,True
+TMT Bars 32 MM,royalty,Costing!O15,0,0.0,0.0,True
+TMT Bars 32 MM,depreciation,Costing!P15,31697.0876,31697.0876,0.0,True
+TMT Bars 32 MM,production_oh,Costing!Q15,54709.9417,54709.9417,0.0,True
+TMT Bars 32 MM,scrap_credit,Costing!R15,-193429.2775,-193429.2775,-0.0,True
+TMT Bars 32 MM,cost_of_production,Costing!T15,16779359.7677,16779359.7677,0.0,True
+TMT Bars 32 MM,cost_of_production,Costing!E34,16779359.7677,16779359.7677,0.0,True
+TMT Bars 32 MM,opening_qty,Costing!F34,96.653,96.653,0.0,True
+TMT Bars 32 MM,opening_value,Costing!G34,3012091.6308,3012091.6308,0.0,True
+TMT Bars 32 MM,closing_qty,Costing!H34,26.138,26.138,0.0,True
+TMT Bars 32 MM,closing_value,Costing!I34,1010555.3159,1010555.3159,0.0,True
+TMT Bars 32 MM,sold_qty,Costing!J34,602.18,602.18,0.0,True
+TMT Bars 32 MM,cogs,Costing!K34,18780896.0826,18780896.0826,0.0,True
+TMT Bars 32 MM,admin,Costing!L34,24685.5336,24685.5336,0.0,True
+TMT Bars 32 MM,selling,Costing!M34,284925.7076,284925.7076,0.0,True
+TMT Bars 32 MM,finance,Costing!N34,142537.8743,142537.8743,0.0,True
+TMT Bars 32 MM,cost_of_sales,Costing!P34,19233045.198,19233045.198,0.0,True
+TMT Bars 32 MM,net_sales,Costing!R34,20100466.4931,20100466.4931,0.0,True
+TMT Bars 32 MM,margin,Costing!S34,867421.2951,867421.2951,-0.0,True
+Round Bar,production,Costing!D16,1138.878,1138.878,0.0,True
+Round Bar,hours,Costing!E16,227.7756,227.7756,0.0,True
+Round Bar,rm_qty,Costing!F16,1173.7717,1173.7717,0.0,True
+Round Bar,rm_cost,Costing!G16,34808810.0046,34808810.0046,0.0,True
+Round Bar,rm_expenses,Costing!H16,0,0.0,0.0,True
+Round Bar,power_units,Costing!I16,225269.5714,225269.5714,0.0,True
+Round Bar,power,Costing!J16,1645967.2429,1645967.2429,0.0,True
+Round Bar,salaries,Costing!K16,81100.9854,81100.9854,0.0,True
+Round Bar,direct_expenses,Costing!L16,42593.2904,42593.2904,0.0,True
+Round Bar,stores,Costing!M16,957254.8908,957254.8908,0.0,True
+Round Bar,repairs,Costing!N16,0,0.0,0.0,True
+Round Bar,royalty,Costing!O16,0,0.0,0.0,True
+Round Bar,depreciation,Costing!P16,135796.4724,135796.4724,0.0,True
+Round Bar,production_oh,Costing!Q16,121822.7441,121822.7441,0.0,True
+Round Bar,scrap_credit,Costing!R16,-414344.2746,-414344.2746,-0.0,True
+Round Bar,cost_of_production,Costing!T16,37379001.356,37379001.356,0.0,True
+Round Bar,cost_of_production,Costing!E35,37379001.356,37379001.356,0.0,True
+Round Bar,opening_qty,Costing!F35,0.912,0.912,0.0,True
+Round Bar,opening_value,Costing!G35,25365.0941,25365.0941,0.0,True
+Round Bar,closing_qty,Costing!H35,0,0.0,0.0,True
+Round Bar,closing_value,Costing!I35,0,0.0,0.0,True
+Round Bar,sold_qty,Costing!J35,1139.79,1139.79,0.0,True
+Round Bar,cogs,Costing!K35,37404366.4501,37404366.4501,0.0,True
+Round Bar,admin,Costing!L35,52878.8073,52878.8073,0.0,True
+Round Bar,selling,Costing!M35,539299.665,539299.665,0.0,True
+Round Bar,finance,Costing!N35,283880.9639,283880.9639,0.0,True
+Round Bar,cost_of_sales,Costing!P35,38280425.8863,38280425.8863,0.0,True
+Round Bar,net_sales,Costing!R35,34658672.4128,34658672.4128,0.0,True
+Round Bar,margin,Costing!S35,-3621753.4734,-3621753.4734,-0.0,True
+TOTAL,production,Costing!D18,67929.918,67929.918,-0.0,True
+TOTAL,hours,Costing!E18,9937.3293,9937.3293,0.0,True
+TOTAL,rm_qty,Costing!F18,70011.2,70011.2,0.0,True
+TOTAL,rm_cost,Costing!G18,2076218532.0,2076218532.0,0.0,True
+TOTAL,rm_expenses,Costing!H18,0,0.0,0.0,True
+TOTAL,power_units,Costing!I18,9827997.0,9827997.0,0.0,True
+TOTAL,power,Costing!J18,71809792.25,71809792.25,0.0,True
+TOTAL,salaries,Costing!K18,3538250.8,3538250.8,-0.0,True
+TOTAL,direct_expenses,Costing!L18,1858248.0,1858248.0,0.0,True
+TOTAL,stores,Costing!M18,41762845.0,41762845.0,0.0,True
+TOTAL,repairs,Costing!N18,0,0.0,0.0,True
+TOTAL,royalty,Costing!O18,0,0.0,0.0,True
+TOTAL,depreciation,Costing!P18,5924490,5924490.0,0.0,True
+TOTAL,production_oh,Costing!Q18,7117990.0,7117990.0,0.0,True
+TOTAL,scrap_credit,Costing!R18,-24714124.4241,-24714124.4241,-0.0,True
+TOTAL,cost_of_production,Costing!T18,2183516023.6259,2183516023.6259,0.0,True
+TOTAL,cost_of_production,Costing!E38,2183516023.6259,2183516023.6259,0.0,True
+TOTAL,opening_qty,Costing!F38,5017.852,5017.852,0.0,True
+TOTAL,opening_value,Costing!G38,149644990.2045,149644990.2045,0.0,True
+TOTAL,closing_qty,Costing!H38,3465.04,3465.04,0.0,True
+TOTAL,closing_value,Costing!I38,134931991.9197,134931991.9197,0.0,True
+TOTAL,sold_qty,Costing!J38,69482.73,69482.73,-0.0,True
+TOTAL,cogs,Costing!K38,2198229021.9107,2198229021.9107,0.0,True
+TOTAL,admin,Costing!L38,3154027.95,3154027.95,0.0,True
+TOTAL,selling,Costing!M38,32876243.0,32876243.0,0.0,True
+TOTAL,finance,Costing!N38,16683490.0,16683490.0,-0.0,True
+TOTAL,cost_of_sales,Costing!P38,2250942782.8607,2250942782.8607,0.0,True
+TOTAL,net_sales,Costing!R38,2279591934.9859,2279591934.9859,0.0,True
+TOTAL,margin,Costing!S38,28649152.1253,28649152.1253,-0.0,True

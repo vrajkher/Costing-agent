@@ -1,0 +1,1165 @@
+{
+  "_about": "Company mapping for HK Ispat Private Limited, Godhra. Every file name, sheet name, cell, row, column, product and allocation basis that the calculation uses is listed here. The method module specialist_costing_agent/methods/hk_sizewise_control_costing.py reads these values; it does not contain them. Draft for CMA review.",
+  "files": {
+    "annexure": "01_cost_audit_annexure.xlsx",
+    "policy_xls": "02_annexure_a1_a2_a3_policy.xls",
+    "policy": "02_annexure_a1_a2_a3_policy_converted.xlsx",
+    "workings": "03_costing_workings.xlsx",
+    "cra3": "04_cost_audit_report_cra3.doc",
+    "sales_gst_register": "05_input_sales_gst_register.xlsx",
+    "rm_purchase_gst": "06_input_raw_material_purchase_gst_18.xlsx",
+    "sales_gst_ledger": "07_input_sales_gst_18_ledger.xlsx",
+    "stock_summary": "08_input_stock_summary.xlsx",
+    "sales_interstate": "09_input_sales_inter_state_18.xlsx",
+    "purchase_register": "10_input_purchase_register.xlsx",
+    "sales_4pct": "11_input_sales_4pct.xlsx",
+    "rm_purchase_apr_jun": "12_input_raw_material_purchase_apr_jun.xlsx"
+  },
+  "file_roles": {
+    "annexure": "output",
+    "policy_xls": "output",
+    "policy": "output (converted copy of the .xls)",
+    "workings": "output",
+    "cra3": "output",
+    "sales_gst_register": "input",
+    "rm_purchase_gst": "input",
+    "sales_gst_ledger": "input",
+    "stock_summary": "input",
+    "sales_interstate": "input",
+    "purchase_register": "input",
+    "sales_4pct": "input",
+    "rm_purchase_apr_jun": "input"
+  },
+  "sheets": {
+    "qty": "Qty",
+    "control": "Control",
+    "costing": "Costing",
+    "reco": "Reco",
+    "proforma_a": "Proforma-A",
+    "proforma_bc": "Proforma-B,C",
+    "a4": "A4",
+    "b1": "B1",
+    "b2_tmt": "B2 TMT",
+    "b2_round": "B2 Round",
+    "d1": "D1",
+    "d2": "D2",
+    "d5": "D5",
+    "d6": "D6",
+    "policy_a1": "A1",
+    "policy_a2": "A2",
+    "policy_a3": "A3",
+    "stock_summary": "Stock Summary"
+  },
+  "centres": [
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K"
+  ],
+  "centre_names": {
+    "D": "Items not relating to costing",
+    "E": "Direct treatment",
+    "F": "Manufacturing expenses",
+    "G": "Plant overheads",
+    "H": "Power expenses",
+    "I": "Administrative overheads",
+    "J": "Selling and distribution overheads",
+    "K": "Financial overheads"
+  },
+  "control": {
+    "pnl_col": "C",
+    "label_col": "B",
+    "check_col": "L",
+    "rows": [
+      {
+        "row": 10,
+        "alloc": {
+          "E": "rest"
+        }
+      },
+      {
+        "row": 11,
+        "alloc": {
+          "E": "rest"
+        }
+      },
+      {
+        "row": 12,
+        "alloc": {
+          "E": "rest"
+        }
+      },
+      {
+        "row": 16,
+        "alloc": {
+          "F": "rest"
+        }
+      },
+      {
+        "row": 17,
+        "alloc": {
+          "F": "rest"
+        }
+      },
+      {
+        "row": 18,
+        "alloc": {
+          "F": "rest"
+        }
+      },
+      {
+        "row": 21,
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 24,
+        "alloc": {
+          "H": "rest"
+        }
+      },
+      {
+        "row": 25,
+        "alloc": {
+          "F": "rest"
+        }
+      },
+      {
+        "row": 26,
+        "alloc": {
+          "D": {
+            "given": "D26"
+          },
+          "E": {
+            "given": "E26"
+          },
+          "F": {
+            "given": "F26"
+          }
+        },
+        "note": "Freight inward split typed in D26 and F26"
+      },
+      {
+        "row": 27,
+        "alloc": {
+          "G": "rest"
+        }
+      },
+      {
+        "row": 28,
+        "alloc": {
+          "E": "rest"
+        }
+      },
+      {
+        "row": 29,
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 30,
+        "alloc": {
+          "F": "rest",
+          "G": {
+            "given": "G30"
+          }
+        }
+      },
+      {
+        "row": 39,
+        "alloc": {
+          "D": "rest"
+        },
+        "note": "Opening stock sub total, not for costing"
+      },
+      {
+        "row": 45,
+        "alloc": {
+          "D": "rest"
+        },
+        "note": "Closing stock sub total (negative), not for costing"
+      },
+      {
+        "row": 49,
+        "alloc": {
+          "F": {
+            "share": 0.82
+          },
+          "G": {
+            "share": 0.12
+          },
+          "I": {
+            "share": 0.06
+          },
+          "J": {
+            "given": "J49"
+          }
+        }
+      },
+      {
+        "row": 50,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 51,
+        "alloc": {
+          "ratio_of_row": 49
+        }
+      },
+      {
+        "row": 52,
+        "alloc": {
+          "ratio_of_row": 49
+        }
+      },
+      {
+        "row": 56,
+        "alloc": {
+          "K": "rest"
+        }
+      },
+      {
+        "row": 57,
+        "alloc": {
+          "K": "rest"
+        }
+      },
+      {
+        "row": 58,
+        "alloc": {
+          "K": "rest"
+        }
+      },
+      {
+        "row": 59,
+        "alloc": {
+          "D": {
+            "given": "D59"
+          },
+          "K": "rest"
+        },
+        "note": "D59 typed 0, so interest on income tax stays in financial overheads"
+      },
+      {
+        "row": 60,
+        "alloc": {
+          "K": "rest"
+        }
+      },
+      {
+        "row": 61,
+        "alloc": {
+          "K": "rest"
+        }
+      },
+      {
+        "row": 62,
+        "alloc": {
+          "K": "rest"
+        }
+      },
+      {
+        "row": 66,
+        "alloc": {
+          "G": "rest"
+        }
+      },
+      {
+        "row": 67,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 68,
+        "alloc": {
+          "H": "rest"
+        }
+      },
+      {
+        "row": 69,
+        "alloc": {
+          "G": "rest"
+        }
+      },
+      {
+        "row": 70,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 71,
+        "alloc": {
+          "F": "rest"
+        }
+      },
+      {
+        "row": 72,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 73,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 74,
+        "alloc": {
+          "G": "rest"
+        }
+      },
+      {
+        "row": 75,
+        "alloc": {
+          "G": "rest"
+        }
+      },
+      {
+        "row": 79,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 80,
+        "alloc": {
+          "J": "rest"
+        }
+      },
+      {
+        "row": 81,
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 82,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 83,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 84,
+        "alloc": {
+          "I": {
+            "given": "I84"
+          },
+          "G": "rest"
+        }
+      },
+      {
+        "row": 85,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 86,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 87,
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 88,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 89,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 90,
+        "alloc": {
+          "G": "rest"
+        }
+      },
+      {
+        "row": 91,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 92,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 93,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 94,
+        "alloc": {
+          "I": "rest"
+        }
+      },
+      {
+        "row": 95,
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 96,
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 97,
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 98,
+        "alloc": {
+          "G": "rest"
+        }
+      },
+      {
+        "row": 102,
+        "alloc": {
+          "F": "rest",
+          "J": {
+            "given": "J102"
+          }
+        }
+      },
+      {
+        "row": 103,
+        "alloc": {
+          "J": "rest"
+        }
+      },
+      {
+        "row": 104,
+        "alloc": {
+          "J": "rest"
+        }
+      },
+      {
+        "row": 105,
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 106,
+        "alloc": {
+          "J": "rest"
+        }
+      },
+      {
+        "row": 107,
+        "alloc": {
+          "J": "rest"
+        }
+      },
+      {
+        "row": 108,
+        "alloc": {
+          "J": "rest"
+        }
+      },
+      {
+        "row": 115,
+        "side": "income",
+        "alloc": {
+          "E": "rest"
+        }
+      },
+      {
+        "row": 116,
+        "side": "income",
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 119,
+        "side": "income",
+        "alloc": {
+          "K": "rest"
+        }
+      },
+      {
+        "row": 120,
+        "side": "income",
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 121,
+        "side": "income",
+        "alloc": {
+          "D": "rest"
+        }
+      },
+      {
+        "row": 122,
+        "side": "income",
+        "alloc": {
+          "D": "rest"
+        }
+      }
+    ],
+    "subtotals": [
+      {
+        "row": 13,
+        "members": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "row": 19,
+        "members": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "row": 31,
+        "members": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      },
+      {
+        "row": 46,
+        "members": [
+          39,
+          45
+        ]
+      },
+      {
+        "row": 53,
+        "members": [
+          49,
+          50,
+          51,
+          52
+        ]
+      },
+      {
+        "row": 63,
+        "members": [
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ]
+      },
+      {
+        "row": 76,
+        "members": [
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75
+        ]
+      },
+      {
+        "row": 99,
+        "members_range": [
+          79,
+          98
+        ]
+      },
+      {
+        "row": 109,
+        "members_range": [
+          102,
+          108
+        ]
+      }
+    ],
+    "total_expense_row": 111,
+    "total_expense_parts": [
+      13,
+      19,
+      31,
+      46,
+      53,
+      63,
+      76,
+      99,
+      109,
+      21
+    ],
+    "total_income_row": 124,
+    "total_income_parts": [
+      115,
+      116,
+      119,
+      120,
+      121,
+      122
+    ],
+    "pbt_row": 126,
+    "power": {
+      "units_total": "C131",
+      "shares": {
+        "F": 0.95,
+        "G": 0.04,
+        "I": 0.01
+      },
+      "source": "H",
+      "units_row": 131,
+      "amount_row": 132,
+      "after_row": 135
+    },
+    "summary": {
+      "rm_consumed": "C154",
+      "rm_purchase_expenses": "C155",
+      "sales_realisation": "C156",
+      "power": "C160",
+      "employees": "C161",
+      "direct_expenses": "C162",
+      "stores": "C163",
+      "repairs": "C164",
+      "royalty": "C167",
+      "depreciation": "C168",
+      "other_production_oh": "C169",
+      "mfg_subtotal": "C170",
+      "admin": "C172",
+      "selling": "C173",
+      "finance": "C174",
+      "scrap_sales": "C181",
+      "scrap_closing": "C182",
+      "scrap_opening": "C183",
+      "scrap_production_value": "C184",
+      "trading_margin": "C195",
+      "not_considered_subtotal": "C152",
+      "grand_total": "C176",
+      "pbt_typed_difference": "C128",
+      "pbt_typed_formula_note": "C128 = 26319085 - C126"
+    }
+  },
+  "qty": {
+    "rm_opening": "C6",
+    "rm_purchase": "C8",
+    "rm_returns": "C9",
+    "rm_closing": "C14",
+    "rm_consumed": "C16",
+    "net_production": "C18",
+    "burning_loss": "C20",
+    "burning_loss_pct": "C21",
+    "fg_production": "C25",
+    "scrap_production": "D25",
+    "fg_opening": "C27",
+    "scrap_opening": "D27",
+    "fg_closing": "C31",
+    "scrap_closing": "D31",
+    "fg_sales": "C33",
+    "scrap_sales": "D33",
+    "check_zero": "C34",
+    "check_zero_annual_report_sales": 71246,
+    "product_rows": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "cols": {
+      "name": "B",
+      "dia": "C",
+      "opening": "D",
+      "production": "E",
+      "closing": "F",
+      "sales": "G",
+      "stock_summary_sales": "H",
+      "allocated_sales": "I",
+      "mt_per_hour": "J",
+      "hours": "K"
+    },
+    "scrap_row": 53,
+    "sales_block": {
+      "fg_gross": "H59",
+      "fg_excise": "I59",
+      "fg_net": "J59",
+      "scrap_gross": "H60",
+      "scrap_excise": "I60",
+      "scrap_net": "J60",
+      "total_gross": "H61",
+      "total_excise": "I61",
+      "total_net": "J61"
+    }
+  },
+  "products": [
+    {
+      "key": "tmt_6",
+      "name": "TMT Bars 6 MM",
+      "group": "tmt",
+      "qty_row": 41,
+      "cost_row_top": 7,
+      "cost_row_bottom": 26,
+      "closing_adjustment": true
+    },
+    {
+      "key": "tmt_8",
+      "name": "TMT Bars 8 MM",
+      "group": "tmt",
+      "qty_row": 42,
+      "cost_row_top": 8,
+      "cost_row_bottom": 27,
+      "closing_adjustment": true
+    },
+    {
+      "key": "tmt_10",
+      "name": "TMT Bars 10 MM",
+      "group": "tmt",
+      "qty_row": 43,
+      "cost_row_top": 9,
+      "cost_row_bottom": 28,
+      "closing_adjustment": true
+    },
+    {
+      "key": "tmt_12",
+      "name": "TMT Bars 12 MM",
+      "group": "tmt",
+      "qty_row": 44,
+      "cost_row_top": 10,
+      "cost_row_bottom": 29,
+      "closing_adjustment": true
+    },
+    {
+      "key": "tmt_16",
+      "name": "TMT Bars 16 MM",
+      "group": "tmt",
+      "qty_row": 45,
+      "cost_row_top": 11,
+      "cost_row_bottom": 30,
+      "closing_adjustment": true
+    },
+    {
+      "key": "tmt_20",
+      "name": "TMT Bars 20 MM",
+      "group": "tmt",
+      "qty_row": 46,
+      "cost_row_top": 12,
+      "cost_row_bottom": 31,
+      "closing_adjustment": true
+    },
+    {
+      "key": "tmt_25",
+      "name": "TMT Bars 25 MM",
+      "group": "tmt",
+      "qty_row": 47,
+      "cost_row_top": 13,
+      "cost_row_bottom": 32,
+      "closing_adjustment": true
+    },
+    {
+      "key": "tmt_28",
+      "name": "TMT Bars 28 MM",
+      "group": "tmt",
+      "qty_row": 48,
+      "cost_row_top": 14,
+      "cost_row_bottom": 33,
+      "closing_adjustment": false
+    },
+    {
+      "key": "tmt_32",
+      "name": "TMT Bars 32 MM",
+      "group": "tmt",
+      "qty_row": 49,
+      "cost_row_top": 15,
+      "cost_row_bottom": 34,
+      "closing_adjustment": true
+    },
+    {
+      "key": "round",
+      "name": "Round Bar",
+      "group": "round",
+      "qty_row": 50,
+      "cost_row_top": 16,
+      "cost_row_bottom": 35,
+      "closing_adjustment": false
+    }
+  ],
+  "costing": {
+    "top_total_row": 18,
+    "top_check_row": 19,
+    "bottom_total_row": 38,
+    "bottom_check_row": 39,
+    "opening_value_col": "G",
+    "closing_adjustment_cell": "I22",
+    "closing_adjustment_formula": "I22 = 34700 - 27536.7952820945 (March month ingots average rate less average rate, Purchase Register I3311 and H3315)",
+    "top_cols": {
+      "production": "D",
+      "hours": "E",
+      "rm_qty": "F",
+      "rm_cost": "G",
+      "rm_expenses": "H",
+      "power_units": "I",
+      "power": "J",
+      "salaries": "K",
+      "direct_expenses": "L",
+      "stores": "M",
+      "repairs": "N",
+      "royalty": "O",
+      "depreciation": "P",
+      "production_oh": "Q",
+      "scrap_credit": "R",
+      "cost_of_production": "T"
+    },
+    "bottom_cols": {
+      "cost_of_production": "E",
+      "opening_qty": "F",
+      "opening_value": "G",
+      "closing_qty": "H",
+      "closing_value": "I",
+      "sold_qty": "J",
+      "cogs": "K",
+      "admin": "L",
+      "selling": "M",
+      "finance": "N",
+      "cost_of_sales": "P",
+      "net_sales": "R",
+      "margin": "S"
+    }
+  },
+  "reco": {
+    "tmt_margin": "D12",
+    "round_margin": "D13",
+    "cost_profit": "E13",
+    "trading_margin": "D18",
+    "iso_subsidy": "D19",
+    "amt_written_off": "D20",
+    "excise_stock": "D21",
+    "incomes_total": "E21",
+    "interest_income_tax": "D26",
+    "preliminary": "D27",
+    "sundry_written_off": "D28",
+    "donation": "D29",
+    "loss_sale_vehicle": "D30",
+    "shortage": "D31",
+    "expenses_total": "E31",
+    "stock_costing": "D35",
+    "stock_accounts": "D36",
+    "stock_difference": "E37",
+    "financial_profit": "E40",
+    "check_financial": "E43",
+    "check": "F43"
+  },
+  "annexure": {
+    "a4": {
+      "tmt_revenue": "G10",
+      "round_revenue": "G11",
+      "scrap_revenue": "G12",
+      "subtotal": "G14",
+      "trading": "G16",
+      "net_revenue": "G18",
+      "other_income": "G20",
+      "total_revenue": "G22",
+      "excise_difference": "I26",
+      "excise_turnover": "G28",
+      "audited_income": "G33",
+      "excise_in_mfg": "G34"
+    },
+    "b1": {
+      "capacity": "D16",
+      "tmt_production": "D23",
+      "round_production": "E23",
+      "tmt_excise_production": "D28",
+      "round_excise_production": "E28",
+      "utilisation": "D30",
+      "tmt_stock_change": "D38",
+      "round_stock_change": "E38",
+      "tmt_sold": "D46",
+      "round_sold": "E46",
+      "annual_report": {
+        "opening": "L40",
+        "production": "M40",
+        "sales": "N40",
+        "closing": "O40"
+      },
+      "car": {
+        "opening": "L41",
+        "production": "M41",
+        "sales": "N41",
+        "closing": "O41"
+      },
+      "car_scrap": {
+        "opening": "L42",
+        "production": "M42",
+        "sales": "N42",
+        "closing": "O42"
+      },
+      "check": {
+        "opening": "L43",
+        "production": "M43",
+        "sales": "N43",
+        "closing": "O43"
+      }
+    },
+    "b2_tmt": {
+      "production": "E15",
+      "sold": "J15",
+      "materials": "G21",
+      "utilities": "G23",
+      "employees": "G24",
+      "direct_expenses": "G25",
+      "stores": "G26",
+      "repairs": "G27",
+      "royalty": "G30",
+      "depreciation": "G31",
+      "production_oh": "G32",
+      "recoveries": "G36",
+      "cost_of_production": "G38",
+      "stock_adjustment": "G41",
+      "cost_of_goods_sold": "G44",
+      "admin": "G45",
+      "selling": "G47",
+      "finance": "G49",
+      "cost_of_sales": "G50",
+      "net_sales": "G51",
+      "margin": "G52",
+      "ingots_qty": "E68",
+      "ingots_rate": "F68",
+      "power_units": "E87",
+      "power_rate": "F87",
+      "power_amount": "G87",
+      "other_power": "G88"
+    },
+    "b2_round": {
+      "production": "E15",
+      "sold": "J15",
+      "materials": "G21",
+      "utilities": "G23",
+      "employees": "G24",
+      "direct_expenses": "G25",
+      "stores": "G26",
+      "repairs": "G27",
+      "royalty": "G30",
+      "depreciation": "G31",
+      "production_oh": "G32",
+      "recoveries": "G36",
+      "cost_of_production": "G38",
+      "stock_adjustment": "G41",
+      "cost_of_goods_sold": "G44",
+      "admin": "G45",
+      "selling": "G47",
+      "finance": "G49",
+      "cost_of_sales": "G50",
+      "net_sales": "G51",
+      "margin": "G52",
+      "ingots_qty": "E68",
+      "ingots_rate": "F68",
+      "power_units": "E87",
+      "power_rate": "F87",
+      "power_amount": "G87",
+      "other_power": "G88"
+    },
+    "d1": {
+      "tmt_sales": "C14",
+      "tmt_cost": "D14",
+      "tmt_margin": "E14",
+      "round_sales": "C15",
+      "round_cost": "D15",
+      "round_margin": "E15",
+      "total_sales": "C17",
+      "total_cost": "D17",
+      "total_margin": "E17"
+    },
+    "d2": {
+      "cost_profit": "D10",
+      "trading_margin": "D14",
+      "iso_subsidy": "D15",
+      "amt_written_off": "D16",
+      "excise_stock": "D17",
+      "interest_income_tax": "D20",
+      "preliminary": "D21",
+      "sundry_written_off": "D22",
+      "donation": "D23",
+      "loss_sale_vehicle": "D24",
+      "shortage": "D25",
+      "stock_difference": "D27",
+      "financial_profit": "D36",
+      "control_pbt": "D37",
+      "check": "D38"
+    },
+    "d6": {
+      "domestic_assessable": "C13",
+      "domestic_excise": "D13",
+      "trading_assessable": "C16",
+      "trading_excise": "D16",
+      "total_assessable": "C17",
+      "total_excise": "D17",
+      "gst_note_amount": "I38"
+    }
+  },
+  "inputs": {
+    "ledgers": [
+      {
+        "key": "sales_gst_register",
+        "file": "sales_gst_register",
+        "header_row": 7,
+        "period_cell": "A6"
+      },
+      {
+        "key": "rm_purchase_gst",
+        "file": "rm_purchase_gst",
+        "header_row": 10,
+        "period_cell": "A9"
+      },
+      {
+        "key": "sales_gst_ledger",
+        "file": "sales_gst_ledger",
+        "header_row": 10,
+        "period_cell": "A9"
+      },
+      {
+        "key": "sales_interstate",
+        "file": "sales_interstate",
+        "header_row": 10,
+        "period_cell": "A9"
+      },
+      {
+        "key": "purchase_register",
+        "file": "purchase_register",
+        "header_row": 7,
+        "period_cell": "A6"
+      },
+      {
+        "key": "sales_4pct",
+        "file": "sales_4pct",
+        "header_row": 10,
+        "period_cell": "A9"
+      },
+      {
+        "key": "rm_purchase_apr_jun",
+        "file": "rm_purchase_apr_jun",
+        "header_row": 10,
+        "period_cell": "A9"
+      }
+    ],
+    "purchase_register_notes": {
+      "march_qty": "H3311",
+      "march_rate": "I3311",
+      "march_avg_rate": "H3312",
+      "rm_total": "H3314",
+      "avg_rate": "H3315"
+    },
+    "stock": {
+      "stores_opening": "D12",
+      "stores_inward": "G12",
+      "stores_outward": "J12",
+      "stores_closing": "M12",
+      "fg_opening_qty": "B13",
+      "fg_opening_value": "D13",
+      "fg_inward_qty": "E13",
+      "fg_outward_qty": "H13",
+      "fg_outward_value": "J13",
+      "fg_closing_qty": "K13",
+      "fg_closing_value": "M13",
+      "kay2_opening_qty": "B25",
+      "kay2_opening_value": "D25",
+      "kay2_outward_qty": "H25",
+      "rm_opening_qty": "B32",
+      "rm_opening_value": "D32",
+      "rm_inward_qty": "E32",
+      "rm_inward_value": "G32",
+      "rm_outward_qty": "H32",
+      "rm_closing_qty": "K32",
+      "rm_closing_value": "M32",
+      "ingot_opening_value": "D33",
+      "ingot_inward_value": "G33",
+      "ingot_outward_value": "J33",
+      "ingot_closing_value": "M33",
+      "ingot_billet_opening_value": "D34",
+      "ingot_billet_inward_value": "G34",
+      "ingot_billet_closing_value": "M34",
+      "trading_inward_qty": "E35",
+      "trading_inward_value": "G35",
+      "scrap_poor_opening_qty": "B43",
+      "scrap_poor_opening_value": "D43",
+      "scrap_poor_inward_qty": "E43",
+      "scrap_poor_closing_qty": "K43",
+      "scrap_poor_closing_value": "M43",
+      "scrap_opening_qty": "B44",
+      "scrap_opening_value": "D44",
+      "scrap_inward_qty": "E44",
+      "scrap_closing_qty": "K44",
+      "scrap_closing_value": "M44",
+      "size_rows": {
+        "tmt_6": 23,
+        "tmt_8": 24,
+        "tmt_10": 17,
+        "tmt_12": 18,
+        "tmt_16": 19,
+        "tmt_20": 20,
+        "tmt_25": 21,
+        "tmt_28": 15,
+        "tmt_32": 22,
+        "round": 14
+      },
+      "size_cols": {
+        "opening": "B",
+        "inward": "E",
+        "outward": "H",
+        "closing": "K",
+        "outward_value": "J"
+      }
+    }
+  },
+  "tolerance_rs": 1,
+  "tolerance_qty": 0.001
+}

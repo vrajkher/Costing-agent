@@ -1,0 +1,8 @@
+check,row,label,balance,computed,difference
+Control to be zero AV,35,* Chemicals,,,-0.030000001192092896
+Control to be zero AV,36,Total Raw Material Consumed (A),,,-0.030000001192092896
+Control to be zero AV,396,Total of Expenses Side,,,-0.03032982349395752
+Control to be zero AV,398,Profit before tax,,,0.03032982349395752
+Control to be zero AV,399,Profit as per P & L A/c.,,,-729255563.1361068
+Control to be zero AV,406,-Power Exps Base (KWH),,,1
+Control to be zero AV,424,Net Profit/Loss After Allocation of Expenses,,,-27426703.876962543

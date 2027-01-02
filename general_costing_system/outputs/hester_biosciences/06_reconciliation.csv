@@ -1,0 +1,27 @@
+line,amount,source
+"Margin of audited products (Antigen, Inactivated, Live)",354610866.9981862,Part D2 D9 / Part D1 E15
+Margin of un-audited product (Feed Additives),-112903.37720808206,Part D2 D10
+D2 row 13: (a) Exchange Difference,1454278.3448600005,Part D2
+D2 row 14: (b) Misc.Income/Rent Received/Insurance Claim Received,3078806.4499999997,Part D2
+D2 row 15: (c) Other Operating Income,10693988,Part D2
+D2 row 18: (a) Donation/Charity,-77000,Part D2
+D2 row 19: (b) (Bad Debt Written off)/Write back,-3424499.09,Part D2
+D2 row 20: (c) Exchange Difference,0,Part D2
+D2 row 21: (c) CSR Contribution,-3701000,Part D2
+D2 row 22: (d) Rounding off,-51123.26419,Part D2
+D2 row 23: (e) Abnormal loss-Eggs broken,-830132.9318868018,Part D2
+D2 row 24: (f) Grant,22697205,Part D2
+D2 row 25: (g) Excise duty Provision on stock,0,Part D2
+D2 row 26: (h) Loss due to Fire,0,Part D2
+D2 row 27: (i) Prior period Exp.,-165471,Part D2
+D2 row 28: (j) Trading Activity Profit/Loss (+/-),83626161.14762652,Part D2
+D2 row 29: (k) Penal Interest (Income Tax) & Income tax Expenses,-1151846,Part D2
+D2 row 30: (l) Trial Run / Damaged/Expired Stock,-29724299.705038007,Part D2
+D2 row 31: (m) Profit/(Loss) on sale of assets,491476,Part D2
+D2 row 33: Add /Less: Difference in Valuation of stock between Financial accounts and Cost accounts,-341461.316683732,Part D2
+"D2 row 35: Other adjustments, if any",0,Part D2
+Profit as per financial accounts (Part D2),437073045.25566614,Part D2 D37
+Profit as per financial records (Cost-Sheet),437073045.10258204,Cost-Sheet N76
+Profit before tax as per Control Sheet (added manually from P&L),437073045.13,Control Sheet H399
+"Profit before tax, annual report standalone",437073045.0,03_input_annual_report_2017_18.pdf
+"Profit before tax, company divisional statements total",437072047.14,05_input_company_financials_all_divisions.pdf

@@ -1,0 +1,129 @@
+product,sheet,sr,line,rebuilt,annexure,formula
+Antigen for Inactivated Vaccines,Part B2-Antigen,1,Materials Consumed (specify details as per Para 2A) (Eggs),104042827.66875683,104042827.66875683,=Working!C164
+Antigen for Inactivated Vaccines,Part B2-Antigen,2,Process Materials/Chemicals,7227373.660000001,7227373.660000001,=Working!C165
+Antigen for Inactivated Vaccines,Part B2-Antigen,3,Utilities specify details as per Part B 2(b),17693071.578881722,17693071.578881722,=Working!C166+Working!C147+Working!C149+Working!C150+Working!C156+Working!C146
+Antigen for Inactivated Vaccines,Part B2-Antigen,4,Direct Employees Cost,26632285.362806723,26632285.362806723,=Working!C167
+Antigen for Inactivated Vaccines,Part B2-Antigen,5,Direct Expenses,,,
+Antigen for Inactivated Vaccines,Part B2-Antigen,6,Consumable Stores and Spares,6733856.540596148,6733856.540596148,=Working!C143
+Antigen for Inactivated Vaccines,Part B2-Antigen,7,Repairs and Maintenance,4049564.3476394443,4049564.3476394443,=Working!C155
+Antigen for Inactivated Vaccines,Part B2-Antigen,8,Quality Control Expenses,14957450.010647317,14957450.010647317,=Working!C152
+Antigen for Inactivated Vaccines,Part B2-Antigen,9,Research and Development Expenses,51432484.97688635,51432484.97688635,=Working!C153
+Antigen for Inactivated Vaccines,Part B2-Antigen,10,Technical know-how Fee I Royalty,,,
+Antigen for Inactivated Vaccines,Part B2-Antigen,11,Depreciation/Amortization,2631432.144376081,2631432.144376081,=Working!C154
+Antigen for Inactivated Vaccines,Part B2-Antigen,12,Other Production Overheads,68805337.9847367,68805337.9847367,=Working!C151+Working!C142
+Antigen for Inactivated Vaccines,Part B2-Antigen,13,Industry Specific Operating Expenses (specify details as per Part B 2 (c),,,
+Antigen for Inactivated Vaccines,Part B2-Antigen,14,Total (1 to 13),304205684.2753273,304205684.2753273,=SUM(E21:E33)
+Antigen for Inactivated Vaccines,Part B2-Antigen,15,Increase/Decrease in Work-in-Progress,0.0,0,
+Antigen for Inactivated Vaccines,Part B2-Antigen,16,"Less: Credits for Recoveries, if any",0.0,0,
+Antigen for Inactivated Vaccines,Part B2-Antigen,17,Primary Packing Cost,0.0,0,
+Antigen for Inactivated Vaccines,Part B2-Antigen,18,Cost of Production/Operations (14 + 15 to 17),304205684.2753273,304205684.2753273,=SUM(E34:E37)
+Antigen for Inactivated Vaccines,Part B2-Antigen,19,Cost of Finished Goods Purchased,,,
+Antigen for Inactivated Vaccines,Part B2-Antigen,20,Total Cost of Production and Purchases (18 + 19),304205684.2753273,304205684.2753273,=SUM(E38:E39)
+Antigen for Inactivated Vaccines,Part B2-Antigen,21,(Increase)/Decrease in Stock of Finished Goods,-42346761.46206726,-42346761.46206726,=Working!C224-Working!C225+Working!C229-Working!C230
+Antigen for Inactivated Vaccines,Part B2-Antigen,22,Less: Self/Captive Consumption,-253630052.03120092,-253630052.03120092,=-Working!C107
+Antigen for Inactivated Vaccines,Part B2-Antigen,23,Other Adjustments (if any),-7301624.501012644,-7301624.501012644,=Working!C255-Working!C261
+Antigen for Inactivated Vaccines,Part B2-Antigen,24,Cost of Production/Operation of Product Sold (20 + 21 to 23),927246.281046519,927246.281046519,=SUM(E40:E43)
+Antigen for Inactivated Vaccines,Part B2-Antigen,25,Administrative Overheads,219090.18828355012,219090.18828355012,=E44*L45
+Antigen for Inactivated Vaccines,Part B2-Antigen,26,Secondary Packing Cost,31454.81,31454.81,=Working!U65
+Antigen for Inactivated Vaccines,Part B2-Antigen,27,Selling and Distribution Overheads,164282.339,164282.339,=E51*L47
+Antigen for Inactivated Vaccines,Part B2-Antigen,28,Cost of Sales before Interest (24 to 27),1342073.6183300691,1342073.6183300691,=SUM(E44:E47)
+Antigen for Inactivated Vaccines,Part B2-Antigen,29,Financing Cost,38721.708854211625,38721.708854211625,=E44*L49
+Antigen for Inactivated Vaccines,Part B2-Antigen,30,Cost of Sales (28 + 29),1380795.3271842808,1380795.3271842808,=SUM(E48:E49)
+Antigen for Inactivated Vaccines,Part B2-Antigen,31,Net Sales Realisation (Net of Taxes and Duties),1731110.0,1731110,=Working!D99
+Antigen for Inactivated Vaccines,Part B2-Antigen,32,Margin (Profit/Loss) as per Cost Accounts) (31 - 30),350314.67281571915,350314.67281571915,=+E51-E50
+Inactivated Vaccines,Part B2-Inactivated Vaccine,1,Materials Consumed (specify details as per Para 2A),253630052.03120092,253630052.03120092,=Working!C107
+Inactivated Vaccines,Part B2-Inactivated Vaccine,2,Process Materials/Chemicals,38250795.82000001,38250795.82000001,='Cost-Sheet '!G2652
+Inactivated Vaccines,Part B2-Inactivated Vaccine,3,Utilities specify details as per Part B 2(b),1046333.8492274603,1046333.8492274603,=Working!AK25+Working!AK27+Working!AK28+Working!AK29+Working!AK35+Working!AK26
+Inactivated Vaccines,Part B2-Inactivated Vaccine,4,Direct Employees Cost,1523383.3668507913,1523383.3668507913,=Working!AK24
+Inactivated Vaccines,Part B2-Inactivated Vaccine,5,Direct Expenses,0.0,0,
+Inactivated Vaccines,Part B2-Inactivated Vaccine,6,Consumable Stores and Spares,393342.8029206338,393342.8029206338,=Working!AK23
+Inactivated Vaccines,Part B2-Inactivated Vaccine,7,Repairs and Maintenance,236546.0240361686,236546.0240361686,=Working!AK34
+Inactivated Vaccines,Part B2-Inactivated Vaccine,8,Quality Control Expenses,873705.1756692787,873705.1756692787,=Working!AK31
+Inactivated Vaccines,Part B2-Inactivated Vaccine,9,Research and Development Expenses,3004310.7809051797,3004310.7809051797,=Working!AK32
+Inactivated Vaccines,Part B2-Inactivated Vaccine,10,Technical know-how Fee I Royalty,0.0,0,
+Inactivated Vaccines,Part B2-Inactivated Vaccine,11,Depreciation/Amortization,153709.08024611828,153709.08024611828,=Working!AK33
+Inactivated Vaccines,Part B2-Inactivated Vaccine,12,Other Production Overheads,4019106.1890994636,4019106.1890994636,=Working!AK30+Working!AK37
+Inactivated Vaccines,Part B2-Inactivated Vaccine,13,Industry Specific Operating Expenses (specify details as per Part B 2(c),0.0,0,
+Inactivated Vaccines,Part B2-Inactivated Vaccine,14,Total (1 to 13),303131285.12015605,303131285.12015605,=SUM(E18:E30)
+Inactivated Vaccines,Part B2-Inactivated Vaccine,15,Increase/Decrease in Work-in-Progress,-2589190.3482049988,-2589190.3482049988,=-Working!D56
+Inactivated Vaccines,Part B2-Inactivated Vaccine,16,"Less: Credits for Recoveries, if any",0.0,0,
+Inactivated Vaccines,Part B2-Inactivated Vaccine,17,Primary Packing Cost,10170121.240000002,10170121.240000002,=Working!AK38
+Inactivated Vaccines,Part B2-Inactivated Vaccine,18,Cost of Production/Operations (14 + 15 to 17),310712216.0119511,310712216.0119511,=SUM(E31:E34)
+Inactivated Vaccines,Part B2-Inactivated Vaccine,19,Cost of Finished Goods Purchased,,,
+Inactivated Vaccines,Part B2-Inactivated Vaccine,20,Total Cost of Production and Purchases (18 + 19),310712216.0119511,310712216.0119511,=SUM(E35:E36)
+Inactivated Vaccines,Part B2-Inactivated Vaccine,21,(Increase)/Decrease in Stock of Finished Goods,3505402.375050833,3505402.375050833,=-Working!D59
+Inactivated Vaccines,Part B2-Inactivated Vaccine,22,"Less: Self/Captive Consumption (Incl. Samples, etc.)",5307944.567710497,5307944.567710497,=-(Working!D61+Working!D62+Working!D63)-1701774.82
+Inactivated Vaccines,Part B2-Inactivated Vaccine,23,Other Adjustments (if any),2458726.27,2458726.27,=2458726.27
+Inactivated Vaccines,Part B2-Inactivated Vaccine,24,Cost of Production/Operation of Product Sold (20 + 21 to 23),321984289.22471243,321984289.22471243,=SUM(E37:E40)
+Inactivated Vaccines,Part B2-Inactivated Vaccine,25,Administrative Overheads,74042695.75529175,74042695.75529175,=Working!AK39-'Part B2-Antigen'!E45
+Inactivated Vaccines,Part B2-Inactivated Vaccine,26,Secondary Packing Cost,3150708.893261885,3150708.893261885,=Working!AK40-'Part B2-Antigen'!E46
+Inactivated Vaccines,Part B2-Inactivated Vaccine,27,Selling and Distribution Overheads,72260817.71720442,72260817.71720442,=Working!AK41-'Part B2-Antigen'!E47
+Inactivated Vaccines,Part B2-Inactivated Vaccine,28,Cost of Sales before Interest (24 to 27),471438511.59047055,471438511.59047055,=SUM(E41:E44)
+Inactivated Vaccines,Part B2-Inactivated Vaccine,29,Financing Cost,12726766.695097141,12726766.695097141,=Working!AK42-'Part B2-Antigen'!E49
+Inactivated Vaccines,Part B2-Inactivated Vaccine,30,Cost of Sales (28 + 29),484165278.2855677,484165278.2855677,=SUM(E45:E46)
+Inactivated Vaccines,Part B2-Inactivated Vaccine,31,Net Sales Realisation (Net of Taxes and Duties),759844246.18,759844246.18,='Cost-Sheet '!O4733
+Inactivated Vaccines,Part B2-Inactivated Vaccine,32,Margin (Profit/Loss) as per Cost Accounts) (31 - 30),275678967.89443225,275678967.89443225,=E48-E47
+Live Vaccines,PART-B2- Live,1,Materials Consumed (specify details as per Para 2A),52398537.290824085,52398537.290824085,=Working!D107
+Live Vaccines,PART-B2- Live,2,Process Materials/Chemicals,2763274.62664,2763274.62664,=Working!AL22+Working!AM22
+Live Vaccines,PART-B2- Live,3,Utilities specify details as per Part B 2(b),7705464.196407986,7705464.196407986,=Working!AL25+Working!AL27+Working!AL28+Working!AL29+Working!AL35+Working!AM25+Working!AM27+Working!AM28+Working!AM29+Working!AM35+Working!AL26+Working!AM26
+Live Vaccines,PART-B2- Live,4,Direct Employees Cost,18812508.509558264,18812508.509558264,=Working!AL24+Working!AM24
+Live Vaccines,PART-B2- Live,5,Direct Expenses,3098078.0,3098078,=Working!AM36
+Live Vaccines,PART-B2- Live,6,Consumable Stores and Spares,2454446.3638651883,2454446.3638651883,=Working!AL23+Working!AM23
+Live Vaccines,PART-B2- Live,7,Repairs and Maintenance,1425666.1488911528,1425666.1488911528,=Working!AL34+Working!AM34
+Live Vaccines,PART-B2- Live,8,Quality Control Expenses,5265833.142358085,5265833.142358085,=Working!AL31+Working!AM31
+Live Vaccines,PART-B2- Live,9,Research and Development Expenses,18107022.506665993,18107022.506665993,=Working!AL32+Working!AM32
+Live Vaccines,PART-B2- Live,10,Technical know-how Fee I Royalty,0.0,0,
+Live Vaccines,PART-B2- Live,11,Depreciation/Amortization,1264571.4563276314,1264571.4563276314,=Working!AL33+Working!AM33
+Live Vaccines,PART-B2- Live,12,Other Production Overheads,24933800.247189693,24933800.247189693,=Working!AL30+Working!AL37+Working!AM30+Working!AM37
+Live Vaccines,PART-B2- Live,13,Industry Specific Operating Expenses (specify details as per Part B 2(c),0.0,0,
+Live Vaccines,PART-B2- Live,14,Total (1 to 13),138229202.48872808,138229202.48872808,=SUM(E18:E30)
+Live Vaccines,PART-B2- Live,15,Increase/Decrease in Work-in-Progress,-2554835.877930822,-2554835.877930822,=-Working!E56-Working!F56
+Live Vaccines,PART-B2- Live,16,"Less: Credits for Recoveries, if any",0.0,0,
+Live Vaccines,PART-B2- Live,17,Primary Packing Cost,17998863.869999997,17998863.869999997,=Working!AL38+Working!AM38
+Live Vaccines,PART-B2- Live,18,Cost of Production/Operations (14 + 15 to 17),153673230.48079726,153673230.48079726,=SUM(E31:E34)
+Live Vaccines,PART-B2- Live,19,Cost of Finished Goods Purchased,,,
+Live Vaccines,PART-B2- Live,20,Total Cost of Production and Purchases (18 + 19),153673230.48079726,153673230.48079726,=SUM(E35:E36)
+Live Vaccines,PART-B2- Live,21,(Increase)/Decrease in Stock of Finished Goods,4847309.69677515,4847309.69677515,=-Working!E59-Working!F59
+Live Vaccines,PART-B2- Live,22,"Less: Self/Captive Consumption find. Samples, etc.)",-18015414.16318511,-18015414.16318511,=-(Working!E61+Working!E62+Working!E63+Working!F61+Working!F62+Working!F63)+2762554
+Live Vaccines,PART-B2- Live,23,Other Adjustments (if any),,,
+Live Vaccines,PART-B2- Live,24,Cost of Production/Operation of Product Sold (20 + 21 to 23),140505126.01438728,140505126.01438728,=SUM(E37:E40)
+Live Vaccines,PART-B2- Live,25,Administrative Overheads,35522133.40837323,35522133.40837323,=Working!AL39+Working!AM39
+Live Vaccines,PART-B2- Live,26,Secondary Packing Cost,18179651.332744703,18179651.332744703,=Working!AL40+Working!AM40
+Live Vaccines,PART-B2- Live,27,Selling and Distribution Overheads,89294882.01270689,89294882.01270689,=Working!AL41+Working!AM41
+Live Vaccines,PART-B2- Live,28,Cost of Sales before Interest (24 to 27),283501792.7682121,283501792.7682121,=SUM(E41:E44)
+Live Vaccines,PART-B2- Live,29,Financing Cost,5895288.660849786,5895288.660849786,=Working!AL42+Working!AM42
+Live Vaccines,PART-B2- Live,30,Cost of Sales (28 + 29),289397081.4290619,289397081.4290619,=SUM(E45:E46)
+Live Vaccines,PART-B2- Live,31,Net Sales Realisation (Net of Taxes and Duties),367978665.8600001,367978665.8600001,='Cost-Sheet '!O4806-'Cost-Sheet '!O4795+'Cost-Sheet '!O4863
+Live Vaccines,PART-B2- Live,32,Margin (Profit/Loss) as per Cost Accounts) (31 - 30),78581584.43093818,78581584.43093818,=E48-E47
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,1,Materials Consumed (specify details as per Para 2A),10500.713229050889,10500.713229050889,=Working!E107
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,2,Process Materials/Chemicals,5635.12,5635.12,='Cost-Sheet '!G2716
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,3,Utilities specify details as per Part B 2(b),21731.511764586285,21731.511764586285,=Working!AN25+Working!AN27+Working!AN28+Working!AN29+Working!AN35
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,4,Direct Employees Cost,223493.48863247485,223493.48863247485,=Working!AN24
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,5,Direct Expenses,0.0,0,
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,6,Consumable Stores and Spares,2151.091549307685,2151.091549307685,=Working!AN23
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,7,Repairs and Maintenance,34176.31440544855,34176.31440544855,=Working!AN34
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,8,Quality Control Expenses,0.0,0,=Working!AN31
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,9,Research and Development Expenses,0.0,0,=Working!AN32
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,10,Technical know-how Fee I Royalty,0.0,0,
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,11,Depreciation/Amortization,13414.465435991575,13414.465435991575,=Working!AN33
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,12,Other Production Overheads,0.0,0,=Working!AN30+Working!AN37
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,13,Industry Specific Operating Expenses (specify details as per Part B 2©,,,
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,14,Total (1 to 13),311102.70501685987,311102.70501685987,=SUM(E21:E33)
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,15,Increase/Decrease in Work-in-Progress,-27580.519475770765,-27580.519475770765,=-Working!G56
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,16,"Less: Credits for Recoveries, if any",0.0,0,
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,17,Primary Packing Cost,8870.400000000001,8870.400000000001,=Working!AN38
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,18,Cost of Production/Operations (14 + 15 to 17),292392.5855410891,292392.5855410891,=SUM(E34:E37)
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,19,Cost of Finished Goods Purchased,0.0,0,
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,20,Total Cost of Production and Purchases (18 + 19),292392.5855410891,292392.5855410891,=SUM(E38:E39)
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,21,Increase/Decrease in Stock of Finished Goods,697087.355899406,697087.355899406,=-Working!G59
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,22,"Less: Self/Captive Consumption find. Samples, etc.)",-902583.2396887637,-902583.2396887637,=-(Working!G61+Working!G62+Working!G63)
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,23,Other Adjustments (if any),0.0,0,
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,24,Cost of Production/Operation of Product Sold (20 + 21 to 23),86896.70175173145,86896.70175173145,=SUM(E40:E43)
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,25,Administrative Overheads,21461.068873205135,21461.068873205135,=Working!AN39
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,26,Secondary Packing Cost,6161.256746123228,6161.256746123228,=Working!AN40
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,27,Selling and Distribution Overheads,15895.224638155381,15895.224638155381,=Working!AN41
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,28,Cost of Sales before Interest (24 to 27),130414.2520092152,130414.2520092152,=SUM(E44:E47)
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,29,Financing Cost,3689.1251988668746,3689.1251988668746,=Working!AN42
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,30,Cost of Sales (28 + 29),134103.37720808206,134103.37720808206,=SUM(E48:E49)
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,31,Net Sales Realisation (Net of Taxes and Duties),21200.0,21200,='Cost-Sheet '!O4795
+Feed Additives (Poultry Nutrition),Part B2-Feed Add.,32,Margin (Profit/Loss) as per Cost Accounts) (31 - 30),-112903.37720808206,-112903.37720808206,=E51-E50

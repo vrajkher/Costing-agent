@@ -1,0 +1,5 @@
+file,division,period,revenue_from_operation,other_income,total_revenue,total_expenses,profit_before_tax,profit_after_tax
+01_input_division_financials_lah.pdf,LAH,01-04-17..31-03-18,178212270.45,3675942.16,181888212.62,97308158.22,84580054.39,58881859.39
+02_input_division_financials_backyard.pdf,BACKYARD,01-04-17..31-03-18,8682704.47,25521.0,8708225.47,12036671.4,-3328445.93,-3328445.93
+05_input_company_financials_all_divisions.pdf,(not named - whole company),01-04-17..31-03-18,1347195615.67,22103361.71,1369298977.39,932226930.25,437072047.14,264629442.14
+06_input_division_financials_poultry.pdf,POULTRY,01-04-17..31-03-18,1160300640.75,18401898.55,1178702539.3,822882100.63,355820438.67,209076028.67

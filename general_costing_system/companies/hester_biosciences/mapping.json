@@ -1,0 +1,333 @@
+{
+  "company": "HESTER BIOSCIENCES LIMITED",
+  "files": {
+    "lah_pdf": "01_input_division_financials_lah.pdf",
+    "backyard_pdf": "02_input_division_financials_backyard.pdf",
+    "annual_report": "03_input_annual_report_2017_18.pdf",
+    "income_reco": "04_input_income_reconciliation_17_18.xlsx",
+    "company_pdf": "05_input_company_financials_all_divisions.pdf",
+    "poultry_pdf": "06_input_division_financials_poultry.pdf",
+    "policy": "07_output_annexure_a1_a2_a3_policy.xlsx",
+    "cra3_doc": "08_output_cra3.doc",
+    "workings": "09_output_workings_and_annexure.xlsx"
+  },
+  "file_roles": {
+    "lah_pdf": "Input: Hester Biosciences Limited divisional financial statements, period 01-04-17 to 31-03-18, Business Division: LAH, 10 pages",
+    "backyard_pdf": "Input: divisional financial statements, period 01-04-17 to 31-03-18, Business Division: BACKYARD, 10 pages",
+    "annual_report": "Input: 31st Annual Report 2017-18, 172 pages, standalone and consolidated financial statements",
+    "income_reco": "Input: Working, Income Reconciliation for 17-18",
+    "company_pdf": "Input: financial statements of the whole company (all divisions together), period 01-04-17 to 31-03-18, 10 pages, no division named",
+    "poultry_pdf": "Input: divisional financial statements, period 01-04-17 to 31-03-18, Business Division: POULTRY, 10 pages",
+    "policy": "Output: annexure Part A1, A2, A3 cost accounting policy, year 2017-18",
+    "cra3_doc": "Output: CRA-3 cost audit report, pharmaceutical products, year 2017-18, Kiran J. Mehta & Co.",
+    "workings": "Output: workings and annexure, 28 sheets, Sales to Utility Working"
+  },
+  "sheets": {
+    "sales": "Sales",
+    "master": "New Master File",
+    "poultry": "Poultry",
+    "lah": "LAH",
+    "backyard": "Backyard",
+    "stock_sales": "Total Stock & Sales of Hester",
+    "control": "Control Sheet",
+    "cost_sheet": "Cost-Sheet ",
+    "working": "Working",
+    "a4": "Part A4",
+    "b1": "Part B1",
+    "d1": "Part D1",
+    "d2": "Part D2",
+    "d6": "Part D6 "
+  },
+  "leaf_sheets": [
+    "Working",
+    "Cost-Sheet ",
+    "Control Sheet",
+    "Stock of FG Product Wise",
+    "Total Stock & Sales of Hester",
+    "Sales",
+    "New Master File",
+    "Poultry",
+    "LAH",
+    "Backyard",
+    "Transfer In-Out & Damages",
+    "Utility Working",
+    "Not Considered GL",
+    "Salary & Wage LAH GL ",
+    "Salary & Wage Poultry GL 410500"
+  ],
+  "products": [
+    {
+      "key": "antigen",
+      "en": "Antigen for Inactivated Vaccines",
+      "gu": "નિષ્ક્રિય રસી માટે એન્ટિજેન",
+      "sheet": "Part B2-Antigen",
+      "audited": true,
+      "qty_row": 15,
+      "first_line": 21,
+      "rows": {
+        "materials": 21,
+        "total_1_13": 34,
+        "cost_of_production": 38,
+        "cost_of_product_sold": 44,
+        "cost_of_sales": 50,
+        "sales": 51,
+        "margin": 52
+      }
+    },
+    {
+      "key": "inactivated",
+      "en": "Inactivated Vaccines",
+      "gu": "નિષ્ક્રિય રસી",
+      "sheet": "Part B2-Inactivated Vaccine",
+      "audited": true,
+      "qty_row": 12,
+      "first_line": 18,
+      "rows": {
+        "materials": 18,
+        "total_1_13": 31,
+        "cost_of_production": 35,
+        "cost_of_product_sold": 41,
+        "cost_of_sales": 47,
+        "sales": 48,
+        "margin": 49
+      }
+    },
+    {
+      "key": "live",
+      "en": "Live Vaccines",
+      "gu": "જીવંત રસી",
+      "sheet": "PART-B2- Live",
+      "audited": true,
+      "qty_row": 12,
+      "first_line": 18,
+      "rows": {
+        "materials": 18,
+        "total_1_13": 31,
+        "cost_of_production": 35,
+        "cost_of_product_sold": 41,
+        "cost_of_sales": 47,
+        "sales": 48,
+        "margin": 49
+      }
+    },
+    {
+      "key": "feed",
+      "en": "Feed Additives (Poultry Nutrition)",
+      "gu": "ફીડ એડિટિવ (મરઘાં પોષણ)",
+      "sheet": "Part B2-Feed Add.",
+      "audited": false,
+      "qty_row": 15,
+      "first_line": 21,
+      "rows": {
+        "materials": 21,
+        "total_1_13": 34,
+        "cost_of_production": 38,
+        "cost_of_product_sold": 44,
+        "cost_of_sales": 50,
+        "sales": 51,
+        "margin": 52
+      }
+    }
+  ],
+  "line_labels": {
+    "1": [
+      "Materials consumed",
+      "વપરાયેલો માલ"
+    ],
+    "2": [
+      "Process materials / chemicals",
+      "પ્રોસેસ મટીરિયલ / કેમિકલ"
+    ],
+    "3": [
+      "Utilities",
+      "યુટિલિટી"
+    ],
+    "4": [
+      "Direct employees cost",
+      "સીધો કર્મચારી ખર્ચ"
+    ],
+    "5": [
+      "Direct expenses",
+      "સીધો ખર્ચ"
+    ],
+    "6": [
+      "Consumable stores and spares",
+      "વપરાશી સ્ટોર અને સ્પેર"
+    ],
+    "7": [
+      "Repairs and maintenance",
+      "સમારકામ અને જાળવણી"
+    ],
+    "8": [
+      "Quality control expenses",
+      "ગુણવત્તા નિયંત્રણ ખર્ચ"
+    ],
+    "9": [
+      "Research and development expenses",
+      "સંશોધન અને વિકાસ ખર્ચ"
+    ],
+    "10": [
+      "Technical know-how fee / royalty",
+      "ટેકનિકલ જાણકારી ફી / રોયલ્ટી"
+    ],
+    "11": [
+      "Depreciation / amortization",
+      "ઘસારો"
+    ],
+    "12": [
+      "Other production overheads",
+      "અન્ય ઉત્પાદન ઉપરી ખર્ચ"
+    ],
+    "13": [
+      "Industry specific operating expenses",
+      "ઉદ્યોગના ખાસ ઓપરેટિંગ ખર્ચ"
+    ],
+    "14": [
+      "Total (1 to 13)",
+      "કુલ (1 થી 13)"
+    ],
+    "15": [
+      "Increase/decrease in work-in-progress",
+      "અર્ધતૈયાર માલમાં વધારો/ઘટાડો"
+    ],
+    "16": [
+      "Less: credits for recoveries",
+      "બાદ: વસૂલાત"
+    ],
+    "17": [
+      "Primary packing cost",
+      "પ્રાથમિક પેકિંગ ખર્ચ"
+    ],
+    "18": [
+      "Cost of production / operations",
+      "ઉત્પાદન પડતર"
+    ],
+    "19": [
+      "Cost of finished goods purchased",
+      "ખરીદેલા તૈયાર માલની પડતર"
+    ],
+    "20": [
+      "Total cost of production and purchases",
+      "ઉત્પાદન અને ખરીદીની કુલ પડતર"
+    ],
+    "21": [
+      "(Increase)/decrease in stock of finished goods",
+      "તૈયાર માલના સ્ટોકમાં (વધારો)/ઘટાડો"
+    ],
+    "22": [
+      "Less: self/captive consumption",
+      "બાદ: પોતાનો વપરાશ"
+    ],
+    "23": [
+      "Other adjustments",
+      "અન્ય ગોઠવણ"
+    ],
+    "24": [
+      "Cost of production of product sold",
+      "વેચાયેલા ઉત્પાદનની પડતર"
+    ],
+    "25": [
+      "Administrative overheads",
+      "વહીવટી ઉપરી ખર્ચ"
+    ],
+    "26": [
+      "Secondary packing cost",
+      "ગૌણ પેકિંગ ખર્ચ"
+    ],
+    "27": [
+      "Selling and distribution overheads",
+      "વેચાણ અને વિતરણ ઉપરી ખર્ચ"
+    ],
+    "28": [
+      "Cost of sales before interest",
+      "વ્યાજ પહેલાં વેચાણ પડતર"
+    ],
+    "29": [
+      "Financing cost",
+      "નાણાકીય ખર્ચ"
+    ],
+    "30": [
+      "Cost of sales",
+      "વેચાણ પડતર"
+    ],
+    "31": [
+      "Net sales realisation",
+      "ચોખ્ખું વેચાણ"
+    ],
+    "32": [
+      "Margin as per cost accounts",
+      "પડતર હિસાબ પ્રમાણે નફો"
+    ]
+  },
+  "control": {
+    "columns": {
+      "poultry": "E",
+      "lah": "F",
+      "backyard": "G",
+      "total": "H",
+      "not_considered": "I",
+      "trading_poultry": "J",
+      "trading_lah": "K",
+      "direct": "L",
+      "balance": "M",
+      "check_zero": "AV"
+    },
+    "rows": {
+      "mfg_sales": 6,
+      "trading_sales": 7,
+      "total_sales": 8,
+      "total_other_income": 25,
+      "total_income": 27,
+      "total_expenses": 396,
+      "pbt": 398,
+      "pbt_as_per_pl": 399,
+      "first": 4,
+      "last": 424
+    },
+    "division_sheets": {
+      "poultry": "Poultry",
+      "lah": "LAH",
+      "backyard": "Backyard"
+    }
+  },
+  "cost_sheet_reco": {
+    "costing_profit_explained": "N37",
+    "product_margin_total": "M45",
+    "explained_total": "N45",
+    "explained_check": "O45",
+    "credits_debits_total": "N69",
+    "stock_financial": "M74",
+    "stock_costing": "M75",
+    "stock_difference": "N75",
+    "financial_profit": "N76",
+    "control_check": "N77",
+    "items_first": 50,
+    "items_last": 69
+  },
+  "d2": {
+    "audited": "D9",
+    "unaudited": "D10",
+    "financial": "D37",
+    "control_check": "D38",
+    "first": 9,
+    "last": 36
+  },
+  "d1": {
+    "rows": {
+      "inactivated": 10,
+      "live": 11,
+      "feed": 12,
+      "antigen": 13
+    },
+    "total": 15
+  },
+  "income_reco_cells": {
+    "control_income": "E3",
+    "annual_report_income": "E5",
+    "difference": "E7",
+    "excise": "E10",
+    "export_incentive": "E11",
+    "exchange_loss": "E12",
+    "explained_total": "E14"
+  }
+}

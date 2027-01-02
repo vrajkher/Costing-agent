@@ -1,0 +1,10 @@
+key,file,role,sha256,sha256_ok
+lah_pdf,01_input_division_financials_lah.pdf,"Input: Hester Biosciences Limited divisional financial statements, period 01-04-17 to 31-03-18, Business Division: LAH, 10 pages",a15fe6f89c89dbe98116dab32bde1fc4083a2b79a5bc4f358d7b610b9f2e335d,True
+backyard_pdf,02_input_division_financials_backyard.pdf,"Input: divisional financial statements, period 01-04-17 to 31-03-18, Business Division: BACKYARD, 10 pages",5f1921c6000ab6c99bf1f6b7bbd0c42cd6f99cda561306f70c3c4fbd536fe46c,True
+annual_report,03_input_annual_report_2017_18.pdf,"Input: 31st Annual Report 2017-18, 172 pages, standalone and consolidated financial statements",4e411a680a3e8ee1f1fb99d30ca3495dd43eb66b76186f36c2eea6b908f72930,True
+income_reco,04_input_income_reconciliation_17_18.xlsx,"Input: Working, Income Reconciliation for 17-18",0a6b0f1655475c14de9f18ecabefcdacc13e13587c61f205378e7b5934fe7cb4,True
+company_pdf,05_input_company_financials_all_divisions.pdf,"Input: financial statements of the whole company (all divisions together), period 01-04-17 to 31-03-18, 10 pages, no division named",325f9b11f04f4bd00b5c9ad83fcb31940905317c0192abc8b91277a1ec005b5f,True
+poultry_pdf,06_input_division_financials_poultry.pdf,"Input: divisional financial statements, period 01-04-17 to 31-03-18, Business Division: POULTRY, 10 pages",570635b812e312efb68fe1a868b77201f29241b08c266f0199584f747059c939,True
+policy,07_output_annexure_a1_a2_a3_policy.xlsx,"Output: annexure Part A1, A2, A3 cost accounting policy, year 2017-18",fb765645f2cf15f5f41452ae3f05b48ee185e7c1ae50cc7360c296c918eb606b,True
+cra3_doc,08_output_cra3.doc,"Output: CRA-3 cost audit report, pharmaceutical products, year 2017-18, Kiran J. Mehta & Co.",84d15997e2c9e496589761f9390dafb873398e6390e344b1881e048659b1c566,True
+workings,09_output_workings_and_annexure.xlsx,"Output: workings and annexure, 28 sheets, Sales to Utility Working",9017272dc64ff693733c40449dd0c981532203d81bd0127c699d052ee251ea9d,True

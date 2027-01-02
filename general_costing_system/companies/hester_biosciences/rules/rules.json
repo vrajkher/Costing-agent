@@ -1,0 +1,426 @@
+[
+ {
+  "id": "H-SRC-01",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "All source files match SHA256SUMS",
+  "check_gu": "બધી સ્ત્રોત ફાઇલ SHA256SUMS સાથે મળે છે",
+  "source": "data/company_source/SHA256SUMS"
+ },
+ {
+  "id": "H-SRC-02",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "All 9 mapped source files are present",
+  "check_gu": "mappingમાંની 9 સ્ત્રોત ફાઇલ હાજર છે",
+  "source": "mapping.json files"
+ },
+ {
+  "id": "H-SRC-03",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "Excel error cells (#REF!, #DIV/0! ...) in the workbooks",
+  "check_gu": "વર્કબુકમાં Excelની ભૂલવાળાં ખાનાં (#REF!, #DIV/0! ...)",
+  "source": "all xlsx"
+ },
+ {
+  "id": "H-SRC-04",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "External workbook links (linked file not supplied)",
+  "check_gu": "બહારની વર્કબુક લિંક (લિંક થયેલી ફાઇલ મળી નથી)",
+  "source": "09 workings external links"
+ },
+ {
+  "id": "H-SRC-05",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "Every followed formula could be evaluated",
+  "check_gu": "અનુસરેલું દરેક સૂત્ર ગણી શકાયું",
+  "source": "formula follower"
+ },
+ {
+  "id": "H-DIV-REVENU",
+  "scope": "company",
+  "group": "Divisions",
+  "check_en": "Revenue from operation: Poultry + LAH + Backyard equals the whole-company statement",
+  "check_gu": "કામગીરીની આવક: Poultry + LAH + Backyard = આખી કંપનીનું પત્રક",
+  "source": "division PDFs 01, 02, 05, 06"
+ },
+ {
+  "id": "H-DIV-OTHER_",
+  "scope": "company",
+  "group": "Divisions",
+  "check_en": "Other income: Poultry + LAH + Backyard equals the whole-company statement",
+  "check_gu": "અન્ય આવક: Poultry + LAH + Backyard = આખી કંપનીનું પત્રક",
+  "source": "division PDFs 01, 02, 05, 06"
+ },
+ {
+  "id": "H-DIV-TOTAL_",
+  "scope": "company",
+  "group": "Divisions",
+  "check_en": "Total revenue: Poultry + LAH + Backyard equals the whole-company statement",
+  "check_gu": "કુલ આવક: Poultry + LAH + Backyard = આખી કંપનીનું પત્રક",
+  "source": "division PDFs 01, 02, 05, 06"
+ },
+ {
+  "id": "H-DIV-TOTAL_",
+  "scope": "company",
+  "group": "Divisions",
+  "check_en": "Total expenses: Poultry + LAH + Backyard equals the whole-company statement",
+  "check_gu": "કુલ ખર્ચ: Poultry + LAH + Backyard = આખી કંપનીનું પત્રક",
+  "source": "division PDFs 01, 02, 05, 06"
+ },
+ {
+  "id": "H-DIV-PROFIT",
+  "scope": "company",
+  "group": "Divisions",
+  "check_en": "Profit before tax: Poultry + LAH + Backyard equals the whole-company statement",
+  "check_gu": "કર પહેલાંનો નફો: Poultry + LAH + Backyard = આખી કંપનીનું પત્રક",
+  "source": "division PDFs 01, 02, 05, 06"
+ },
+ {
+  "id": "H-DIV-NAME",
+  "scope": "company",
+  "group": "Divisions",
+  "check_en": "The PDF with no division name is the whole company (its totals equal the three divisions)",
+  "check_gu": "જે PDFમાં વિભાગનું નામ નથી તે આખી કંપનીનું છે (તેના કુલ ત્રણ વિભાગના સરવાળા જેટલા છે)",
+  "source": "05_input_company_financials_all_divisions.pdf"
+ },
+ {
+  "id": "H-CTL-PBT-POU",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Control Sheet profit before tax, Poultry column, equals the Poultry divisional P&L",
+  "check_gu": "Control Sheetમાં Poultry કૉલમનો કર પહેલાંનો નફો Poultry વિભાગના P&L જેટલો છે",
+  "source": "Control Sheet row 398 / 06_input_division_financials_poultry.pdf"
+ },
+ {
+  "id": "H-CTL-PL-POU",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Control Sheet 'Profit as per P & L A/c', Poultry, equals the Poultry divisional P&L",
+  "check_gu": "Control Sheetમાં Poultryનો 'Profit as per P & L A/c' વિભાગના P&L જેટલો છે",
+  "source": "Control Sheet row 399 / 06_input_division_financials_poultry.pdf"
+ },
+ {
+  "id": "H-CTL-PBT-LAH",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Control Sheet profit before tax, LAH column, equals the LAH divisional P&L",
+  "check_gu": "Control Sheetમાં LAH કૉલમનો કર પહેલાંનો નફો LAH વિભાગના P&L જેટલો છે",
+  "source": "Control Sheet row 398 / 01_input_division_financials_lah.pdf"
+ },
+ {
+  "id": "H-CTL-PL-LAH",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Control Sheet 'Profit as per P & L A/c', LAH, equals the LAH divisional P&L",
+  "check_gu": "Control Sheetમાં LAHનો 'Profit as per P & L A/c' વિભાગના P&L જેટલો છે",
+  "source": "Control Sheet row 399 / 01_input_division_financials_lah.pdf"
+ },
+ {
+  "id": "H-CTL-PBT-BAC",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Control Sheet profit before tax, Backyard column, equals the Backyard divisional P&L",
+  "check_gu": "Control Sheetમાં Backyard કૉલમનો કર પહેલાંનો નફો Backyard વિભાગના P&L જેટલો છે",
+  "source": "Control Sheet row 398 / 02_input_division_financials_backyard.pdf"
+ },
+ {
+  "id": "H-CTL-PL-BAC",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Control Sheet 'Profit as per P & L A/c', Backyard, equals the Backyard divisional P&L",
+  "check_gu": "Control Sheetમાં Backyardનો 'Profit as per P & L A/c' વિભાગના P&L જેટલો છે",
+  "source": "Control Sheet row 399 / 02_input_division_financials_backyard.pdf"
+ },
+ {
+  "id": "H-CTL-PBT-TOT",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Control Sheet profit before tax total equals Poultry + LAH + Backyard columns",
+  "check_gu": "Control Sheetનો કુલ કર પહેલાંનો નફો ત્રણ વિભાગના સરવાળા જેટલો છે",
+  "source": "Control Sheet H398"
+ },
+ {
+  "id": "H-CTL-SPLIT",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Control Sheet: balance M = total H - not considered I - trading J - trading K - direct L",
+  "check_gu": "Control Sheet: બાકી M = કુલ H - ન ગણેલ I - વેપાર J - વેપાર K - સીધું L",
+  "source": "Control Sheet"
+ },
+ {
+  "id": "H-CTL-ALLOC",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Control Sheet: 'Control to be Zero' column AV is zero on every row",
+  "check_gu": "Control Sheet: 'Control to be Zero' કૉલમ AV દરેક લીટી પર શૂન્ય છે",
+  "source": "Control Sheet column AV"
+ },
+ {
+  "id": "H-TB-POU",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Poultry trial balance lines match New Master File (control zero)",
+  "check_gu": "Poultry ટ્રાયલ બેલેન્સની લીટીઓ New Master File સાથે મળે છે",
+  "source": "Poultry column Q"
+ },
+ {
+  "id": "H-TB-LAH",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "LAH trial balance lines match New Master File (control zero)",
+  "check_gu": "LAH ટ્રાયલ બેલેન્સની લીટીઓ New Master File સાથે મળે છે",
+  "source": "LAH column Q"
+ },
+ {
+  "id": "H-TB-BAC",
+  "scope": "company",
+  "group": "Control sheet",
+  "check_en": "Backyard trial balance lines match New Master File (control zero)",
+  "check_gu": "Backyard ટ્રાયલ બેલેન્સની લીટીઓ New Master File સાથે મળે છે",
+  "source": "Backyard column Q"
+ },
+ {
+  "id": "H-B2-01",
+  "scope": "company",
+  "group": "Product costing",
+  "check_en": "Product cost statements (Part B2) rebuilt from Working / Cost-Sheet match the saved annexure",
+  "check_gu": "Working / Cost-Sheet પરથી ફરી બનાવેલાં ઉત્પાદન પડતર પત્રક (Part B2) સાચવેલા જોડાણ સાથે મળે છે",
+  "source": "Part B2 sheets"
+ },
+ {
+  "id": "H-ANN-01",
+  "scope": "company",
+  "group": "Annexure",
+  "check_en": "Part D1, D2, A4 and B1 formulas recomputed from their sources match the saved values",
+  "check_gu": "Part D1, D2, A4 અને B1નાં સૂત્રો તેમના સ્ત્રોત પરથી ફરી ગણતાં સાચવેલા આંકડા સાથે મળે છે",
+  "source": "Part D1, D2, A4, B1"
+ },
+ {
+  "id": "H-PRD-ANTI",
+  "scope": "company",
+  "group": "Product costing",
+  "check_en": "Antigen for Inactivated Vaccines: margin = net sales - cost of sales",
+  "check_gu": "નિષ્ક્રિય રસી માટે એન્ટિજેન: નફો = ચોખ્ખું વેચાણ - વેચાણ પડતર",
+  "source": "Part B2-Antigen"
+ },
+ {
+  "id": "H-PRD-INAC",
+  "scope": "company",
+  "group": "Product costing",
+  "check_en": "Inactivated Vaccines: margin = net sales - cost of sales",
+  "check_gu": "નિષ્ક્રિય રસી: નફો = ચોખ્ખું વેચાણ - વેચાણ પડતર",
+  "source": "Part B2-Inactivated Vaccine"
+ },
+ {
+  "id": "H-PRD-LIVE",
+  "scope": "company",
+  "group": "Product costing",
+  "check_en": "Live Vaccines: margin = net sales - cost of sales",
+  "check_gu": "જીવંત રસી: નફો = ચોખ્ખું વેચાણ - વેચાણ પડતર",
+  "source": "PART-B2- Live"
+ },
+ {
+  "id": "H-PRD-FEED",
+  "scope": "company",
+  "group": "Product costing",
+  "check_en": "Feed Additives (Poultry Nutrition): margin = net sales - cost of sales",
+  "check_gu": "ફીડ એડિટિવ (મરઘાં પોષણ): નફો = ચોખ્ખું વેચાણ - વેચાણ પડતર",
+  "source": "Part B2-Feed Add."
+ },
+ {
+  "id": "H-D1-01",
+  "scope": "company",
+  "group": "Annexure",
+  "check_en": "Part D1 total margin equals the audited product margins",
+  "check_gu": "Part D1નો કુલ નફો ઓડિટ થયેલાં ઉત્પાદનોના નફા જેટલો છે",
+  "source": "Part D1 E15"
+ },
+ {
+  "id": "H-D2-01",
+  "scope": "company",
+  "group": "Annexure",
+  "check_en": "Part D2 audited margin equals Part D1 total margin",
+  "check_gu": "Part D2નો ઓડિટ થયેલો નફો Part D1ના કુલ નફા જેટલો છે",
+  "source": "Part D2 D9"
+ },
+ {
+  "id": "H-D2-02",
+  "scope": "company",
+  "group": "Annexure",
+  "check_en": "Part D2 un-audited margin equals Feed Additives margin",
+  "check_gu": "Part D2નો બિન-ઓડિટ નફો Feed Additivesના નફા જેટલો છે",
+  "source": "Part D2 D10"
+ },
+ {
+  "id": "H-REC-01",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Cost-Sheet product margin total equals audited + un-audited margins",
+  "check_gu": "Cost-Sheetનો ઉત્પાદન નફાનો કુલ સરવાળો ઓડિટ + બિન-ઓડિટ નફા જેટલો છે",
+  "source": "Cost-Sheet M45"
+ },
+ {
+  "id": "H-REC-02",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Cost-Sheet financial profit rebuilt from costing profit and adjustments equals saved N76",
+  "check_gu": "પડતરના નફા અને ગોઠવણો પરથી ફરી ગણેલો Cost-Sheetનો નાણાકીય નફો સાચવેલા N76 જેટલો છે",
+  "source": "Cost-Sheet N76"
+ },
+ {
+  "id": "H-REC-03",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Part D2 financial profit equals Cost-Sheet financial profit",
+  "check_gu": "Part D2નો નાણાકીય નફો Cost-Sheetના નાણાકીય નફા જેટલો છે",
+  "source": "Part D2 D37 / Cost-Sheet N76"
+ },
+ {
+  "id": "H-REC-04",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Cost-Sheet financial profit equals Control Sheet profit before tax as per P&L",
+  "check_gu": "Cost-Sheetનો નાણાકીય નફો Control Sheetના P&L પ્રમાણેના કર પહેલાંના નફા જેટલો છે",
+  "source": "Cost-Sheet N77"
+ },
+ {
+  "id": "H-REC-05",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Annual report standalone profit before tax equals Control Sheet profit as per P&L",
+  "check_gu": "વાર્ષિક અહેવાલનો સ્ટેન્ડઅલોન કર પહેલાંનો નફો Control Sheetના P&L પ્રમાણેના નફા જેટલો છે",
+  "source": "03 annual report"
+ },
+ {
+  "id": "H-REC-06",
+  "scope": "company",
+  "group": "Reconciliation",
+  "check_en": "Whole-company divisional statement profit before tax equals annual report profit before tax",
+  "check_gu": "આખી કંપનીના વિભાગીય પત્રકનો કર પહેલાંનો નફો વાર્ષિક અહેવાલના કર પહેલાંના નફા જેટલો છે",
+  "source": "05 company PDF / 03 annual report"
+ },
+ {
+  "id": "H-INC-01",
+  "scope": "company",
+  "group": "Income",
+  "check_en": "Income reconciliation: total income as per Control Sheet equals whole-company statement total revenue",
+  "check_gu": "આવક મેળવણી: Control Sheet પ્રમાણે કુલ આવક આખી કંપનીના પત્રકની કુલ આવક જેટલી છે",
+  "source": "04 income reconciliation E3"
+ },
+ {
+  "id": "H-INC-02",
+  "scope": "company",
+  "group": "Income",
+  "check_en": "Income reconciliation: total income as per Annual Report equals annual report total revenue",
+  "check_gu": "આવક મેળવણી: વાર્ષિક અહેવાલ પ્રમાણે કુલ આવક વાર્ષિક અહેવાલની કુલ આવક જેટલી છે",
+  "source": "04 income reconciliation E5"
+ },
+ {
+  "id": "H-INC-03",
+  "scope": "company",
+  "group": "Income",
+  "check_en": "Income reconciliation: difference Control Sheet - Annual Report is explained by excise, export incentive and exchange loss",
+  "check_gu": "આવક મેળવણી: Control Sheet - વાર્ષિક અહેવાલનો તફાવત એક્સાઇઝ, નિકાસ પ્રોત્સાહન અને વિનિમય ખોટથી સમજાય છે",
+  "source": "04 income reconciliation E7 / E14"
+ },
+ {
+  "id": "H-A4-01",
+  "scope": "company",
+  "group": "Income",
+  "check_en": "Part A4 total revenue as per financial accounts equals annual report total revenue",
+  "check_gu": "Part A4ની નાણાકીય હિસાબ પ્રમાણે કુલ આવક વાર્ષિક અહેવાલની કુલ આવક જેટલી છે",
+  "source": "Part A4 G21"
+ },
+ {
+  "id": "H-YR-01",
+  "scope": "company",
+  "group": "Year and dates",
+  "check_en": "Report dates: CRA-3, Part A1 board approval, Part A2 signing and Part D6 are dated 28 July 2017, before the year 2017-18 ended on 31 March 2018",
+  "check_gu": "અહેવાલની તારીખ: CRA-3, Part A1 બોર્ડ મંજૂરી, Part A2 સહી અને Part D6 પર 28 જુલાઈ 2017 છે, જે 31 માર્ચ 2018એ પૂરા થયેલા 2017-18 વર્ષ પહેલાંની છે",
+  "source": "08 CRA-3; 07 policy A1 C57, A2 C57; Part D6 B49"
+ },
+ {
+  "id": "H-YR-02",
+  "scope": "company",
+  "group": "Year and dates",
+  "check_en": "Year labels: outputs say 2017-18; PART-B2- Live also shows 2015-16 and 2014-15 on its linked antigen section; the external link points to a 2016-17 folder",
+  "check_gu": "વર્ષનાં લખાણ: output 2017-18 કહે છે; PART-B2- Liveના લિંક થયેલા એન્ટિજેન ભાગમાં 2015-16 અને 2014-15 પણ છે; બહારની લિંક 2016-17 ફોલ્ડર તરફ છે",
+  "source": "07c_year_labels.csv"
+ },
+ {
+  "id": "H-RV-01",
+  "scope": "company",
+  "group": "Review",
+  "check_en": "CRA-3 membership M/4733 (Kiran J. Mehta) differs from Part A2 and D6 membership M/23977 (Maitri K. Mehta)",
+  "check_gu": "CRA-3માં સભ્યપદ M/4733 (Kiran J. Mehta) છે, જ્યારે Part A2 અને D6માં M/23977 (Maitri K. Mehta) છે",
+  "source": "08 CRA-3; 07 policy A2 C37/C41; Part D6"
+ },
+ {
+  "id": "H-RV-02",
+  "scope": "company",
+  "group": "Review",
+  "check_en": "Feed Additives CETA: Part A4 says 2309 9090, Part B2-Feed Add. says 3002 3000; Part A4 marks it not covered under cost audit",
+  "check_gu": "Feed Additivesનું CETA: Part A4માં 2309 9090, Part B2-Feed Add.માં 3002 3000; Part A4 તેને cost auditની બહાર બતાવે છે",
+  "source": "Part A4 B13/F13; Part B2-Feed Add. A9"
+ },
+ {
+  "id": "H-RV-03",
+  "scope": "company",
+  "group": "Review",
+  "check_en": "Hardcoded amounts inside formulas: inactivated captive consumption -1,701,774.82; live captive consumption +2,762,554; antigen other adjustments manual 1,091,217.08; inactivated other adjustments 2,458,726.27",
+  "check_gu": "સૂત્રમાં સીધા લખેલા આંકડા: નિષ્ક્રિય રસીનો પોતાનો વપરાશ -1,701,774.82; જીવંત રસીનો પોતાનો વપરાશ +2,762,554; એન્ટિજેનની અન્ય ગોઠવણ 1,091,217.08; નિષ્ક્રિય રસીની અન્ય ગોઠવણ 2,458,726.27",
+  "source": "Part B2-Inactivated Vaccine E39, E40; PART-B2- Live E39; Working C261"
+ },
+ {
+  "id": "H-RV-04",
+  "scope": "company",
+  "group": "Review",
+  "check_en": "Antigen admin, selling and finance overheads use percentages copied manually from Inactivated Vaccines (notes on Part B2-Antigen)",
+  "check_gu": "એન્ટિજેનના વહીવટી, વેચાણ અને નાણાકીય ઉપરી ખર્ચ નિષ્ક્રિય રસીમાંથી હાથે નકલ કરેલી ટકાવારી વાપરે છે",
+  "source": "Part B2-Antigen L45, L47, L49"
+ },
+ {
+  "id": "H-RV-05",
+  "scope": "company",
+  "group": "Review",
+  "check_en": "Part B2-Antigen line 1 is labelled 'Materials Consumed ... (Eggs)' but its detail lists Growth Media",
+  "check_gu": "Part B2-Antigenની લીટી 1 પર 'Materials Consumed ... (Eggs)' લખ્યું છે, પણ વિગતમાં Growth Media છે",
+  "source": "Part B2-Antigen B21, B67"
+ },
+ {
+  "id": "H-RV-06",
+  "scope": "company",
+  "group": "Review",
+  "check_en": "Trading activity is outside product costing and comes into the reconciliation as trading profit (Poultry and LAH)",
+  "check_gu": "વેપાર પ્રવૃત્તિ ઉત્પાદન પડતરની બહાર છે અને મેળવણીમાં વેપારના નફા તરીકે આવે છે",
+  "source": "Control Sheet J398, K398; Part D2 D28"
+ },
+ {
+  "id": "H-RV-07",
+  "scope": "company",
+  "group": "Review",
+  "check_en": "Part C is nil: CRA-3 says the company is a manufacturing unit only",
+  "check_gu": "Part C ખાલી છે: CRA-3 કહે છે કે કંપની ફક્ત ઉત્પાદન એકમ છે",
+  "source": "Part C; CRA-3"
+ },
+ {
+  "id": "H-RV-08",
+  "scope": "company",
+  "group": "Review",
+  "check_en": "Missing inputs: trial balance exports separately, excise/GST returns, production records, and the linked 2016-17 workbook were not supplied",
+  "check_gu": "ખૂટતા ઇનપુટ: અલગ ટ્રાયલ બેલેન્સ, એક્સાઇઝ/GST રિટર્ન, ઉત્પાદન રેકોર્ડ અને લિંક થયેલી 2016-17 વર્કબુક મળ્યાં નથી",
+  "source": "supplied files"
+ },
+ {
+  "id": "H-RV-09",
+  "scope": "company",
+  "group": "Review",
+  "check_en": "Draft only: not signed, filed or sent",
+  "check_gu": "ફક્ત મુસદ્દો: સહી, ફાઇલ કે મોકલ્યું નથી",
+  "source": "system"
+ }
+]

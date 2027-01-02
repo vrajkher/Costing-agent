@@ -1,0 +1,21 @@
+row,label,amount,formula
+50,Donation,-77000,=-'Control Sheet'!I431
+51,(Write off)/Write back,-3424499.09,=-'Control Sheet'!I439
+52,Exchange Difference,1454278.3448600005,=-'Control Sheet'!I436
+53,Pre Operative Exps/Rounding off,-51122.26419,=-'Control Sheet'!I446
+54,Abnormal loss-Eggs broken,-830132.9318868018,=-'Control Sheet'!E565
+55,Excise duty Provision on stock,0,=-'Control Sheet'!I457
+56,Misc.Income/Rent Received/Insurance Claim Received,3078806.4499999997,=-('Control Sheet'!I440+'Control Sheet'!I441+'Control Sheet'!I442)
+57,Grant,22697205,=-'Control Sheet'!I456
+58,Export Incentives,0,=-'Control Sheet'!I455
+59,Diminition in Investments,0,=-'Control Sheet'!I454
+60,Prior period Exp.,-165471,=-'Control Sheet'!I435
+61,Trading Activity Profit/Loss (Poultry Division) (+/-),57688672.08817756,='Control Sheet'!J398
+62,Transportation Income,10693988,=-('Control Sheet'!I452)
+63,CSR Contribution,-3701000,=-'Control Sheet'!I432
+64,Trading Activity Profit/Loss(LAH Division) (+/-),25937489.059448957,='Control Sheet'!K398
+65,Previous Year I. Tax / Tax Provision,0,='Control Sheet'!I448
+66,Interest on Income Tax & TDS,-1151846,=-('Control Sheet'!I430+'Control Sheet'!I433+'Control Sheet'!I434+'Control Sheet'!I445+'Control Sheet'!I444)
+67,Loss on Damage Goods,0,=-('Control Sheet'!I450)
+68,Profit/(Loss) on sale of assets,491476,=-'Control Sheet'!I437-'Control Sheet'!I453
+69,Chemical,0,=-'Control Sheet'!I459

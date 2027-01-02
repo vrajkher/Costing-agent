@@ -13,7 +13,7 @@ C17='Vejalpur Road, Village - Chhikhodra, Godhra, PIN - 389 001, Gujarat'
 B19='4.' | C19='Address of corporate office of company :'
 C21='Vejalpur Road, Village - Chhikhodra, Godhra, PIN - 389 001, Gujarat'
 B23='5.' | C23='E-mail address of the company :'
-C25='kothisteel@yahoo.com'
+C25='[removed]'
 B27='6.' | C27='Date of beginning of reporting Financial Year :'
 C29='1st April, 2017'
 B31='7.' | C31='Date of end of reporting Financial Year :'
@@ -53,11 +53,11 @@ C17='FRN- 000025'
 B19='4.' | C19="Name of cost auditor/cost auditor's firm :"
 C21='Kiran J. Mehta & Co.'
 B23='5.' | C23="PAN of cost auditor/cost auditor's firm :"
-C25='AAGFK4797E'
+C25='[removed]'
 B27='6.' | C27="Address of cost auditor or cost auditor's firm :"
 C29='257, Ellisbridge Shopping Centre, Opp. M. J. Library, Ahmedabad - 380 006, Gujarat'
 B31='7.' | C31="Email id of cost auditor or cost auditor's firm :"
-C33='kjmehta1977@gmail.com'
+C33='[removed]'
 B35='8.' | C35='Membership number of member signing report :'
 C37='Membership No.- Fellow, M/23977'
 B39='9.' | C39='Name of member signing report :'

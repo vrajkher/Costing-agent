@@ -810,8 +810,8 @@ A4="='D4'!A3"
 J5='Part - D5'
 A6='RELATED PARTY TRANSACTIONS (For the Company as a whole)'
 A8='Sr.' | B8='Name and Address of the Related party' | C8='PAN' | D8='Name of Product / Service' | E8='Nature of transaction (Sales/Purchase etc.)' | F8='Quantity (MT)' | G8='Transfer Price (Rs.)' | H8='Amount (Rs.)' | I8='Normal Price (Rs.)' | J8='Basis adopted to determine Normal price'
-A10=1 | B10='H.K.Ispat Pvt. Ltd.' | C10='AACCH0966K' | D10='Billets' | E10='Sales of Material' | H10=2467527842 | J10='Any Other Method -  Market Price'
-A11=2 | B11='H.K.Ispat Pvt. Ltd.' | C11='AACCH0966K' | D11='Waste & Scrap' | E11='Purchases of Materials' | H11=20369479 | J11='Any Other Method -  Market Price'
+A10=1 | B10='H.K.Ispat Pvt. Ltd.' | C10='[removed]' | D10='Billets' | E10='Sales of Material' | H10=2467527842 | J10='Any Other Method -  Market Price'
+A11=2 | B11='H.K.Ispat Pvt. Ltd.' | C11='[removed]' | D11='Waste & Scrap' | E11='Purchases of Materials' | H11=20369479 | J11='Any Other Method -  Market Price'
 D12='TMT' | H12=59780014
 D13='M.S.Scrap' | H13=17664253
 D14='Pig Iron' | H14=15117691
@@ -820,7 +820,7 @@ D16='Waste & Scrap - Trading' | E16='Purchases of Materials' | H16=70831888
 D17='Silico MG - Trading' | H17=14383138
 D18='Spoing Fines - Trading' | H18=7334182
 D19='CI Scrap - Trading' | H19=3245000
-A20=3 | B20='A.K.Traders' | C20='ANVPK6722B' | D20='Scrap' | E20='Purchases of Raw Materials' | H20=14809670 | J20='Any Other Method -  Market Price'
+A20=3 | B20='A.K.Traders' | C20='[removed]' | D20='Scrap' | E20='Purchases of Raw Materials' | H20=14809670 | J20='Any Other Method -  Market Price'
 A22='Note:- This para is prepared in line with the information reported in the "Notes forming parts of Accounts" and annexed to the Audited Annual Report of the Company relating to sale and purchase of goods and services.'
 ===== SHEET 'D6' dims=A1:L61 state=visible
 A1="='D5'!A1"
@@ -860,7 +860,7 @@ B41='Kiran J. Mehta and Co. (FRN-000025)' | D41='For, Kothi Steel Limited'
 B42='(Cost Auditor)'
 B47='(Partner)' | D47='(Managing Director)' | F47='(Director)'
 B48='Maitri K. Mehta' | D48='Mohammed Firdos A. Kothi' | F48='Suleman Abdulhakim Kothi'
-B49='Membership No. - Fellow, M/23977' | D49='DIN - 00657598' | F49='DIN - 00657642'
+B49='Membership No. - Fellow, M/23977' | D49='DIN - [removed]' | F49='DIN - [removed]'
 B51='Place: Ahmedabad' | D51='=+B51' | F51='=D51'
 B52='Date: 06-10-2018' | D52='=+B52' | F52='=D52'
 B57='Seal' | D57='Stamp' | F57='Stamp'

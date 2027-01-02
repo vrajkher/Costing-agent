@@ -1,6 +1,6 @@
 # Company source data (confidential)
 
-Original files supplied by Vanraj Kher for Kothi Steel Limited, Godhra, costing year 2017-18. Copied unchanged. SHA-256 hashes are in SHA256SUMS.
+Original files supplied by Vanraj Kher for Kothi Steel Limited, Godhra, costing year 2017-18. Copied from the supplied files; email, PAN and DIN values were later replaced with [removed]. SHA-256 hashes are in SHA256SUMS.
 
 | File | What it is |
 |---|---|
@@ -17,4 +17,4 @@ Original files supplied by Vanraj Kher for Kothi Steel Limited, Godhra, costing 
 | 10_input_combined_billet_sales.xlsx | Combined billet sales ledger |
 | 11_input_tmt_sales.xlsx | TMT sales ledger |
 
-These files contain company financial data and some personal details (emails, PAN, DIN). They are kept here because the owner asked for the company data to be included. Do not publish them without the owner's decision.
+These files contain company financial data. Email, PAN and DIN values in them have been replaced with [removed]. They are kept here because the owner asked for the company data to be included. Do not publish them without the owner's decision.

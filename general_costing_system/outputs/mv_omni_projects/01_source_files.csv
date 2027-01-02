@@ -1,6 +1,6 @@
 key,file,role,sha256,sha256_check
 fs,01_input_financial_statements_fy2016_17.xlsx,"Input: financial statements workbook, F.Y. 2016-17",39e7dca7894ba7a55de60260e906b033653ace15afe0fcd5bcd03e04d5c9cb7a,OK
-fs_scan,02_input_audited_financial_statements_scan_fy2016_17.pdf,"Input: scanned audited financial statements, J. T. Shah & Co., year ended 31 March 2017, 34 pages, no text layer",322c7ae4cd2003731175be102170e98e06ec39f56f5d29074b39966f084ded94,OK
+fs_scan,02_input_audited_financial_statements_scan_fy2016_17.pdf,"Input: scanned audited financial statements, J. T. Shah & Co., year ended 31 March 2017, 34 pages, no text layer",2294a77261cbcd11d62b004665f71b6cb0a35ee8dd5ad710d30e550bf3fcf839,OK
 wip,03_input_wip_projectwise_16_17.xlsx,"Input: project-wise opening and closing WIP, WIP16-17",bb3a89362e73ecaac062963347c84f87785f1465331769463f732462dc1d76b1,OK
 wip_scan,04_input_wip_scan_31_03_2017_iiidem_dwarka.pdf,"Input: scanned WIP as on 31.03.2017, work no. 1, IIIDEM Campus, Sector 13 Dwarka, 3 pages",3d32f493d274d37bb0ab4748e71916def5ce0ad00b53b3c82002e5bf854bff07,OK
 prev_a4,05_input_previous_year_annexure_part_a4_2016_17.pdf,"Input: previous year cost audit annexure Part A4, 1 April 2016 to 31 March 2017, 1 page",5e9fdc251f9c075f12a28a3931c9f812d9f26863e8dc3f5f8bb98a183a0dc769,OK

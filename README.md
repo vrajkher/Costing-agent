@@ -50,6 +50,7 @@ This README now describes the general costing system, which covers every company
 | HK Ispat Private Limited, Godhra | `hk_ispat` | steel | `hk_sizewise_control_costing` |
 | M V Omni Projects (India) Limited, Ahmedabad | `mv_omni_projects` | construction and infrastructure | `construction_project_activity_costing` |
 | Hester Biosciences Limited, Ahmedabad | `hester_biosciences` | animal vaccines and biologicals | `animal_vaccine_process_costing` |
+| Arvind Limited, Naroda Road, Ahmedabad | `arvind_limited` | textiles | `textile_division_process_costing` |
 
 `companies/_template/` is the starting folder for a new company.
 
@@ -72,6 +73,7 @@ The mapping Markdown file shows how the inputs are used to fill the data, and ho
 | HK Ispat | `general_costing_system/outputs/hk_ispat/hk_ispat_input_output_mapping_gu.md` | `general_costing_system/outputs/hk_ispat/hk_ispat_flow_gu.md` | `general_costing_system/outputs/hk_ispat/hk_ispat_costing_workflow.png` |
 | M V Omni Projects | `general_costing_system/outputs/mv_omni_projects/mv_omni_input_output_mapping_gu.md` | `general_costing_system/outputs/mv_omni_projects/mv_omni_flow_gu.md` | `general_costing_system/outputs/mv_omni_projects/mv_omni_costing_workflow.png` |
 | Hester Biosciences | `general_costing_system/outputs/hester_biosciences/hester_biosciences_input_output_mapping_gu.md` | `general_costing_system/outputs/hester_biosciences/hester_biosciences_flow_gu.md` | `general_costing_system/outputs/hester_biosciences/hester_biosciences_costing_workflow.png` |
+| Arvind Limited | `general_costing_system/outputs/arvind_limited/arvind_limited_input_output_mapping_gu.md` | `general_costing_system/outputs/arvind_limited/arvind_limited_flow_gu.md` | `general_costing_system/outputs/arvind_limited/arvind_limited_costing_workflow.png` |
 
 English copies of the mapping and flow files are beside the Gujarati files.
 

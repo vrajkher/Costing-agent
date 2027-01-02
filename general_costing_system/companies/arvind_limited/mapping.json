@@ -1,0 +1,70 @@
+{
+  "company": "ARVIND LIMITED",
+  "files": {
+    "fs_tb": "01_input_standalone_fs_balance_sheet_sap_tb.xlsx",
+    "finance_cost": "02_input_finance_cost_divisionwise_monthly.xlsx",
+    "tax_reco": "03_input_reconciliation_of_indirect_taxes.xlsx",
+    "ceta_qty": "04_input_denim_intex_ceta_quantities.xlsx",
+    "policy_xls": "05_output_annexure_a1_a2_a3_policy.xls",
+    "policy": "05b_output_annexure_a1_a2_a3_policy_converted.xlsx",
+    "cra3": "06_output_cra3.docx",
+    "workings": "07_output_workings_and_annexure.xlsx",
+    "car_pdf": "08_output_cost_audit_report_xbrl.pdf"
+  },
+  "file_roles": {
+    "fs_tb": "Input: Arvind Limited standalone FS, balance sheet as on 31 March 2018 (Rs. in crores, division-wise), Review Sheet, INDAS GROUPING, SAP TB",
+    "finance_cost": "Input: Arvind Limited finance cost, division-wise, monthly April 2017 to March 2018 (Rs. in lakhs)",
+    "tax_reco": "Input: Reconciliation of indirect taxes (for the company as a whole)",
+    "ceta_qty": "Input: Denim / Intex / Cotspin / Shirting CETA quantities merged with another CETA",
+    "policy_xls": "Output: annexure Part A1, A2, A3 cost accounting policy, year 2017-18 (.xls)",
+    "policy": "Output: the same policy workbook converted to .xlsx with LibreOffice, used for reading",
+    "cra3": "Output: CRA-3 cost audit report by Kiran J. Mehta & Co., Textiles and Engineering Products, year 2017-18",
+    "workings": "Output: workings and annexure, 24 sheets, B2 to Captive",
+    "car_pdf": "Output: Cost Audit Report (XBRL print), 314 pages, 01/04/2017 to 31/03/2018, CIN L17119GJ1931PLC000093"
+  },
+  "sheets": {
+    "a4": "A4",
+    "b1": "B1",
+    "b2": "B2",
+    "b2_mis": "B2-MIS",
+    "c": "C",
+    "d1": "D1",
+    "d2": "D2",
+    "d3": "D3",
+    "d4": "D4",
+    "d5": "D5",
+    "d6": "D6",
+    "costing_pnl": "Costing PNL",
+    "ceta_summary": "CETA wise Summary-1718",
+    "summary": "Summary 1718",
+    "divisions": [
+      "Ankur-(MIS)",
+      "Denim-(MIS)",
+      "Shirting-(MIS)",
+      "TP-(MIS)",
+      "Intex-(MIS)",
+      "BW-(MIS)",
+      "Cotspin-(MIS)"
+    ],
+    "inter_trans": "Inter Trans.",
+    "captive": "Captive"
+  },
+  "d1": {
+    "first_row": 11,
+    "last_row": 103,
+    "total_row": 104,
+    "sales_col": "D",
+    "cost_col": "E",
+    "margin_col": "F",
+    "check_col": "J"
+  },
+  "d2": {
+    "audited": "D9",
+    "unaudited": "D10",
+    "stock_diff": "D39",
+    "financial": "D48",
+    "control": "D49",
+    "check": "D51"
+  },
+  "tolerance_rs": 1
+}

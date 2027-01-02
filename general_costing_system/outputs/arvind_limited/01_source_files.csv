@@ -1,0 +1,10 @@
+key,file,role,sha256,sha256_ok
+fs_tb,01_input_standalone_fs_balance_sheet_sap_tb.xlsx,"Input: Arvind Limited standalone FS, balance sheet as on 31 March 2018 (Rs. in crores, division-wise), Review Sheet, INDAS GROUPING, SAP TB",ee0e290cfce6fea18ca42fcf2b3ffdb6444fbf4ac14aa9f6d0e51398166cc935,True
+finance_cost,02_input_finance_cost_divisionwise_monthly.xlsx,"Input: Arvind Limited finance cost, division-wise, monthly April 2017 to March 2018 (Rs. in lakhs)",1439769427820d5f48d663b4f63fd949f4f0ba9e39361ea60a60d95e72466b66,True
+tax_reco,03_input_reconciliation_of_indirect_taxes.xlsx,Input: Reconciliation of indirect taxes (for the company as a whole),99d0de9e091d1aeec46d2c4a57031a7fb6bc500fa0ace78eb35f6c8efa9c9c51,True
+ceta_qty,04_input_denim_intex_ceta_quantities.xlsx,Input: Denim / Intex / Cotspin / Shirting CETA quantities merged with another CETA,876501d702a65716b25c36f2ffc2adb30a0fcad9460d2ab230dbff111a09d565,True
+policy_xls,05_output_annexure_a1_a2_a3_policy.xls,"Output: annexure Part A1, A2, A3 cost accounting policy, year 2017-18 (.xls)",d5a7a757545fae717931c86f820336c342d808d644233afa1ec84b84a97b41c3,True
+policy,05b_output_annexure_a1_a2_a3_policy_converted.xlsx,"Output: the same policy workbook converted to .xlsx with LibreOffice, used for reading",655b6b6756e3fbd7a582dc5dfdbb4668b88fbb3c39d131331cda75948c1e5e0d,True
+cra3,06_output_cra3.docx,"Output: CRA-3 cost audit report by Kiran J. Mehta & Co., Textiles and Engineering Products, year 2017-18",76732685ba6168feea2a8f97cdb5e348e6d2e6a76e399ed2a16aadf53955f3d2,True
+workings,07_output_workings_and_annexure.xlsx,"Output: workings and annexure, 24 sheets, B2 to Captive",23030ed8ea30633b1905b96945ebdf50591dfbc1cc37343c02efe6516ce7f052,True
+car_pdf,08_output_cost_audit_report_xbrl.pdf,"Output: Cost Audit Report (XBRL print), 314 pages, 01/04/2017 to 31/03/2018, CIN L17119GJ1931PLC000093",b55ce2eafde5c7b4d3e7a94cb9207021c878bfe6b3bed8e8154f3103d3156ce4,True

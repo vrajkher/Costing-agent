@@ -1,0 +1,47 @@
+line,amount,recomputed,source
+D2 row 8: Profit/Loss as per Cost Accounting Records,,,Part D2
+D2 row 9: (a) For the audited product(s)/service(s),1851206490.1431067,1851206490.1431067,Part D2
+D2 row 10: (b) For the un-audited product(s)/service(s),401416311.7956689,401416311.7956689,Part D2
+D2 row 12: Add: Incomes not considered in cost accounts:,,,Part D2
+D2 row 13: (a) Foreign Exchange Rate Difference,1238136705.0800002,1238136705.0800002,Part D2
+D2 row 14: (b) Other Miscellaneous Income,64549765.820006,64549765.820006,Part D2
+D2 row 15: (c) Income from Other Invesments,-37661966.00000001,-37661966.00000001,Part D2
+D2 row 16: (d) Profit/(Loss) on Sale of Fixed Assets,310661839.2,310661839.2,Part D2
+D2 row 17: (e) Lease Income,841540,841540.0,Part D2
+D2 row 18: (f) Notice Pay recovered,4440459.37,4440459.37,Part D2
+D2 row 19: (g) Service Tax Refund,14537534,14537534.0,Part D2
+D2 row 20: (h) Insurance Claim,6511235.7,6511235.7,Part D2
+D2 row 21: (i) Sundary Credits/Debit Written off/Provision (Net),127633651.46,127633651.46,Part D2
+D2 row 22: (j) Property Rent- Other,19462319.24,19462319.24,Part D2
+D2 row 23: (k) Scrap Sales- Other than Waste,131466216.00000001,131466216.00000001,Part D2
+D2 row 24: (l) INDAS Adjustments - Net effects,48789382,48789382.0,Part D2
+D2 row 25: (m) Commission Income,0,0.0,Part D2
+D2 row 26: (i) Share Of( Profits) / Losses In Partnership Firm,1761551.48,1761551.48,Part D2
+D2 row 28: Less: Expenses not considered in cost accounts:,,,Part D2
+D2 row 29: (a) CSR Expense - Donation,-136461000,-136461000.0,Part D2
+D2 row 30: (b) Penalty,0,-0.0,Part D2
+D2 row 31: (c) Turnkey project Erection Charges,-92190214.77,-92190214.77,Part D2
+D2 row 32: (d) Fixed Assets Written off,0,-0.0,Part D2
+D2 row 33: (e) Profit/(Loss) on Sale of raw Material/Stores,21404171.999999996,21404171.999999996,Part D2
+D2 row 34: (f) Retrenchment Compensation - Workers,0,-0.0,Part D2
+D2 row 35: (g) Settlement of Disputed Claims,,,Part D2
+D2 row 36: (h) Trading Activity Margin,-22862901.06505985,-22862901.06505985,Part D2
+D2 row 39: Add /Less: Difference in Valuation of stock between Financial accounts and Cost accounts,-1037513743.3619356,-1037513743.3619356,Part D2
+D2 row 41: Add: Overvaluation of Closing Stock in Financial Accounts,,,Part D2
+D2 row 42: Add: Undervaluation of Opening Stock in Financial Accounts,,,Part D2
+D2 row 43: Less: Undervaluation of Closing Stock in Financial Accounts,-383437121.65355873,-383437121.65355873,Part D2
+D2 row 44: Less: Overvaluation of Opening Stock in Financial Accounts,-654076621.7083769,-654076621.7083769,Part D2
+"D2 row 46: Other adjustments, if any",,,Part D2
+D2 row 48: Profit/Loss as per Financial Accounts (Excluding Other Comprehensive Income for Company following Ind AS),2916129348.091786,2916129348.091786,Part D2
+"Cost profit, audited products",1851206490.1431067,,Part D2 D9 = Part D1 F104
+"Cost profit, unaudited products",401416311.7956689,,Part D2 D10
+"Cost profit, audited + unaudited",2252622801.9387755,,D2 D9 + D10
+Incomes not considered in cost accounts,1931130233.350006,,Part D2 D13:D26
+Expenses not considered in cost accounts (already signed),-230109943.83505985,,Part D2 D29:D36
+Stock valuation difference,-1037513743.3619356,,Part D2 D39
+Financial profit rebuilt,2916129348.0917864,,sum of the lines above
+Financial profit as per Part D2,2916129348.091786,,Part D2 D48
+Financial profit control (Costing PNL PBT),2916129348.119942,,Part D2 D49 = -Costing PNL D7 x 10^5
+Part D2 control check,-0.028156280517578125,,Part D2 D51
+"SAP TB Profit & Loss for the Year (119000-CURRENT), sign reversed",2500429348.12,,01 SAP TB
+"Cost audit report PDF, profit as per financial accounts",2916129348.0,,08 PDF page 303

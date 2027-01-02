@@ -1,0 +1,538 @@
+[
+ {
+  "id": "A-SRC-01",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "All source files match SHA256SUMS",
+  "check_gu": "બધી સ્ત્રોત ફાઇલ SHA256SUMS સાથે મળે છે",
+  "source": "data/company_source/SHA256SUMS"
+ },
+ {
+  "id": "A-SRC-02",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "All 9 mapped source files are present",
+  "check_gu": "mappingમાંની 9 સ્ત્રોત ફાઇલ હાજર છે",
+  "source": "mapping.json files"
+ },
+ {
+  "id": "A-SRC-03",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "Excel error cells (#REF!, #N/A, #DIV/0!, #NAME?, #VALUE!) in the workbooks",
+  "check_gu": "વર્કબુકમાં Excelની ભૂલવાળાં ખાનાં (#REF!, #N/A, #DIV/0!, #NAME?, #VALUE!)",
+  "source": "all workbooks"
+ },
+ {
+  "id": "A-SRC-04",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "External workbook links in the workings (linked files not supplied)",
+  "check_gu": "કાર્યપત્રકમાં બહારની વર્કબુકની લિંક (લિંક થયેલી ફાઇલ મળી નથી)",
+  "source": "07 workings external links"
+ },
+ {
+  "id": "A-SRC-05",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "External workbook links left in the input workbooks (cached values used)",
+  "check_gu": "ઇનપુટ વર્કબુકમાં રહેલી બહારની લિંક (સાચવેલા આંકડા વપરાયા)",
+  "source": "input workbooks"
+ },
+ {
+  "id": "A-SRC-06",
+  "scope": "company",
+  "group": "Source files",
+  "check_en": "Every formula could be evaluated by the formula engine",
+  "check_gu": "દરેક સૂત્ર ફરી ગણી શકાયું",
+  "source": "formula engine"
+ },
+ {
+  "id": "A-CAL-01",
+  "scope": "company",
+  "group": "Recomputation",
+  "check_en": "Every formula in the workings recomputed from constant cells equals the saved value (tolerance Rs 1)",
+  "check_gu": "કાર્યપત્રકનું દરેક સૂત્ર સ્થિર ખાનાંથી ફરી ગણતાં સાચવેલા આંકડા જેટલું આવે છે (મર્યાદા ₹1)",
+  "source": "02_formula_recomputation.csv"
+ },
+ {
+  "id": "A-CAL-02",
+  "scope": "company",
+  "group": "Recomputation",
+  "check_en": "Formulas on sheet Summary 1718 recomputed and equal the saved values",
+  "check_gu": "Summary 1718 પત્રકનાં સૂત્રો ફરી ગણતાં સાચવેલા આંકડા જેટલાં આવે છે",
+  "source": "07 workings, Summary 1718"
+ },
+ {
+  "id": "A-CAL-03",
+  "scope": "company",
+  "group": "Recomputation",
+  "check_en": "Formulas on sheet CETA wise Summary-1718 recomputed and equal the saved values",
+  "check_gu": "CETA wise Summary-1718 પત્રકનાં સૂત્રો ફરી ગણતાં સાચવેલા આંકડા જેટલાં આવે છે",
+  "source": "07 workings, CETA wise Summary-1718"
+ },
+ {
+  "id": "A-CAL-04",
+  "scope": "company",
+  "group": "Recomputation",
+  "check_en": "Formulas on sheet B2-MIS recomputed and equal the saved values",
+  "check_gu": "B2-MIS પત્રકનાં સૂત્રો ફરી ગણતાં સાચવેલા આંકડા જેટલાં આવે છે",
+  "source": "07 workings, B2-MIS"
+ },
+ {
+  "id": "A-CAL-05",
+  "scope": "company",
+  "group": "Recomputation",
+  "check_en": "Formulas on sheet D1 recomputed and equal the saved values",
+  "check_gu": "D1 પત્રકનાં સૂત્રો ફરી ગણતાં સાચવેલા આંકડા જેટલાં આવે છે",
+  "source": "07 workings, D1"
+ },
+ {
+  "id": "A-CAL-06",
+  "scope": "company",
+  "group": "Recomputation",
+  "check_en": "Formulas on sheet D2 recomputed and equal the saved values",
+  "check_gu": "D2 પત્રકનાં સૂત્રો ફરી ગણતાં સાચવેલા આંકડા જેટલાં આવે છે",
+  "source": "07 workings, D2"
+ },
+ {
+  "id": "A-CAL-07",
+  "scope": "company",
+  "group": "Recomputation",
+  "check_en": "Formulas on sheet Costing PNL recomputed and equal the saved values",
+  "check_gu": "Costing PNL પત્રકનાં સૂત્રો ફરી ગણતાં સાચવેલા આંકડા જેટલાં આવે છે",
+  "source": "07 workings, Costing PNL"
+ },
+ {
+  "id": "A-CAL-08",
+  "scope": "company",
+  "group": "Recomputation",
+  "check_en": "Division MIS totals (cost of sales and margin) recomputed",
+  "check_gu": "વિભાગનાં MIS પત્રકનાં કુલ (વેચાણની પડતર અને માર્જિન) ફરી ગણ્યાં",
+  "source": "03_division_mis_totals.csv"
+ },
+ {
+  "id": "A-CAL-09",
+  "scope": "company",
+  "group": "Recomputation",
+  "check_en": "Division margin in Summary 1718 (rows 118-124) equals the division MIS margin",
+  "check_gu": "Summary 1718 (હરોળ 118-124)નો વિભાગ માર્જિન વિભાગના MIS માર્જિન જેટલો છે",
+  "source": "Summary 1718 C118:C124"
+ },
+ {
+  "id": "A-D1-01",
+  "scope": "company",
+  "group": "Part D1",
+  "check_en": "Rebuilt Part D1 sales, cost of sales and margin equal the annexure",
+  "check_gu": "ફરી બનાવેલ Part D1નું વેચાણ, વેચાણની પડતર અને માર્જિન જોડાણ જેટલાં છે",
+  "source": "04b_comparison_with_annexure_d1.csv"
+ },
+ {
+  "id": "A-D1-02",
+  "scope": "company",
+  "group": "Part D1",
+  "check_en": "Sum of rebuilt product margins equals Part D1 total margin",
+  "check_gu": "ફરી ગણેલા ઉત્પાદન માર્જિનનો સરવાળો Part D1ના કુલ માર્જિન જેટલો છે",
+  "source": "Part D1 F104"
+ },
+ {
+  "id": "A-D1-03",
+  "scope": "company",
+  "group": "Part D1",
+  "check_en": "Part D1 total sales equals Part A4 total net operational revenue",
+  "check_gu": "Part D1નું કુલ વેચાણ Part A4ની કુલ ચોખ્ખી કામગીરી આવક જેટલું છે",
+  "source": "Part D1 D104 vs D105"
+ },
+ {
+  "id": "A-D1-04",
+  "scope": "company",
+  "group": "Part D1",
+  "check_en": "Part D1 total margin equals Part D2 audited cost profit",
+  "check_gu": "Part D1નો કુલ માર્જિન Part D2ના ઓડિટ થયેલા પડતર નફા જેટલો છે",
+  "source": "Part D1 F105 vs D2 D9"
+ },
+ {
+  "id": "A-D1-05",
+  "scope": "company",
+  "group": "Part D1",
+  "check_en": "Part D1 margin equals the B2-MIS product cost statement margin (column J check)",
+  "check_gu": "Part D1નો માર્જિન B2-MIS ઉત્પાદન પડતર પત્રકના માર્જિન જેટલો છે (ખાનું J)",
+  "source": "04c_comparison_d1_with_b2_mis.csv"
+ },
+ {
+  "id": "A-D1-06",
+  "scope": "company",
+  "group": "Part D1",
+  "check_en": "Part D1 cost of sales formulas multiplied by zero",
+  "check_gu": "Part D1માં વેચાણની પડતરનાં સૂત્રો શૂન્ય વડે ગુણેલાં છે",
+  "source": "Part D1 column E"
+ },
+ {
+  "id": "A-D1-07",
+  "scope": "company",
+  "group": "Part D1",
+  "check_en": "Serial numbers in Part D1 are unique",
+  "check_gu": "Part D1ના ક્રમાંક અલગ અલગ છે",
+  "source": "Part D1 column A"
+ },
+ {
+  "id": "A-D2-01",
+  "scope": "company",
+  "group": "Part D2",
+  "check_en": "Financial profit rebuilt from D2 lines equals Part D2 financial profit",
+  "check_gu": "D2ની લીટીઓ પરથી ફરી ગણેલો નાણાકીય નફો Part D2ના નાણાકીય નફા જેટલો છે",
+  "source": "Part D2 D48"
+ },
+ {
+  "id": "A-D2-02",
+  "scope": "company",
+  "group": "Part D2",
+  "check_en": "Part D2 control check is zero",
+  "check_gu": "Part D2ની તપાસ શૂન્ય છે",
+  "source": "Part D2 D51"
+ },
+ {
+  "id": "A-D2-03",
+  "scope": "company",
+  "group": "Part D2",
+  "check_en": "Costing PNL profit before tax equals Part D2 financial profit",
+  "check_gu": "Costing PNLનો કર પહેલાંનો નફો Part D2ના નાણાકીય નફા જેટલો છે",
+  "source": "Costing PNL D7 vs D2 D48"
+ },
+ {
+  "id": "A-D2-04",
+  "scope": "company",
+  "group": "Part D2",
+  "check_en": "Cost audit report PDF audited cost profit equals Part D2",
+  "check_gu": "કોસ્ટ ઓડિટ રિપોર્ટ PDFનો ઓડિટ થયેલો પડતર નફો Part D2 જેટલો છે",
+  "source": "08 PDF page 303 vs D2 D9"
+ },
+ {
+  "id": "A-D2-05",
+  "scope": "company",
+  "group": "Part D2",
+  "check_en": "Cost audit report PDF unaudited cost profit equals Part D2",
+  "check_gu": "કોસ્ટ ઓડિટ રિપોર્ટ PDFનો ઓડિટ ન થયેલો પડતર નફો Part D2 જેટલો છે",
+  "source": "08 PDF page 303 vs D2 D10"
+ },
+ {
+  "id": "A-D2-06",
+  "scope": "company",
+  "group": "Part D2",
+  "check_en": "Cost audit report PDF financial profit equals Part D2",
+  "check_gu": "કોસ્ટ ઓડિટ રિપોર્ટ PDFનો નાણાકીય નફો Part D2 જેટલો છે",
+  "source": "08 PDF page 303 vs D2 D48"
+ },
+ {
+  "id": "A-D2-07",
+  "scope": "company",
+  "group": "Part D2",
+  "check_en": "SAP TB 'Profit & Loss for the Year' (119000-CURRENT) equals Part D2 financial profit",
+  "check_gu": "SAP TBનો 'Profit & Loss for the Year' (119000-CURRENT) Part D2ના નાણાકીય નફા જેટલો છે",
+  "source": "01 SAP TB vs D2 D48"
+ },
+ {
+  "id": "A-D2-08",
+  "scope": "company",
+  "group": "Part D2",
+  "check_en": "SAP TB balances to zero",
+  "check_gu": "SAP TBનો સરવાળો શૂન્ય છે",
+  "source": "01 SAP TB column D"
+ },
+ {
+  "id": "A-IN-01",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Excise duty payable",
+  "check_gu": "ચૂકવવાપાત્ર એક્સાઇઝ ડ્યુટી",
+  "source": "03 tax reco F18 vs D6 D22"
+ },
+ {
+  "id": "A-IN-02",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Excise duty paid",
+  "check_gu": "ચૂકવેલી એક્સાઇઝ ડ્યુટી",
+  "source": "03 tax reco F26 vs D6 D30"
+ },
+ {
+  "id": "A-IN-03",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Excise duty recovered",
+  "check_gu": "વસૂલ કરેલી એક્સાઇઝ ડ્યુટી",
+  "source": "03 tax reco F27 vs D6 D31"
+ },
+ {
+  "id": "A-IN-04",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Service tax payable",
+  "check_gu": "ચૂકવવાપાત્ર સર્વિસ ટેક્સ",
+  "source": "03 tax reco G18 vs D6 E22"
+ },
+ {
+  "id": "A-IN-05",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "VAT/CST payable",
+  "check_gu": "ચૂકવવાપાત્ર VAT/CST",
+  "source": "03 tax reco I18 vs D6 G22"
+ },
+ {
+  "id": "A-IN-06",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "IGST paid",
+  "check_gu": "ચૂકવેલો IGST",
+  "source": "03 tax reco J26 vs D6 J30"
+ },
+ {
+  "id": "A-IN-07",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "CGST paid",
+  "check_gu": "ચૂકવેલો CGST",
+  "source": "03 tax reco K26 vs D6 K30"
+ },
+ {
+  "id": "A-IN-08",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "SGST paid",
+  "check_gu": "ચૂકવેલો SGST",
+  "source": "03 tax reco L26 vs D6 L30"
+ },
+ {
+  "id": "A-IN-09",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Assessable value before GST",
+  "check_gu": "GST પહેલાંનું કરપાત્ર મૂલ્ય",
+  "source": "03 tax reco D13 vs A4 F118 turnover as per excise"
+ },
+ {
+  "id": "A-IN-10",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Excise duty in D3 value addition",
+  "check_gu": "D3 મૂલ્ય વૃદ્ધિમાં એક્સાઇઝ ડ્યુટી",
+  "source": "D6 D31 recovered vs D3 C11"
+ },
+ {
+  "id": "A-IN-11",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Finance cost for the year (lakhs)",
+  "check_gu": "વર્ષનો નાણાકીય ખર્ચ (લાખમાં)",
+  "source": "02 finance cost AF5 vs Costing PNL D1230"
+ },
+ {
+  "id": "A-IN-12",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Finance cost, sum of 12 months (lakhs)",
+  "check_gu": "12 મહિનાના નાણાકીય ખર્ચનો સરવાળો (લાખમાં)",
+  "source": "02 finance cost monthly columns vs 02 finance cost AF5"
+ },
+ {
+  "id": "A-IN-13",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Finance cost distributed in D3",
+  "check_gu": "D3માં વહેંચાયેલો નાણાકીય ખર્ચ",
+  "source": "02 finance cost AF5 x 10^5 vs D3 C33"
+ },
+ {
+  "id": "A-IN-14",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Equity share capital: standalone balance sheet (Rs crore x 10^7) equals Part D4 within rounding of Rs 1 lakh",
+  "check_gu": "ઇક્વિટી શેર મૂડી: સ્ટેન્ડઅલોન બેલેન્સ શીટ Part D4 સાથે ₹1 લાખના રાઉન્ડિંગ સુધી મળે છે",
+  "source": "01 BS BJ43 vs D4 D9"
+ },
+ {
+  "id": "A-IN-15",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Other equity: standalone balance sheet (Rs crore x 10^7) equals Part D4 within rounding of Rs 1 lakh",
+  "check_gu": "અન્ય ઇક્વિટી: સ્ટેન્ડઅલોન બેલેન્સ શીટ Part D4 સાથે ₹1 લાખના રાઉન્ડિંગ સુધી મળે છે",
+  "source": "01 BS BJ44 vs D4 D10"
+ },
+ {
+  "id": "A-IN-16",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Long term borrowings: standalone balance sheet (Rs crore x 10^7) equals Part D4 within rounding of Rs 1 lakh",
+  "check_gu": "લાંબા ગાળાની ઉછીની રકમ: સ્ટેન્ડઅલોન બેલેન્સ શીટ Part D4 સાથે ₹1 લાખના રાઉન્ડિંગ સુધી મળે છે",
+  "source": "01 BS BJ53 vs D4 D11"
+ },
+ {
+  "id": "A-IN-17",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Current assets: standalone balance sheet (Rs crore x 10^7) equals Part D4 within rounding of Rs 1 lakh",
+  "check_gu": "ચાલુ મિલકતો: સ્ટેન્ડઅલોન બેલેન્સ શીટ Part D4 સાથે ₹1 લાખના રાઉન્ડિંગ સુધી મળે છે",
+  "source": "01 BS BJ36 vs D4 D14"
+ },
+ {
+  "id": "A-IN-18",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Current liabilities: standalone balance sheet (Rs crore x 10^7) equals Part D4 within rounding of Rs 1 lakh",
+  "check_gu": "ચાલુ જવાબદારીઓ: સ્ટેન્ડઅલોન બેલેન્સ શીટ Part D4 સાથે ₹1 લાખના રાઉન્ડિંગ સુધી મળે છે",
+  "source": "01 BS BJ73 vs D4 D15"
+ },
+ {
+  "id": "A-IN-19",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Net worth / total equity: standalone balance sheet (Rs crore x 10^7) equals Part D4 within rounding of Rs 1 lakh",
+  "check_gu": "નેટ વર્થ / કુલ ઇક્વિટી: સ્ટેન્ડઅલોન બેલેન્સ શીટ Part D4 સાથે ₹1 લાખના રાઉન્ડિંગ સુધી મળે છે",
+  "source": "01 BS BJ46 vs D4 D18"
+ },
+ {
+  "id": "A-IN-20",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Balance sheet balances",
+  "check_gu": "બેલેન્સ શીટનો મેળ",
+  "source": "01 BS BJ38 total assets vs 01 BS BJ75 total equity and liabilities"
+ },
+ {
+  "id": "A-QTY-01",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "CETA quantity total, Denim (fabrics merged)",
+  "check_gu": "CETA જથ્થાની તપાસ: CETA quantity total, Denim (fabrics merged)",
+  "source": "04 sum B3:B18 vs 04 B39"
+ },
+ {
+  "id": "A-QTY-02",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Produced quantity, Denim (fabrics merged)",
+  "check_gu": "CETA જથ્થાની તપાસ: Produced quantity, Denim (fabrics merged)",
+  "source": "04 B41 vs 07 Denim-(MIS)!BF1"
+ },
+ {
+  "id": "A-QTY-03",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "CETA quantity total, Intex",
+  "check_gu": "CETA જથ્થાની તપાસ: CETA quantity total, Intex",
+  "source": "04 sum E3:E12 vs 04 E39"
+ },
+ {
+  "id": "A-QTY-04",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Produced quantity, Intex",
+  "check_gu": "CETA જથ્થાની તપાસ: Produced quantity, Intex",
+  "source": "04 E41 vs 07 Intex-(MIS)!V1"
+ },
+ {
+  "id": "A-QTY-05",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "CETA quantity total, Denim (yarn merged)",
+  "check_gu": "CETA જથ્થાની તપાસ: CETA quantity total, Denim (yarn merged)",
+  "source": "04 sum H3:H5 vs 04 H39"
+ },
+ {
+  "id": "A-QTY-06",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Produced quantity, Denim (yarn merged)",
+  "check_gu": "CETA જથ્થાની તપાસ: Produced quantity, Denim (yarn merged)",
+  "source": "04 H41 vs 07 Denim-(MIS)!BE1"
+ },
+ {
+  "id": "A-QTY-07",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "CETA quantity total, Cotspin",
+  "check_gu": "CETA જથ્થાની તપાસ: CETA quantity total, Cotspin",
+  "source": "04 sum K3:K5 vs 04 K39"
+ },
+ {
+  "id": "A-QTY-08",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Produced quantity, Cotspin",
+  "check_gu": "CETA જથ્થાની તપાસ: Produced quantity, Cotspin",
+  "source": "04 K41 vs 07 Cotspin-(MIS)!AH1"
+ },
+ {
+  "id": "A-QTY-09",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "CETA quantity total, Shirting",
+  "check_gu": "CETA જથ્થાની તપાસ: CETA quantity total, Shirting",
+  "source": "04 sum N3:N38 vs 04 N39"
+ },
+ {
+  "id": "A-QTY-10",
+  "scope": "company",
+  "group": "Inputs",
+  "check_en": "Produced quantity, Shirting",
+  "check_gu": "CETA જથ્થાની તપાસ: Produced quantity, Shirting",
+  "source": "04 N41 vs 07 Shirting-(MIS)!CE1"
+ },
+ {
+  "id": "A-YR-01",
+  "scope": "company",
+  "group": "Year labels",
+  "check_en": "CETA wise Summary-1718 and Summary 1718 headers say 'Arvind Ltd. 2016-17'",
+  "check_gu": "CETA wise Summary-1718 અને Summary 1718 પર 'Arvind Ltd. 2016-17' લખેલું છે",
+  "source": "CETA wise Summary-1718 A1, Summary 1718 A1"
+ },
+ {
+  "id": "A-YR-02",
+  "scope": "company",
+  "group": "Year labels",
+  "check_en": "Finance cost input column E4 is headed \"Upto May'16\"",
+  "check_gu": "Finance cost ઇનપુટના E4 ખાના પર \"Upto May'16\" લખેલું છે",
+  "source": "02 finance cost E4"
+ },
+ {
+  "id": "A-YR-03",
+  "scope": "company",
+  "group": "Year labels",
+  "check_en": "Hidden sheet B2 production row is labelled 2016-17",
+  "check_gu": "છુપાયેલા B2 પત્રકની ઉત્પાદન હરોળ પર 2016-17 લખેલું છે",
+  "source": "B2 B15"
+ },
+ {
+  "id": "A-ID-01",
+  "scope": "company",
+  "group": "Identity",
+  "check_en": "Membership number agrees between policy A2 and CRA-3",
+  "check_gu": "નીતિ A2 અને CRA-3નો સભ્યપદ નંબર સરખો છે",
+  "source": "A2 C37, CRA-3"
+ },
+ {
+  "id": "A-ID-02",
+  "scope": "company",
+  "group": "Identity",
+  "check_en": "CRA-3, policy and cost audit report are for 2017-18",
+  "check_gu": "CRA-3, નીતિ અને કોસ્ટ ઓડિટ રિપોર્ટ 2017-18નાં છે",
+  "source": "CRA-3, A1 B2"
+ },
+ {
+  "id": "A-ID-03",
+  "scope": "company",
+  "group": "Identity",
+  "check_en": "Signing dates: CRA-3 dated, policy board approval",
+  "check_gu": "સહીની તારીખો: CRA-3 અને નીતિની બોર્ડ મંજૂરી",
+  "source": "CRA-3, A1 C57"
+ },
+ {
+  "id": "A-ID-04",
+  "scope": "company",
+  "group": "Identity",
+  "check_en": "Cost audit report PDF page count",
+  "check_gu": "કોસ્ટ ઓડિટ રિપોર્ટ PDFનાં પાનાં",
+  "source": "08 PDF"
+ }
+]

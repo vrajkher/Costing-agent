@@ -1,0 +1,22 @@
+{
+  "company_id": "arvind_limited",
+  "company_name": "ARVIND LIMITED, Naroda Road, Ahmedabad",
+  "company_name_gu": "અરવિંદ લિમિટેડ, નરોડા રોડ, અમદાવાદ",
+  "period_en": "The annexure sheets, policy A1-A3, CRA-3 and the cost audit report say 2017-18 (01-04-2017 to 31-03-2018). The CETA wise Summary-1718 and Summary 1718 sheets carry the header 'Arvind Ltd. 2016-17', and the finance cost input has a column headed \"Upto May'16\". See the review list. No year conflict was resolved by the agent.",
+  "period_gu": "જોડાણનાં પત્રકો, નીતિ A1-A3, CRA-3 અને કોસ્ટ ઓડિટ રિપોર્ટ 2017-18 (01-04-2017 થી 31-03-2018) કહે છે. CETA wise Summary-1718 અને Summary 1718 પત્રક પર 'Arvind Ltd. 2016-17' લખેલું છે, અને finance cost ઇનપુટમાં \"Upto May'16\" ખાનું છે. Review યાદી જુઓ. Agentએ વર્ષનો કોઈ ફેરફાર ઉકેલ્યો નથી.",
+  "financial_year": "2017-18 as labelled on the outputs (year-label conflicts kept for CMA review)",
+  "industry": "textiles",
+  "method": "textile_division_process_costing",
+  "mapping": "mapping.json",
+  "data_dir": "data/company_source",
+  "knowledge_base": "knowledge_base",
+  "rules": "rules/company_rules.py",
+  "rule_catalogue": "rules/rules.json",
+  "missing_inputs": [
+    "Linked workbook Arvind Costing- 2016-17- (23-9-17) Final.xlsx (external link [3] used by A4!I116) and two older linked files (2011-12 raw material and ankur costing summary)",
+    "Standalone statement of profit and loss for 2017-18 (the FS input has the balance sheet, review sheet, INDAS grouping and SAP TB, but no P&L statement)",
+    "Annual report 2017-18",
+    "Excise / GST returns supporting the indirect tax reconciliation",
+    "Unit-wise and product-wise cost statements kept by the company (CRA-3 says they are kept in the company)"
+  ]
+}

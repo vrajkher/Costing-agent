@@ -1,0 +1,31 @@
+check,source_a,value_a,source_b,value_b,difference_b_minus_a,match,note
+Excise duty payable,03 tax reco F18,44336355,D6 D22,44336355,0.0,True,
+Excise duty paid,03 tax reco F26,44336355,D6 D30,44336355,0.0,True,
+Excise duty recovered,03 tax reco F27,44336355,D6 D31,25920737,-18415618.0,False,Input says recovered equals paid; D6 recovered is lower.
+Service tax payable,03 tax reco G18,6850763,D6 E22,6850763,0.0,True,
+VAT/CST payable,03 tax reco I18,61224901.445,D6 G22,61224901.445,0.0,True,
+IGST paid,03 tax reco J26,1331916458.5976553,D6 J30,1331916458.5976553,0.0,True,
+CGST paid,03 tax reco K26,588817472.569,D6 K30,588817472.569,0.0,True,
+SGST paid,03 tax reco L26,256551359.47900003,D6 L30,256551359.47900003,0.0,True,
+Assessable value before GST,03 tax reco D13,18744849085.239983,A4 F118 turnover as per excise,18744849085.239983,0.0,True,
+Excise duty in D3 value addition,D6 D31 recovered,25920737,D3 C11,25920737,0.0,True,
+Finance cost for the year (lakhs),02 finance cost AF5,17768.480692899997,Costing PNL D1230,17768.480692900004,7.275957614183426e-12,True,
+"Finance cost, sum of 12 months (lakhs)",02 finance cost monthly columns,17768.4806929,02 finance cost AF5,17768.480692899997,-3.637978807091713e-12,True,
+Finance cost distributed in D3,02 finance cost AF5 x 10^5,1776848069.2899997,D3 C33,1776848069,-0.28999972343444824,True,
+Equity share capital,01 BS BJ43,2586175190.0,D4 D9,2586200000,24810.0,False,D4 is rounded.
+Other equity,01 BS BJ44,28996160213.68,D4 D10,28996100000,-60213.680000305176,False,D4 is rounded.
+Long term borrowings,01 BS BJ53,7759802431.559999,D4 D11,7759800000,-2431.5599994659424,False,D4 is rounded.
+Current assets,01 BS BJ36,28519483372.159992,D4 D14,28519500000,16627.840007781982,False,D4 is rounded.
+Current liabilities,01 BS BJ73,29461201171.64,D4 D15,29461300000,98828.36000061035,False,D4 is rounded.
+Net worth / total equity,01 BS BJ46,31582335403.68,D4 D18,31582300000,-35403.680000305176,False,D4 is rounded.
+Balance sheet balances,01 BS BJ38 total assets,7044.060298566999,01 BS BJ75 total equity and liabilities,7044.060298566999,0.0,True,
+"CETA quantity total, Denim (fabrics merged)",04 sum B3:B18,153188.0,04 B39,153188,0.0,True,
+"Produced quantity, Denim (fabrics merged)",04 B41,98445858,07 Denim-(MIS)!BF1,98445858,0.0,True,
+"CETA quantity total, Intex",04 sum E3:E12,376094.0,04 E39,376094,0.0,True,
+"Produced quantity, Intex",04 E41,15757705,07 Intex-(MIS)!V1,15757705,0.0,True,
+"CETA quantity total, Denim (yarn merged)",04 sum H3:H5,68364.40000000002,04 H39,68364.40000000002,0.0,True,
+"Produced quantity, Denim (yarn merged)",04 H41,4860717.499999993,07 Denim-(MIS)!BE1,4860717.499999993,0.0,True,
+"CETA quantity total, Cotspin",04 sum K3:K5,24919.66,04 K39,24919.66,0.0,True,
+"Produced quantity, Cotspin",04 K41,10271809.73,07 Cotspin-(MIS)!AH1,10271809.73,0.0,True,
+"CETA quantity total, Shirting",04 sum N3:N38,649587.934,04 N39,649587.9340000001,1.1641532182693481e-10,True,
+"Produced quantity, Shirting",04 N41,68458496.14,07 Shirting-(MIS)!CE1,68458496.14,0.0,True,

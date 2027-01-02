@@ -13,7 +13,7 @@ C17=Vejalpur Road, Village - Chhikhodra, Godhra, PIN - 389 001, Gujarat
 B19=4. | C19=Address of corporate office of company :
 C21=Vejalpur Road, Village - Chhikhodra, Godhra, PIN - 389 001, Gujarat
 B23=5. | C23=E-mail address of the company :
-C25=kothisteel@yahoo.com
+C25=[removed]
 B27=6. | C27=Date of beginning of reporting Financial Year :
 C29=1st April, 2017
 B31=7. | C31=Date of end of reporting Financial Year :

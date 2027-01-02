@@ -1,11 +1,11 @@
 key,file,role,sha256,sha256_check
-fs,01_input_financial_statements_fy2016_17.xlsx,"Input: financial statements workbook, F.Y. 2016-17",1f2c5145556cc20382ff5dfe25945f4efda758b4189421c56edea0ab37e77858,OK
-fs_scan,02_input_audited_financial_statements_scan_fy2016_17.pdf,"Input: scanned audited financial statements, J. T. Shah & Co., year ended 31 March 2017, 34 pages, no text layer",f11d46009e70d0da1aaa97528eaf39817acc2ea04d17406799bf69047504e7f9,OK
+fs,01_input_financial_statements_fy2016_17.xlsx,"Input: financial statements workbook, F.Y. 2016-17",39e7dca7894ba7a55de60260e906b033653ace15afe0fcd5bcd03e04d5c9cb7a,OK
+fs_scan,02_input_audited_financial_statements_scan_fy2016_17.pdf,"Input: scanned audited financial statements, J. T. Shah & Co., year ended 31 March 2017, 34 pages, no text layer",322c7ae4cd2003731175be102170e98e06ec39f56f5d29074b39966f084ded94,OK
 wip,03_input_wip_projectwise_16_17.xlsx,"Input: project-wise opening and closing WIP, WIP16-17",bb3a89362e73ecaac062963347c84f87785f1465331769463f732462dc1d76b1,OK
 wip_scan,04_input_wip_scan_31_03_2017_iiidem_dwarka.pdf,"Input: scanned WIP as on 31.03.2017, work no. 1, IIIDEM Campus, Sector 13 Dwarka, 3 pages",3d32f493d274d37bb0ab4748e71916def5ce0ad00b53b3c82002e5bf854bff07,OK
 prev_a4,05_input_previous_year_annexure_part_a4_2016_17.pdf,"Input: previous year cost audit annexure Part A4, 1 April 2016 to 31 March 2017, 1 page",5e9fdc251f9c075f12a28a3931c9f812d9f26863e8dc3f5f8bb98a183a0dc769,OK
 workings_input,06_input_costing_workings.xlsx,"Input: costing workings (Control Sheet, Stock-in-hand, Costing, RM & Utilities, Details Req.)",f22da90a7212e1509dcd16c0adab98b81b3b5f4d69ec1acb6b5c23456b39d34f,OK
 workings_output,07_output_costing_workings.xlsx,"Output: costing workings, same sheet names as 06 but revised allocation",113370cf75d4016f7302b9d1ad4470ccd710956ff8f998d64dee27018389d76b,OK
-annexure,08_output_cost_audit_annexure.xlsx,"Output: cost audit annexure Part A4, C1, C2 and D1 to D6",0a7fdd0bbf8cf344fdee95870458b4288d0c63aa856055cf2f70e6a35fe8ac04,OK
-cra3,09_output_cost_audit_report_cra3.doc,Output: cost audit report Form CRA-3,6573fc3a42734e7a8b422741e8d662bacfc1d6d85c4bdc9df78d2cdb2c60320d,OK
-policy,10_output_annexure_a1_a2_a3_policy.xlsx,"Output: annexure Part A1, A2, A3 cost accounting policy",de5b8907184f78baaebce89b001c448b1d69ba8ee8ccde62b554fd6a5253d476,OK
+annexure,08_output_cost_audit_annexure.xlsx,"Output: cost audit annexure Part A4, C1, C2 and D1 to D6",8ca2940cb7e283804b5c23874127f60305f7c62b17f35f4eb3009dfb4d05df3c,OK
+cra3,09_output_cost_audit_report_cra3.doc,Output: cost audit report Form CRA-3,2b7410a02b2ecab2331ddaea4393f51d573b2743ae34f3793e76cc287f2fae2c,OK
+policy,10_output_annexure_a1_a2_a3_policy.xlsx,"Output: annexure Part A1, A2, A3 cost accounting policy",9e9dde2328f052b36650c1e2edc8693c7bfe2883011dd04c16ab3409db52cff6,OK

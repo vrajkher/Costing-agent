@@ -36,7 +36,7 @@ B41=Kiran J. Mehta and Co. (FRN-000025) | D41=For, Kothi Steel Limited
 B42=(Cost Auditor)
 B47=(Partner) | D47=(Managing Director) | F47=(Director)
 B48=Maitri K. Mehta | D48=Mohammed Firdos A. Kothi | F48=Suleman Abdulhakim Kothi
-B49=Membership No. - Fellow, M/23977 | D49=DIN - 00657598 | F49=DIN - 00657642
+B49=Membership No. - Fellow, M/23977 | D49=DIN - [removed] | F49=DIN - [removed]
 B51=Place: Ahmedabad | D51=Place: Ahmedabad [=+B51] | F51=Place: Ahmedabad [=D51]
 B52=Date: 06-10-2018 | D52=Date: 06-10-2018 [=+B52] | F52=Date: 06-10-2018 [=D52]
 B57=Seal | D57=Stamp | F57=Stamp

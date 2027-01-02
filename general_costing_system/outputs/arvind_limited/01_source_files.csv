@@ -3,8 +3,8 @@ fs_tb,01_input_standalone_fs_balance_sheet_sap_tb.xlsx,"Input: Arvind Limited st
 finance_cost,02_input_finance_cost_divisionwise_monthly.xlsx,"Input: Arvind Limited finance cost, division-wise, monthly April 2017 to March 2018 (Rs. in lakhs)",1439769427820d5f48d663b4f63fd949f4f0ba9e39361ea60a60d95e72466b66,True
 tax_reco,03_input_reconciliation_of_indirect_taxes.xlsx,Input: Reconciliation of indirect taxes (for the company as a whole),99d0de9e091d1aeec46d2c4a57031a7fb6bc500fa0ace78eb35f6c8efa9c9c51,True
 ceta_qty,04_input_denim_intex_ceta_quantities.xlsx,Input: Denim / Intex / Cotspin / Shirting CETA quantities merged with another CETA,876501d702a65716b25c36f2ffc2adb30a0fcad9460d2ab230dbff111a09d565,True
-policy_xls,05_output_annexure_a1_a2_a3_policy.xls,"Output: annexure Part A1, A2, A3 cost accounting policy, year 2017-18 (.xls)",d5a7a757545fae717931c86f820336c342d808d644233afa1ec84b84a97b41c3,True
-policy,05b_output_annexure_a1_a2_a3_policy_converted.xlsx,"Output: the same policy workbook converted to .xlsx with LibreOffice, used for reading",655b6b6756e3fbd7a582dc5dfdbb4668b88fbb3c39d131331cda75948c1e5e0d,True
-cra3,06_output_cra3.docx,"Output: CRA-3 cost audit report by Kiran J. Mehta & Co., Textiles and Engineering Products, year 2017-18",76732685ba6168feea2a8f97cdb5e348e6d2e6a76e399ed2a16aadf53955f3d2,True
-workings,07_output_workings_and_annexure.xlsx,"Output: workings and annexure, 24 sheets, B2 to Captive",23030ed8ea30633b1905b96945ebdf50591dfbc1cc37343c02efe6516ce7f052,True
-car_pdf,08_output_cost_audit_report_xbrl.pdf,"Output: Cost Audit Report (XBRL print), 314 pages, 01/04/2017 to 31/03/2018, CIN L17119GJ1931PLC000093",b55ce2eafde5c7b4d3e7a94cb9207021c878bfe6b3bed8e8154f3103d3156ce4,True
+policy_xls,05_output_annexure_a1_a2_a3_policy.xls,"Output: annexure Part A1, A2, A3 cost accounting policy, year 2017-18 (.xls)",4afb84042aa3e4559404f5d4d5cd0084888f478cb74e687d938c84779c079125,True
+policy,05b_output_annexure_a1_a2_a3_policy_converted.xlsx,"Output: the same policy workbook converted to .xlsx with LibreOffice, used for reading",229168e77fb2d00553201081b9f69e4cb7ad9f4ca6a080d1283b0d6951a5a325,True
+cra3,06_output_cra3.docx,"Output: CRA-3 cost audit report by Kiran J. Mehta & Co., Textiles and Engineering Products, year 2017-18",cf5083190e063abe94213f6d718492805f9db4a2acb8e2c456af86a6affb0fe6,True
+workings,07_output_workings_and_annexure.xlsx,"Output: workings and annexure, 24 sheets, B2 to Captive",e970db7f7eae70ed39ad8ba08eed12068896e5e1f3c06399a67204c9242b1f23,True
+car_pdf,08_output_cost_audit_report_xbrl.pdf,"Output: Cost Audit Report (XBRL print), 314 pages, 01/04/2017 to 31/03/2018, CIN L17119GJ1931PLC000093",e159f1103b4fedfe14a320fd64ca1a4aada1ae8a77dd095108b2c87efcfaa312,True

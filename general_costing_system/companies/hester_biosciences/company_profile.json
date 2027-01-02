@@ -1,0 +1,21 @@
+{
+  "company_id": "hester_biosciences",
+  "company_name": "HESTER BIOSCIENCES LIMITED, Ahmedabad",
+  "company_name_gu": "હેસ્ટર બાયોસાયન્સિસ લિમિટેડ, અમદાવાદ",
+  "period_en": "The output annexure, policy, CRA-3 and the annual report say 2017-18, and the divisional statements cover 01-04-17 to 31-03-18. But the CRA-3, Part A1, A2 and D6 are dated 28 July 2017, before that year ended, and the workings link to a 2016-17 workbook. See the review list. No date conflict was resolved by the agent.",
+  "period_gu": "Output જોડાણ, નીતિ, CRA-3 અને વાર્ષિક અહેવાલ 2017-18 કહે છે, અને વિભાગનાં પત્રકો 01-04-17 થી 31-03-18નાં છે. પણ CRA-3, Part A1, A2 અને D6 પર 28 જુલાઈ 2017ની તારીખ છે, જે તે વર્ષ પૂરું થયા પહેલાંની છે, અને કાર્યપત્રક 2016-17ની વર્કબુક સાથે જોડાયેલું છે. Review યાદી જુઓ. Agentએ તારીખનો કોઈ ફેરફાર ઉકેલ્યો નથી.",
+  "financial_year": "2017-18 as labelled on the outputs (date conflicts kept for CMA review)",
+  "industry": "animal_vaccines_biologicals",
+  "method": "animal_vaccine_process_costing",
+  "mapping": "mapping.json",
+  "data_dir": "data/company_source",
+  "knowledge_base": "knowledge_base",
+  "rules": "rules/company_rules.py",
+  "rule_catalogue": "rules/rules.json",
+  "missing_inputs": [
+    "Linked workbook Hester Cost Control Sheet 2016-17.xlsx (40 formula cells on PART-B2- Live point to it)",
+    "Separate trial balance or ledger exports (division sheets Poultry, LAH and Backyard are inside the workings workbook)",
+    "Excise / GST returns",
+    "Production and batch records, and lot-wise egg records"
+  ]
+}

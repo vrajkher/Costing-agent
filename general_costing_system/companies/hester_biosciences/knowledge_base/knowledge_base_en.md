@@ -1,0 +1,18 @@
+# HESTER BIOSCIENCES LIMITED — company knowledge base (draft)
+
+Draft for CMA review. Only facts from the supplied files.
+
+- **HB01** The company is HESTER BIOSCIENCES LIMITED, CIN L99999GJ1987PLC022333, registered and corporate office 'Pushpak', 1st Floor, Panchvati Circle, Motilal Hirabhai Road, Ahmedabad - 380 006, Gujarat. (source: 07 Part A1 C9, C13, C17, C21)
+- **HB02** The annexure is labelled For the Year 2017-18, reporting year 01-04-2017 to 31-03-2018, previous year 01-04-2016 to 31-03-2017, rounding absolute, currency INR. (source: 07 Part A1 B2, C29-C49)
+- **HB03** Cost auditor Kiran J. Mehta & Co., FRN 000025, partnership firm. Part A2 says the member signing is Maitri K. Mehta, M/23977. The CRA-3 shows membership M/4733 (Kiran J. Mehta). Kept for review. (source: 07 Part A2 C17-C41; 08 CRA-3)
+- **HB04** Board approval of the annexure and signing of the cost audit report are dated 28-07-2017, and the CRA-3 is dated 28th day of July, 2017, although the year labelled ends 31-03-2018. The annual report is signed 14 May 2018. Kept for review. (source: 07 Part A1 C57, A2 C57; 08 CRA-3; 03 annual report)
+- **HB05** Product: Pharmaceutical Products - Biotech Products (3002 3000). CRA-2 SRN G 44 32 47 05 dated 24-05-2017. Report not qualified. (source: 07 Part A1 C61; Part A2 C45, C49)
+- **HB06** Costing method: process costing, historical cost system. Production cost centres Poultry Nutritionals, Poultry Vaccine Mfg, LAH Mfg, Diluents Mfg & Packing, Growth Media Expense. (source: 07 Part A3 C11, C15, C51)
+- **HB07** Inputs supplied: divisional financial statements for LAH, Backyard and Poultry for 01-04-17 to 31-03-18; a statement with no division name whose totals equal the three divisions (whole company); the 31st Annual Report 2017-18; and an income reconciliation for 17-18. (source: 01, 02, 03, 04, 05, 06)
+- **HB08** Outputs supplied: annexure Part A1, A2, A3 policy; CRA-3 cost audit report; and the workings and annexure workbook with 28 sheets from Sales to Utility Working, including Control Sheet, Cost-Sheet, Working and Part A4 to D6. (source: 07, 08, 09)
+- **HB09** Division totals add to the whole-company statement: revenue from operation 1,347,195,615.67, total revenue 1,369,298,977.39, profit before tax 437,072,047.14 (division sum differs by 0.01). (source: 01, 02, 05, 06)
+- **HB10** Income reconciliation for 17-18: total income as per Control Sheet 1,369,298,977.38486, as per Annual Report 1,371,297,931, difference -1,998,953.6151, explained by excise 4,597,960, export incentives 732,370 and exchange loss -3,331,376 (total 1,998,954). (source: 04 income reconciliation)
+- **HB11** Cost profit used in the draft is the sum of product margins: audited Antigen, Inactivated and Live 354,610,866.9982 plus unaudited Feed Additives -112,903.3772 = 354,497,963.6210 (Cost-Sheet M45). (source: 09 Part D2 D9, D10; Cost-Sheet M45)
+- **HB12** Financial profit rebuilt on the Cost-Sheet is 437,073,045.1026 (N76). Part D2 shows 437,073,045.2557. Control Sheet profit as per P&L 437,073,045.13. Annual report profit before tax 437,073,045. Small differences are kept for review. (source: 09 Cost-Sheet N76; Part D2 D37; Control Sheet H399; 03 annual report)
+- **HB13** The workings workbook links to Hester Cost Control Sheet 2016-17.xlsx, which was not supplied. 40 formula cells on PART-B2- Live point to it; their saved values are used. (source: 09 external links)
+- **HB14** Poultry profit on the Control Sheet is 355,821,436.67, while the Poultry divisional statement shows profit before tax 355,820,438.67, difference 998.00. The Control formula is =355820438.67+998. LAH and Backyard agree. (source: 09 Control Sheet E399; 06 Poultry PDF)

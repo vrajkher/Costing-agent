@@ -1,0 +1,1417 @@
+{
+ "company": "HESTER BIOSCIENCES LIMITED, Ahmedabad",
+ "company_id": "hester_biosciences",
+ "status": "DRAFT FOR CMA REVIEW - not signed, not filed, not sent",
+ "financial_year": "2017-18 as labelled on the outputs (date conflicts kept for CMA review)",
+ "method": "animal_vaccine_process_costing",
+ "rule_counts": {
+  "PASS": 33,
+  "REVIEW": 14,
+  "INFO": 6
+ },
+ "rule_scope": {
+  "company": 53
+ },
+ "knowledge_used": {
+  "general_costing": 4,
+  "industry": 10,
+  "company": 14
+ },
+ "totals": {
+  "margin": 354497963.6209781,
+  "audited_margin": 354610866.9981862,
+  "unaudited_margin": -112903.37720808206
+ },
+ "product_margins": {
+  "Antigen for Inactivated Vaccines": 350314.67281571915,
+  "Inactivated Vaccines": 275678967.89443225,
+  "Live Vaccines": 78581584.43093818,
+  "Feed Additives (Poultry Nutrition)": -112903.37720808206
+ },
+ "reconciliation": {
+  "financial_profit_rebuilt": 437073045.10258204,
+  "financial_profit_cost_sheet": 437073045.10258204,
+  "financial_profit_d2": 437073045.25566614,
+  "control_pbt": 437073045.1329117,
+  "control_pbt_as_per_pl": 437073045.13,
+  "annual_report_pbt": 437073045.0,
+  "company_pdf_pbt": 437072047.14,
+  "cost_sheet_control_check": 0.02741795778274536,
+  "d2_control_check": -0.15308409929275513
+ },
+ "control_differences": 7,
+ "product_values_compared": 152,
+ "product_mismatches": 0,
+ "annexure_values_compared": 211,
+ "annexure_mismatches": 0,
+ "division_financials": {
+  "lah_pdf": {
+   "file": "01_input_division_financials_lah.pdf",
+   "pages": 10,
+   "division": "LAH",
+   "period": "01-04-17..31-03-18",
+   "revenue_from_operation": 178212270.45,
+   "other_income": 3675942.16,
+   "total_revenue": 181888212.62,
+   "total_expenses": 97308158.22,
+   "profit_before_tax": 84580054.39,
+   "profit_after_tax": 58881859.39,
+   "prev_total_revenue": 152467152.29,
+   "prev_profit_before_tax": 35709985.19,
+   "company_name_found": true
+  },
+  "backyard_pdf": {
+   "file": "02_input_division_financials_backyard.pdf",
+   "pages": 10,
+   "division": "BACKYARD",
+   "period": "01-04-17..31-03-18",
+   "revenue_from_operation": 8682704.47,
+   "other_income": 25521.0,
+   "total_revenue": 8708225.47,
+   "total_expenses": 12036671.4,
+   "profit_before_tax": -3328445.93,
+   "profit_after_tax": -3328445.93,
+   "prev_total_revenue": 21721430.31,
+   "prev_profit_before_tax": -5130911.53,
+   "company_name_found": true
+  },
+  "company_pdf": {
+   "file": "05_input_company_financials_all_divisions.pdf",
+   "pages": 10,
+   "division": null,
+   "period": "01-04-17..31-03-18",
+   "revenue_from_operation": 1347195615.67,
+   "other_income": 22103361.71,
+   "total_revenue": 1369298977.39,
+   "total_expenses": 932226930.25,
+   "profit_before_tax": 437072047.14,
+   "profit_after_tax": 264629442.14,
+   "prev_total_revenue": 1244034548.27,
+   "prev_profit_before_tax": 329379278.67,
+   "company_name_found": true
+  },
+  "poultry_pdf": {
+   "file": "06_input_division_financials_poultry.pdf",
+   "pages": 10,
+   "division": "POULTRY",
+   "period": "01-04-17..31-03-18",
+   "revenue_from_operation": 1160300640.75,
+   "other_income": 18401898.55,
+   "total_revenue": 1178702539.3,
+   "total_expenses": 822882100.63,
+   "profit_before_tax": 355820438.67,
+   "profit_after_tax": 209076028.67,
+   "prev_total_revenue": 1069845965.67,
+   "prev_profit_before_tax": 298800205.01,
+   "company_name_found": true
+  }
+ },
+ "annual_report": {
+  "pages": 172,
+  "revenue_from_operations": 27.0,
+  "prev_revenue_from_operations": 1352525946.0,
+  "other_income": 28.0,
+  "total_revenue": 1371297931.0,
+  "prev_total_revenue": 1263043782.0,
+  "profit_before_tax": 437073045.0,
+  "prev_profit_before_tax": 330868719.0,
+  "excise_duty_line": null,
+  "other_operating_revenue": 33391193.0,
+  "segment_total_revenue": 1371297931.0,
+  "signed_date_mentions": [
+   "Date : 14 May 2018",
+   "Date: 14 May 2018"
+  ]
+ },
+ "cra3": {
+  "text_read": true,
+  "year_mentions": [
+   "2017-18"
+  ],
+  "dated": "28th day of July, 2017",
+  "product": "PHARMACEUTICAL",
+  "membership": "M/4733",
+  "part_c_note": true
+ },
+ "policy_dates": {
+  "board_approval": "Date: 28 -07-2017",
+  "year": "For the Year 2017-18",
+  "signing": "Date: 28 -07-2017",
+  "member_signing": "Maitri K. Mehta",
+  "membership_no": "Membership No.- Fellow, M/23977",
+  "product_ceta": "Pharmaceutical Products - Biotech Products (3002 3000)"
+ },
+ "income_reconciliation": {
+  "control_income": 1369298977.38486,
+  "annual_report_income": 1371297931,
+  "difference": -1998953.6151399612,
+  "excise": 4597960,
+  "export_incentive": 732370,
+  "exchange_loss": -3331376,
+  "explained_total": 1998954,
+  "title": "Income Reconciliation for 17-18",
+  "control_income_recomputed": 1369298977.38486,
+  "annual_report_income_recomputed": 1371297931,
+  "difference_recomputed": -1998953.6151399612,
+  "excise_recomputed": 4597960,
+  "export_incentive_recomputed": 732370,
+  "exchange_loss_recomputed": -3331376,
+  "explained_total_recomputed": 1998954.0
+ },
+ "d1": {
+  "rows": [
+   {
+    "key": "inactivated",
+    "product": "Inactivated Vaccines",
+    "sales": 759844246.18,
+    "cost_of_sales": 484165278.2855677,
+    "margin": 275678967.89443225,
+    "prev_sales": 693737091.9915313,
+    "prev_margin": 224815105.28275746
+   },
+   {
+    "key": "live",
+    "product": "Live Vaccines",
+    "sales": 367978665.8600001,
+    "cost_of_sales": 289397081.4290619,
+    "margin": 78581584.43093818,
+    "prev_sales": 380433642.1995798,
+    "prev_margin": 125028972.4317376
+   },
+   {
+    "key": "feed",
+    "product": "Feed Additives",
+    "sales": 0,
+    "cost_of_sales": 0,
+    "margin": 0,
+    "prev_sales": 0,
+    "prev_margin": 0
+   },
+   {
+    "key": "antigen",
+    "product": "Antigen for Inactivated Vaccines",
+    "sales": 1731110,
+    "cost_of_sales": 1380795.3271842808,
+    "margin": 350314.67281571915,
+    "prev_sales": 16452738.35,
+    "prev_margin": -7618000.877220476
+   }
+  ],
+  "total_sales": 1129554022.04,
+  "total_cost": 774943155.041814,
+  "total_margin": 354610866.9981862
+ },
+ "d2": {
+  "audited": 354610866.9981862,
+  "unaudited": -112903.37720808206,
+  "financial": 437073045.25566614,
+  "control_check": -0.15308409929275513,
+  "items": [
+   {
+    "row": 9,
+    "label": "(a) For the audited product(s)/service(s)",
+    "current": 354610866.9981862,
+    "previous": 342226076.8372746,
+    "formula": "='Part B2-Inactivated Vaccine'!E49+'PART-B2- Live'!E49+'Part B2-Antigen'!E52"
+   },
+   {
+    "row": 10,
+    "label": "(b) For the un-audited product(s)/service(s)",
+    "current": -112903.37720808206,
+    "previous": -1852588.4183330145,
+    "formula": "=+'Part B2-Feed Add.'!E52"
+   },
+   {
+    "row": 12,
+    "label": "Add: Incomes not considered in cost accounts:",
+    "current": null,
+    "previous": null,
+    "formula": ""
+   },
+   {
+    "row": 13,
+    "label": "(a) Exchange Difference",
+    "current": 1454278.3448600005,
+    "previous": 1035130.8099999996,
+    "formula": "='Cost-Sheet '!M52"
+   },
+   {
+    "row": 14,
+    "label": "(b) Misc.Income/Rent Received/Insurance Claim Received",
+    "current": 3078806.4499999997,
+    "previous": 1449625.7,
+    "formula": "='Cost-Sheet '!M56"
+   },
+   {
+    "row": 15,
+    "label": "(c) Other Operating Income",
+    "current": 10693988,
+    "previous": null,
+    "formula": "='Cost-Sheet '!M62"
+   },
+   {
+    "row": 17,
+    "label": "Less: Expenses not considered in cost accounts:",
+    "current": null,
+    "previous": null,
+    "formula": ""
+   },
+   {
+    "row": 18,
+    "label": "(a) Donation/Charity",
+    "current": -77000,
+    "previous": -3279218,
+    "formula": "='Cost-Sheet '!M50"
+   },
+   {
+    "row": 19,
+    "label": "(b) (Bad Debt Written off)/Write back",
+    "current": -3424499.09,
+    "previous": -4421368.430000001,
+    "formula": "='Cost-Sheet '!M51"
+   },
+   {
+    "row": 20,
+    "label": "(c) Exchange Difference",
+    "current": 0,
+    "previous": 0,
+    "formula": ""
+   },
+   {
+    "row": 21,
+    "label": "(c) CSR Contribution",
+    "current": -3701000,
+    "previous": 0,
+    "formula": "=+'Cost-Sheet '!M63"
+   },
+   {
+    "row": 22,
+    "label": "(d) Rounding off",
+    "current": -51123.26419,
+    "previous": -3892.47,
+    "formula": "='Cost-Sheet '!M53-1"
+   },
+   {
+    "row": 23,
+    "label": "(e) Abnormal loss-Eggs broken",
+    "current": -830132.9318868018,
+    "previous": -793898,
+    "formula": "='Cost-Sheet '!M54"
+   },
+   {
+    "row": 24,
+    "label": "(f) Grant",
+    "current": 22697205,
+    "previous": 20911813.14,
+    "formula": "='Cost-Sheet '!M57"
+   },
+   {
+    "row": 25,
+    "label": "(g) Excise duty Provision on stock",
+    "current": 0,
+    "previous": 681820.6199999999,
+    "formula": "='Cost-Sheet '!M55"
+   },
+   {
+    "row": 26,
+    "label": "(h) Loss due to Fire",
+    "current": 0,
+    "previous": -1455626.87,
+    "formula": "='Cost-Sheet '!M67"
+   },
+   {
+    "row": 27,
+    "label": "(i) Prior period Exp.",
+    "current": -165471,
+    "previous": -14200,
+    "formula": "='Cost-Sheet '!M60"
+   },
+   {
+    "row": 28,
+    "label": "(j) Trading Activity Profit/Loss (+/-)",
+    "current": 83626161.14762652,
+    "previous": -9575035.77200786,
+    "formula": "='Cost-Sheet '!M64+'Cost-Sheet '!M61"
+   },
+   {
+    "row": 29,
+    "label": "(k) Penal Interest (Income Tax) & Income tax Expenses",
+    "current": -1151846,
+    "previous": -1269380,
+    "formula": "='Cost-Sheet '!M66"
+   },
+   {
+    "row": 30,
+    "label": "(l) Trial Run / Damaged/Expired Stock",
+    "current": -29724299.705038007,
+    "previous": -18763612.35425868,
+    "formula": "=Working!D90-SUM(Working!D92,Working!F92,Working!D63:G63)+SUM(Working!D82,Working!F82)"
+   },
+   {
+    "row": 31,
+    "label": "(m) Profit/(Loss) on sale of assets",
+    "current": 491476,
+    "previous": -956947.9,
+    "formula": "='Cost-Sheet '!M68"
+   },
+   {
+    "row": 33,
+    "label": "Add /Less: Difference in Valuation of stock between Financial accounts and Cost accounts",
+    "current": -341461.316683732,
+    "previous": 5463377.791830093,
+    "formula": "=+'Cost-Sheet '!N75"
+   },
+   {
+    "row": 35,
+    "label": "Other adjustments, if any",
+    "current": 0,
+    "previous": 0,
+    "formula": ""
+   }
+  ]
+ },
+ "cost_sheet_reconciliation": {
+  "costing_profit_explained": 324773662.762856,
+  "product_margin_total": 354497963.620978,
+  "explained_total": 324773663.63475937,
+  "explained_check": -0.8719033598899841,
+  "credits_debits_total": 112640843.65640971,
+  "stock_financial": 41828880.550721884,
+  "stock_costing": 42170341.867405616,
+  "stock_difference": -341461.316683732,
+  "financial_profit": 437073045.10258204,
+  "control_check": 0.02741795778274536,
+  "items": [
+   {
+    "row": 50,
+    "label": "Donation",
+    "amount": -77000,
+    "formula": "=-'Control Sheet'!I431"
+   },
+   {
+    "row": 51,
+    "label": "(Write off)/Write back",
+    "amount": -3424499.09,
+    "formula": "=-'Control Sheet'!I439"
+   },
+   {
+    "row": 52,
+    "label": "Exchange Difference",
+    "amount": 1454278.3448600005,
+    "formula": "=-'Control Sheet'!I436"
+   },
+   {
+    "row": 53,
+    "label": "Pre Operative Exps/Rounding off",
+    "amount": -51122.26419,
+    "formula": "=-'Control Sheet'!I446"
+   },
+   {
+    "row": 54,
+    "label": "Abnormal loss-Eggs broken",
+    "amount": -830132.9318868018,
+    "formula": "=-'Control Sheet'!E565"
+   },
+   {
+    "row": 55,
+    "label": "Excise duty Provision on stock",
+    "amount": 0,
+    "formula": "=-'Control Sheet'!I457"
+   },
+   {
+    "row": 56,
+    "label": "Misc.Income/Rent Received/Insurance Claim Received",
+    "amount": 3078806.4499999997,
+    "formula": "=-('Control Sheet'!I440+'Control Sheet'!I441+'Control Sheet'!I442)"
+   },
+   {
+    "row": 57,
+    "label": "Grant",
+    "amount": 22697205,
+    "formula": "=-'Control Sheet'!I456"
+   },
+   {
+    "row": 58,
+    "label": "Export Incentives",
+    "amount": 0,
+    "formula": "=-'Control Sheet'!I455"
+   },
+   {
+    "row": 59,
+    "label": "Diminition in Investments",
+    "amount": 0,
+    "formula": "=-'Control Sheet'!I454"
+   },
+   {
+    "row": 60,
+    "label": "Prior period Exp.",
+    "amount": -165471,
+    "formula": "=-'Control Sheet'!I435"
+   },
+   {
+    "row": 61,
+    "label": "Trading Activity Profit/Loss (Poultry Division) (+/-)",
+    "amount": 57688672.08817756,
+    "formula": "='Control Sheet'!J398"
+   },
+   {
+    "row": 62,
+    "label": "Transportation Income",
+    "amount": 10693988,
+    "formula": "=-('Control Sheet'!I452)"
+   },
+   {
+    "row": 63,
+    "label": "CSR Contribution",
+    "amount": -3701000,
+    "formula": "=-'Control Sheet'!I432"
+   },
+   {
+    "row": 64,
+    "label": "Trading Activity Profit/Loss(LAH Division) (+/-)",
+    "amount": 25937489.059448957,
+    "formula": "='Control Sheet'!K398"
+   },
+   {
+    "row": 65,
+    "label": "Previous Year I. Tax / Tax Provision",
+    "amount": 0,
+    "formula": "='Control Sheet'!I448"
+   },
+   {
+    "row": 66,
+    "label": "Interest on Income Tax & TDS",
+    "amount": -1151846,
+    "formula": "=-('Control Sheet'!I430+'Control Sheet'!I433+'Control Sheet'!I434+'Control Sheet'!I445+'Control Sheet'!I444)"
+   },
+   {
+    "row": 67,
+    "label": "Loss on Damage Goods",
+    "amount": 0,
+    "formula": "=-('Control Sheet'!I450)"
+   },
+   {
+    "row": 68,
+    "label": "Profit/(Loss) on sale of assets",
+    "amount": 491476,
+    "formula": "=-'Control Sheet'!I437-'Control Sheet'!I453"
+   },
+   {
+    "row": 69,
+    "label": "Chemical",
+    "amount": 0,
+    "formula": "=-'Control Sheet'!I459"
+   }
+  ],
+  "rebuilt_financial": 437073045.10258204,
+  "lines": [
+   {
+    "row": 6,
+    "label": "Total Direct Expenses on Production :",
+    "M": null,
+    "N": -553599912.2688172
+   },
+   {
+    "row": 9,
+    "label": "Increase/Decrease in Stocks",
+    "M": "Balance",
+    "N": "(+/-)"
+   },
+   {
+    "row": 12,
+    "label": "Harvest",
+    "M": 91741334.81199053,
+    "N": 46501804.88639524
+   },
+   {
+    "row": 13,
+    "label": "Concentrate",
+    "M": 101905640.91698019,
+    "N": -453270.3368758112
+   },
+   {
+    "row": 14,
+    "label": "Work in Process (In Quarantine)",
+    "M": 39360956.40407032,
+    "N": 5171606.745611578
+   },
+   {
+    "row": 16,
+    "label": "Diluents",
+    "M": 2047754.5747670955,
+    "N": -481228.4745405186
+   },
+   {
+    "row": 17,
+    "label": "Finished Goods",
+    "M": 12754942.231316859,
+    "N": -8568570.953184871
+   },
+   {
+    "row": 20,
+    "label": "Total Direct Expenses on Sales :",
+    "M": null,
+    "N": -592855071.8116283
+   },
+   {
+    "row": 21,
+    "label": "Sales Realisation",
+    "M": null,
+    "N": 1129575221.63
+   },
+   {
+    "row": 23,
+    "label": "Contribution (+/-)",
+    "M": null,
+    "N": 536720149.8183718
+   },
+   {
+    "row": 25,
+    "label": "Contribution (+/-) Explained :",
+    "M": null,
+    "N": null
+   },
+   {
+    "row": 27,
+    "label": "-Excess/Shortage of Harvest & Concentrate",
+    "M": 0,
+    "N": null
+   },
+   {
+    "row": 28,
+    "label": "- Cost of Gain/Destroyed/QC Harvest/Conc (+/-)",
+    "M": -17200056.46430986,
+    "N": null
+   },
+   {
+    "row": 29,
+    "label": "- Value Loss on Harvest Consumption",
+    "M": 2146588.774435227,
+    "N": null
+   },
+   {
+    "row": 30,
+    "label": "- Valuation difference on Eggs consumption",
+    "M": -0.28118062019348145,
+    "N": null
+   },
+   {
+    "row": 31,
+    "label": "- Cost of Expires/Damaged/QC Transfer",
+    "M": -14670832.015163377,
+    "N": null
+   },
+   {
+    "row": 32,
+    "label": "- Sale of Products",
+    "M": 566444450.6764939,
+    "N": 536720150.69027525
+   },
+   {
+    "row": 34,
+    "label": "Overheads",
+    "M": null,
+    "N": 211946487.0555158
+   },
+   {
+    "row": 37,
+    "label": "Profit/Loss (+/-) as per Costing Records :",
+    "M": null,
+    "N": 324773662.762856
+   },
+   {
+    "row": 39,
+    "label": "Profit/Loss (+/-) Explained :",
+    "M": null,
+    "N": null
+   },
+   {
+    "row": 40,
+    "label": "-Excess/Shortage of Harvest & Concentrate",
+    "M": 0,
+    "N": null
+   },
+   {
+    "row": 41,
+    "label": "- Cost of Harvest Destroyed",
+    "M": -17200056.46430986,
+    "N": null
+   },
+   {
+    "row": 42,
+    "label": "- Value Loss/Gain (-/+) on Harvest Consumption",
+    "M": 2146588.774435227,
+    "N": null
+   },
+   {
+    "row": 43,
+    "label": "- Valuation difference on Eggs consumption",
+    "M": -0.28118062019348145,
+    "N": null
+   },
+   {
+    "row": 44,
+    "label": "- Cost of Expires/Damaged/QC Transfer",
+    "M": -14670832.015163377,
+    "N": null
+   },
+   {
+    "row": 45,
+    "label": "- Sale of Products",
+    "M": 354497963.620978,
+    "N": 324773663.63475937
+   }
+  ]
+ },
+ "external_links": [
+  "/Hester%20Biosciences/2016-17/Hester%201617/Hester%20Cost%20Control%20Sheet%202016-17.xlsx"
+ ],
+ "external_formula_cells": [],
+ "formula_problems": [],
+ "error_cells": 151,
+ "missing_files": [],
+ "rules": [
+  {
+   "id": "H-SRC-01",
+   "group": "Source files",
+   "check_en": "All source files match SHA256SUMS",
+   "check_gu": "બધી સ્ત્રોત ફાઇલ SHA256SUMS સાથે મળે છે",
+   "source": "data/company_source/SHA256SUMS",
+   "status": "PASS",
+   "expected": 9,
+   "actual": 9,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-SRC-02",
+   "group": "Source files",
+   "check_en": "All 9 mapped source files are present",
+   "check_gu": "mappingમાંની 9 સ્ત્રોત ફાઇલ હાજર છે",
+   "source": "mapping.json files",
+   "status": "PASS",
+   "expected": 9,
+   "actual": 9,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-SRC-03",
+   "group": "Source files",
+   "check_en": "Excel error cells (#REF!, #DIV/0! ...) in the workbooks",
+   "check_gu": "વર્કબુકમાં Excelની ભૂલવાળાં ખાનાં (#REF!, #DIV/0! ...)",
+   "source": "all xlsx",
+   "status": "REVIEW",
+   "expected": 0,
+   "actual": 151,
+   "difference": null,
+   "note_en": "Cost-Sheet  #DIV/0!: 66; Cost-Sheet  #REF!: 1; PART-B2- Live #REF!: 64; PART-B2- Live #DIV/0!: 11; PART-B2- Live #VALUE!: 2; Part D6  #DIV/0!: 7",
+   "note_gu": "Cost-Sheet  #DIV/0!: 66; Cost-Sheet  #REF!: 1; PART-B2- Live #REF!: 64; PART-B2- Live #DIV/0!: 11; PART-B2- Live #VALUE!: 2; Part D6  #DIV/0!: 7",
+   "scope": "company"
+  },
+  {
+   "id": "H-SRC-04",
+   "group": "Source files",
+   "check_en": "External workbook links (linked file not supplied)",
+   "check_gu": "બહારની વર્કબુક લિંક (લિંક થયેલી ફાઇલ મળી નથી)",
+   "source": "09 workings external links",
+   "status": "REVIEW",
+   "expected": null,
+   "actual": 1,
+   "difference": null,
+   "note_en": "/Hester%20Biosciences/2016-17/Hester%201617/Hester%20Cost%20Control%20Sheet%202016-17.xlsx; 40 formula cells on PART-B2- Live point to it",
+   "note_gu": "/Hester%20Biosciences/2016-17/Hester%201617/Hester%20Cost%20Control%20Sheet%202016-17.xlsx",
+   "scope": "company"
+  },
+  {
+   "id": "H-SRC-05",
+   "group": "Source files",
+   "check_en": "Every followed formula could be evaluated",
+   "check_gu": "અનુસરેલું દરેક સૂત્ર ગણી શકાયું",
+   "source": "formula follower",
+   "status": "PASS",
+   "expected": 0,
+   "actual": 0,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-DIV-REVENU",
+   "group": "Divisions",
+   "check_en": "Revenue from operation: Poultry + LAH + Backyard equals the whole-company statement",
+   "check_gu": "કામગીરીની આવક: Poultry + LAH + Backyard = આખી કંપનીનું પત્રક",
+   "source": "division PDFs 01, 02, 05, 06",
+   "status": "PASS",
+   "expected": 1347195615.67,
+   "actual": 1347195615.67,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-DIV-OTHER_",
+   "group": "Divisions",
+   "check_en": "Other income: Poultry + LAH + Backyard equals the whole-company statement",
+   "check_gu": "અન્ય આવક: Poultry + LAH + Backyard = આખી કંપનીનું પત્રક",
+   "source": "division PDFs 01, 02, 05, 06",
+   "status": "PASS",
+   "expected": 22103361.71,
+   "actual": 22103361.71,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-DIV-TOTAL_",
+   "group": "Divisions",
+   "check_en": "Total revenue: Poultry + LAH + Backyard equals the whole-company statement",
+   "check_gu": "કુલ આવક: Poultry + LAH + Backyard = આખી કંપનીનું પત્રક",
+   "source": "division PDFs 01, 02, 05, 06",
+   "status": "PASS",
+   "expected": 1369298977.39,
+   "actual": 1369298977.39,
+   "difference": -0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-DIV-TOTAL_",
+   "group": "Divisions",
+   "check_en": "Total expenses: Poultry + LAH + Backyard equals the whole-company statement",
+   "check_gu": "કુલ ખર્ચ: Poultry + LAH + Backyard = આખી કંપનીનું પત્રક",
+   "source": "division PDFs 01, 02, 05, 06",
+   "status": "PASS",
+   "expected": 932226930.25,
+   "actual": 932226930.25,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-DIV-PROFIT",
+   "group": "Divisions",
+   "check_en": "Profit before tax: Poultry + LAH + Backyard equals the whole-company statement",
+   "check_gu": "કર પહેલાંનો નફો: Poultry + LAH + Backyard = આખી કંપનીનું પત્રક",
+   "source": "division PDFs 01, 02, 05, 06",
+   "status": "PASS",
+   "expected": 437072047.14,
+   "actual": 437072047.13,
+   "difference": -0.01,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-DIV-NAME",
+   "group": "Divisions",
+   "check_en": "The PDF with no division name is the whole company (its totals equal the three divisions)",
+   "check_gu": "જે PDFમાં વિભાગનું નામ નથી તે આખી કંપનીનું છે (તેના કુલ ત્રણ વિભાગના સરવાળા જેટલા છે)",
+   "source": "05_input_company_financials_all_divisions.pdf",
+   "status": "PASS",
+   "expected": null,
+   "actual": "no division named",
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-CTL-PBT-POU",
+   "group": "Control sheet",
+   "check_en": "Control Sheet profit before tax, Poultry column, equals the Poultry divisional P&L",
+   "check_gu": "Control Sheetમાં Poultry કૉલમનો કર પહેલાંનો નફો Poultry વિભાગના P&L જેટલો છે",
+   "source": "Control Sheet row 398 / 06_input_division_financials_poultry.pdf",
+   "status": "REVIEW",
+   "expected": 355820438.67,
+   "actual": 355821436.6743,
+   "difference": 998.0043,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-CTL-PL-POU",
+   "group": "Control sheet",
+   "check_en": "Control Sheet 'Profit as per P & L A/c', Poultry, equals the Poultry divisional P&L",
+   "check_gu": "Control Sheetમાં Poultryનો 'Profit as per P & L A/c' વિભાગના P&L જેટલો છે",
+   "source": "Control Sheet row 399 / 06_input_division_financials_poultry.pdf",
+   "status": "REVIEW",
+   "expected": 355820438.67,
+   "actual": 355821436.67,
+   "difference": 998.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-CTL-PBT-LAH",
+   "group": "Control sheet",
+   "check_en": "Control Sheet profit before tax, LAH column, equals the LAH divisional P&L",
+   "check_gu": "Control Sheetમાં LAH કૉલમનો કર પહેલાંનો નફો LAH વિભાગના P&L જેટલો છે",
+   "source": "Control Sheet row 398 / 01_input_division_financials_lah.pdf",
+   "status": "PASS",
+   "expected": 84580054.39,
+   "actual": 84580054.3886,
+   "difference": -0.0014,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-CTL-PL-LAH",
+   "group": "Control sheet",
+   "check_en": "Control Sheet 'Profit as per P & L A/c', LAH, equals the LAH divisional P&L",
+   "check_gu": "Control Sheetમાં LAHનો 'Profit as per P & L A/c' વિભાગના P&L જેટલો છે",
+   "source": "Control Sheet row 399 / 01_input_division_financials_lah.pdf",
+   "status": "PASS",
+   "expected": 84580054.39,
+   "actual": 84580054.39,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-CTL-PBT-BAC",
+   "group": "Control sheet",
+   "check_en": "Control Sheet profit before tax, Backyard column, equals the Backyard divisional P&L",
+   "check_gu": "Control Sheetમાં Backyard કૉલમનો કર પહેલાંનો નફો Backyard વિભાગના P&L જેટલો છે",
+   "source": "Control Sheet row 398 / 02_input_division_financials_backyard.pdf",
+   "status": "PASS",
+   "expected": -3328445.93,
+   "actual": -3328445.93,
+   "difference": -0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-CTL-PL-BAC",
+   "group": "Control sheet",
+   "check_en": "Control Sheet 'Profit as per P & L A/c', Backyard, equals the Backyard divisional P&L",
+   "check_gu": "Control Sheetમાં Backyardનો 'Profit as per P & L A/c' વિભાગના P&L જેટલો છે",
+   "source": "Control Sheet row 399 / 02_input_division_financials_backyard.pdf",
+   "status": "PASS",
+   "expected": -3328445.93,
+   "actual": -3328445.93,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-CTL-PBT-TOT",
+   "group": "Control sheet",
+   "check_en": "Control Sheet profit before tax total equals Poultry + LAH + Backyard columns",
+   "check_gu": "Control Sheetનો કુલ કર પહેલાંનો નફો ત્રણ વિભાગના સરવાળા જેટલો છે",
+   "source": "Control Sheet H398",
+   "status": "PASS",
+   "expected": 437073045.1329,
+   "actual": 437073045.1329,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-CTL-SPLIT",
+   "group": "Control sheet",
+   "check_en": "Control Sheet: balance M = total H - not considered I - trading J - trading K - direct L",
+   "check_gu": "Control Sheet: બાકી M = કુલ H - ન ગણેલ I - વેપાર J - વેપાર K - સીધું L",
+   "source": "Control Sheet",
+   "status": "PASS",
+   "expected": 0,
+   "actual": 0,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-CTL-ALLOC",
+   "group": "Control sheet",
+   "check_en": "Control Sheet: 'Control to be Zero' column AV is zero on every row",
+   "check_gu": "Control Sheet: 'Control to be Zero' કૉલમ AV દરેક લીટી પર શૂન્ય છે",
+   "source": "Control Sheet column AV",
+   "status": "REVIEW",
+   "expected": 0,
+   "actual": 7,
+   "difference": null,
+   "note_en": "row 35 * Chemicals -0.03; row 36 Total Raw Material Consumed (A) -0.03; row 396 Total of Expenses Side -0.03; row 398 Profit before tax 0.03; row 399 Profit as per P & L A/c. -729255563.14; row 406 -Power Exps Base (KWH) 1.00; row 424 Net Profit/Loss After Allocation of Expe -27426703.88",
+   "note_gu": "લીટી 35 -0.03; લીટી 36 -0.03; લીટી 396 -0.03; લીટી 398 0.03; લીટી 399 -729255563.14; લીટી 406 1.00; લીટી 424 -27426703.88",
+   "scope": "company"
+  },
+  {
+   "id": "H-TB-POU",
+   "group": "Control sheet",
+   "check_en": "Poultry trial balance lines match New Master File (control zero)",
+   "check_gu": "Poultry ટ્રાયલ બેલેન્સની લીટીઓ New Master File સાથે મળે છે",
+   "source": "Poultry column Q",
+   "status": "PASS",
+   "expected": 0,
+   "actual": 0,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-TB-LAH",
+   "group": "Control sheet",
+   "check_en": "LAH trial balance lines match New Master File (control zero)",
+   "check_gu": "LAH ટ્રાયલ બેલેન્સની લીટીઓ New Master File સાથે મળે છે",
+   "source": "LAH column Q",
+   "status": "PASS",
+   "expected": 0,
+   "actual": 0,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-TB-BAC",
+   "group": "Control sheet",
+   "check_en": "Backyard trial balance lines match New Master File (control zero)",
+   "check_gu": "Backyard ટ્રાયલ બેલેન્સની લીટીઓ New Master File સાથે મળે છે",
+   "source": "Backyard column Q",
+   "status": "PASS",
+   "expected": 0,
+   "actual": 0,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-B2-01",
+   "group": "Product costing",
+   "check_en": "Product cost statements (Part B2) rebuilt from Working / Cost-Sheet match the saved annexure",
+   "check_gu": "Working / Cost-Sheet પરથી ફરી બનાવેલાં ઉત્પાદન પડતર પત્રક (Part B2) સાચવેલા જોડાણ સાથે મળે છે",
+   "source": "Part B2 sheets",
+   "status": "PASS",
+   "expected": 152,
+   "actual": 152,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-ANN-01",
+   "group": "Annexure",
+   "check_en": "Part D1, D2, A4 and B1 formulas recomputed from their sources match the saved values",
+   "check_gu": "Part D1, D2, A4 અને B1નાં સૂત્રો તેમના સ્ત્રોત પરથી ફરી ગણતાં સાચવેલા આંકડા સાથે મળે છે",
+   "source": "Part D1, D2, A4, B1",
+   "status": "PASS",
+   "expected": 211,
+   "actual": 211,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-PRD-ANTI",
+   "group": "Product costing",
+   "check_en": "Antigen for Inactivated Vaccines: margin = net sales - cost of sales",
+   "check_gu": "નિષ્ક્રિય રસી માટે એન્ટિજેન: નફો = ચોખ્ખું વેચાણ - વેચાણ પડતર",
+   "source": "Part B2-Antigen",
+   "status": "PASS",
+   "expected": 350314.6728,
+   "actual": 350314.6728,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-PRD-INAC",
+   "group": "Product costing",
+   "check_en": "Inactivated Vaccines: margin = net sales - cost of sales",
+   "check_gu": "નિષ્ક્રિય રસી: નફો = ચોખ્ખું વેચાણ - વેચાણ પડતર",
+   "source": "Part B2-Inactivated Vaccine",
+   "status": "PASS",
+   "expected": 275678967.8944,
+   "actual": 275678967.8944,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-PRD-LIVE",
+   "group": "Product costing",
+   "check_en": "Live Vaccines: margin = net sales - cost of sales",
+   "check_gu": "જીવંત રસી: નફો = ચોખ્ખું વેચાણ - વેચાણ પડતર",
+   "source": "PART-B2- Live",
+   "status": "PASS",
+   "expected": 78581584.4309,
+   "actual": 78581584.4309,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-PRD-FEED",
+   "group": "Product costing",
+   "check_en": "Feed Additives (Poultry Nutrition): margin = net sales - cost of sales",
+   "check_gu": "ફીડ એડિટિવ (મરઘાં પોષણ): નફો = ચોખ્ખું વેચાણ - વેચાણ પડતર",
+   "source": "Part B2-Feed Add.",
+   "status": "PASS",
+   "expected": -112903.3772,
+   "actual": -112903.3772,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-D1-01",
+   "group": "Annexure",
+   "check_en": "Part D1 total margin equals the audited product margins",
+   "check_gu": "Part D1નો કુલ નફો ઓડિટ થયેલાં ઉત્પાદનોના નફા જેટલો છે",
+   "source": "Part D1 E15",
+   "status": "PASS",
+   "expected": 354610866.9982,
+   "actual": 354610866.9982,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-D2-01",
+   "group": "Annexure",
+   "check_en": "Part D2 audited margin equals Part D1 total margin",
+   "check_gu": "Part D2નો ઓડિટ થયેલો નફો Part D1ના કુલ નફા જેટલો છે",
+   "source": "Part D2 D9",
+   "status": "PASS",
+   "expected": 354610866.9982,
+   "actual": 354610866.9982,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-D2-02",
+   "group": "Annexure",
+   "check_en": "Part D2 un-audited margin equals Feed Additives margin",
+   "check_gu": "Part D2નો બિન-ઓડિટ નફો Feed Additivesના નફા જેટલો છે",
+   "source": "Part D2 D10",
+   "status": "PASS",
+   "expected": -112903.3772,
+   "actual": -112903.3772,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-REC-01",
+   "group": "Reconciliation",
+   "check_en": "Cost-Sheet product margin total equals audited + un-audited margins",
+   "check_gu": "Cost-Sheetનો ઉત્પાદન નફાનો કુલ સરવાળો ઓડિટ + બિન-ઓડિટ નફા જેટલો છે",
+   "source": "Cost-Sheet M45",
+   "status": "PASS",
+   "expected": 354497963.621,
+   "actual": 354497963.621,
+   "difference": -0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-REC-02",
+   "group": "Reconciliation",
+   "check_en": "Cost-Sheet financial profit rebuilt from costing profit and adjustments equals saved N76",
+   "check_gu": "પડતરના નફા અને ગોઠવણો પરથી ફરી ગણેલો Cost-Sheetનો નાણાકીય નફો સાચવેલા N76 જેટલો છે",
+   "source": "Cost-Sheet N76",
+   "status": "PASS",
+   "expected": 437073045.1026,
+   "actual": 437073045.1026,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-REC-03",
+   "group": "Reconciliation",
+   "check_en": "Part D2 financial profit equals Cost-Sheet financial profit",
+   "check_gu": "Part D2નો નાણાકીય નફો Cost-Sheetના નાણાકીય નફા જેટલો છે",
+   "source": "Part D2 D37 / Cost-Sheet N76",
+   "status": "REVIEW",
+   "expected": 437073045.1026,
+   "actual": 437073045.2557,
+   "difference": 0.1531,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-REC-04",
+   "group": "Reconciliation",
+   "check_en": "Cost-Sheet financial profit equals Control Sheet profit before tax as per P&L",
+   "check_gu": "Cost-Sheetનો નાણાકીય નફો Control Sheetના P&L પ્રમાણેના કર પહેલાંના નફા જેટલો છે",
+   "source": "Cost-Sheet N77",
+   "status": "REVIEW",
+   "expected": 437073045.13,
+   "actual": 437073045.1026,
+   "difference": -0.0274,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-REC-05",
+   "group": "Reconciliation",
+   "check_en": "Annual report standalone profit before tax equals Control Sheet profit as per P&L",
+   "check_gu": "વાર્ષિક અહેવાલનો સ્ટેન્ડઅલોન કર પહેલાંનો નફો Control Sheetના P&L પ્રમાણેના નફા જેટલો છે",
+   "source": "03 annual report",
+   "status": "REVIEW",
+   "expected": 437073045.13,
+   "actual": 437073045.0,
+   "difference": -0.13,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-REC-06",
+   "group": "Reconciliation",
+   "check_en": "Whole-company divisional statement profit before tax equals annual report profit before tax",
+   "check_gu": "આખી કંપનીના વિભાગીય પત્રકનો કર પહેલાંનો નફો વાર્ષિક અહેવાલના કર પહેલાંના નફા જેટલો છે",
+   "source": "05 company PDF / 03 annual report",
+   "status": "REVIEW",
+   "expected": 437073045.0,
+   "actual": 437072047.14,
+   "difference": -997.86,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-INC-01",
+   "group": "Income",
+   "check_en": "Income reconciliation: total income as per Control Sheet equals whole-company statement total revenue",
+   "check_gu": "આવક મેળવણી: Control Sheet પ્રમાણે કુલ આવક આખી કંપનીના પત્રકની કુલ આવક જેટલી છે",
+   "source": "04 income reconciliation E3",
+   "status": "PASS",
+   "expected": 1369298977.39,
+   "actual": 1369298977.3849,
+   "difference": -0.0051,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-INC-02",
+   "group": "Income",
+   "check_en": "Income reconciliation: total income as per Annual Report equals annual report total revenue",
+   "check_gu": "આવક મેળવણી: વાર્ષિક અહેવાલ પ્રમાણે કુલ આવક વાર્ષિક અહેવાલની કુલ આવક જેટલી છે",
+   "source": "04 income reconciliation E5",
+   "status": "PASS",
+   "expected": 1371297931.0,
+   "actual": 1371297931.0,
+   "difference": 0.0,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-INC-03",
+   "group": "Income",
+   "check_en": "Income reconciliation: difference Control Sheet - Annual Report is explained by excise, export incentive and exchange loss",
+   "check_gu": "આવક મેળવણી: Control Sheet - વાર્ષિક અહેવાલનો તફાવત એક્સાઇઝ, નિકાસ પ્રોત્સાહન અને વિનિમય ખોટથી સમજાય છે",
+   "source": "04 income reconciliation E7 / E14",
+   "status": "PASS",
+   "expected": 1998953.6151,
+   "actual": 1998954.0,
+   "difference": 0.3849,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-A4-01",
+   "group": "Income",
+   "check_en": "Part A4 total revenue as per financial accounts equals annual report total revenue",
+   "check_gu": "Part A4ની નાણાકીય હિસાબ પ્રમાણે કુલ આવક વાર્ષિક અહેવાલની કુલ આવક જેટલી છે",
+   "source": "Part A4 G21",
+   "status": "PASS",
+   "expected": 1371297931.0,
+   "actual": 1371297930.67,
+   "difference": -0.33,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-YR-01",
+   "group": "Year and dates",
+   "check_en": "Report dates: CRA-3, Part A1 board approval, Part A2 signing and Part D6 are dated 28 July 2017, before the year 2017-18 ended on 31 March 2018",
+   "check_gu": "અહેવાલની તારીખ: CRA-3, Part A1 બોર્ડ મંજૂરી, Part A2 સહી અને Part D6 પર 28 જુલાઈ 2017 છે, જે 31 માર્ચ 2018એ પૂરા થયેલા 2017-18 વર્ષ પહેલાંની છે",
+   "source": "08 CRA-3; 07 policy A1 C57, A2 C57; Part D6 B49",
+   "status": "REVIEW",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "CRA-3 dated: 28th day of July, 2017; A1: Date: 28 -07-2017; A2 signing: Date: 28 -07-2017. Annual report signed Date : 14 May 2018, Date: 14 May 2018.",
+   "note_gu": "CRA-3 તારીખ: 28th day of July, 2017; A1: Date: 28 -07-2017",
+   "scope": "company"
+  },
+  {
+   "id": "H-YR-02",
+   "group": "Year and dates",
+   "check_en": "Year labels: outputs say 2017-18; PART-B2- Live also shows 2015-16 and 2014-15 on its linked antigen section; the external link points to a 2016-17 folder",
+   "check_gu": "વર્ષનાં લખાણ: output 2017-18 કહે છે; PART-B2- Liveના લિંક થયેલા એન્ટિજેન ભાગમાં 2015-16 અને 2014-15 પણ છે; બહારની લિંક 2016-17 ફોલ્ડર તરફ છે",
+   "source": "07c_year_labels.csv",
+   "status": "REVIEW",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "PART-B2- Live 2014-15; PART-B2- Live 2015-16; PART-B2- Live 2016-17; Part - A1  01-04-2016; Part - A1  01-04-2017; Part - A1  31-03-2017; Part - A1  31-03-2018; Part - A2 24-05-2017; Part A4 2016-17; Part B1 2016-17; Part B2-Antigen 2016-17; Part B2-Feed Add. 2016-17; Part B2-Inactivated Vaccine 2016-17; Part D1 2016-17; Part D2 2016-17; Part D3 2016-17; Part D4 2016-17; Part D6  2016-17; Part D6  28-07-2017",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-RV-01",
+   "group": "Review",
+   "check_en": "CRA-3 membership M/4733 (Kiran J. Mehta) differs from Part A2 and D6 membership M/23977 (Maitri K. Mehta)",
+   "check_gu": "CRA-3માં સભ્યપદ M/4733 (Kiran J. Mehta) છે, જ્યારે Part A2 અને D6માં M/23977 (Maitri K. Mehta) છે",
+   "source": "08 CRA-3; 07 policy A2 C37/C41; Part D6",
+   "status": "REVIEW",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "CRA-3 M/4733; A2 Membership No.- Fellow, M/23977 Maitri K. Mehta",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-RV-02",
+   "group": "Review",
+   "check_en": "Feed Additives CETA: Part A4 says 2309 9090, Part B2-Feed Add. says 3002 3000; Part A4 marks it not covered under cost audit",
+   "check_gu": "Feed Additivesનું CETA: Part A4માં 2309 9090, Part B2-Feed Add.માં 3002 3000; Part A4 તેને cost auditની બહાર બતાવે છે",
+   "source": "Part A4 B13/F13; Part B2-Feed Add. A9",
+   "status": "REVIEW",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-RV-03",
+   "group": "Review",
+   "check_en": "Hardcoded amounts inside formulas: inactivated captive consumption -1,701,774.82; live captive consumption +2,762,554; antigen other adjustments manual 1,091,217.08; inactivated other adjustments 2,458,726.27",
+   "check_gu": "સૂત્રમાં સીધા લખેલા આંકડા: નિષ્ક્રિય રસીનો પોતાનો વપરાશ -1,701,774.82; જીવંત રસીનો પોતાનો વપરાશ +2,762,554; એન્ટિજેનની અન્ય ગોઠવણ 1,091,217.08; નિષ્ક્રિય રસીની અન્ય ગોઠવણ 2,458,726.27",
+   "source": "Part B2-Inactivated Vaccine E39, E40; PART-B2- Live E39; Working C261",
+   "status": "REVIEW",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "These amounts are used as written. The reason is not stated in the files.",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-RV-04",
+   "group": "Review",
+   "check_en": "Antigen admin, selling and finance overheads use percentages copied manually from Inactivated Vaccines (notes on Part B2-Antigen)",
+   "check_gu": "એન્ટિજેનના વહીવટી, વેચાણ અને નાણાકીય ઉપરી ખર્ચ નિષ્ક્રિય રસીમાંથી હાથે નકલ કરેલી ટકાવારી વાપરે છે",
+   "source": "Part B2-Antigen L45, L47, L49",
+   "status": "INFO",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-RV-05",
+   "group": "Review",
+   "check_en": "Part B2-Antigen line 1 is labelled 'Materials Consumed ... (Eggs)' but its detail lists Growth Media",
+   "check_gu": "Part B2-Antigenની લીટી 1 પર 'Materials Consumed ... (Eggs)' લખ્યું છે, પણ વિગતમાં Growth Media છે",
+   "source": "Part B2-Antigen B21, B67",
+   "status": "INFO",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-RV-06",
+   "group": "Review",
+   "check_en": "Trading activity is outside product costing and comes into the reconciliation as trading profit (Poultry and LAH)",
+   "check_gu": "વેપાર પ્રવૃત્તિ ઉત્પાદન પડતરની બહાર છે અને મેળવણીમાં વેપારના નફા તરીકે આવે છે",
+   "source": "Control Sheet J398, K398; Part D2 D28",
+   "status": "INFO",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-RV-07",
+   "group": "Review",
+   "check_en": "Part C is nil: CRA-3 says the company is a manufacturing unit only",
+   "check_gu": "Part C ખાલી છે: CRA-3 કહે છે કે કંપની ફક્ત ઉત્પાદન એકમ છે",
+   "source": "Part C; CRA-3",
+   "status": "INFO",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-RV-08",
+   "group": "Review",
+   "check_en": "Missing inputs: trial balance exports separately, excise/GST returns, production records, and the linked 2016-17 workbook were not supplied",
+   "check_gu": "ખૂટતા ઇનપુટ: અલગ ટ્રાયલ બેલેન્સ, એક્સાઇઝ/GST રિટર્ન, ઉત્પાદન રેકોર્ડ અને લિંક થયેલી 2016-17 વર્કબુક મળ્યાં નથી",
+   "source": "supplied files",
+   "status": "INFO",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  },
+  {
+   "id": "H-RV-09",
+   "group": "Review",
+   "check_en": "Draft only: not signed, filed or sent",
+   "check_gu": "ફક્ત મુસદ્દો: સહી, ફાઇલ કે મોકલ્યું નથી",
+   "source": "system",
+   "status": "INFO",
+   "expected": null,
+   "actual": null,
+   "difference": null,
+   "note_en": "",
+   "note_gu": "",
+   "scope": "company"
+  }
+ ]
+}
